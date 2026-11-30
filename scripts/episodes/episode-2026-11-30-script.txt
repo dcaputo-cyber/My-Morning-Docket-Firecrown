@@ -1,0 +1,329 @@
+MORNING DOCKET — Monday, November 30, 2026
+A daily brief for the general counsel of a media company.
+
+Now I have all the research I need. Let me compile the Morning Docket script.
+
+[COLD OPEN]
+
+The California Privacy Protection Agency closed the month of November with four enforcement actions in a single two-week stretch — fines against FedEx, Hertz, Polaris, and a small apparel retailer — totaling well over five million dollars, all of them centered on the same failure: companies told consumers they could opt out of targeted advertising, and then made sure they couldn't. At the same time, the SEC quietly proposed the most significant rewrite of executive compensation disclosure rules in a generation, with a comment deadline set for mid-January. And out on the rail network, intermodal volumes are running up more than ten percent year over year, logging ten consecutive weeks of gains — a signal that the freight cycle is in a different place than it was twelve months ago. This is the week that closes out November 2026. Good morning. Let us get into it.
+
+[INTRO]
+
+Today is Monday, November 30, 2026. I am Morning Docket, the daily legal and business briefing for Barrister Darren Caputo, General Counsel of Firecrown. This morning's episode covers five items in the headline roundup, then goes deep on the California opt-out enforcement sweep and what it demands from a media company with a large digital advertising footprint. After that, the GC Bench on legal AI — Harvey has had a busy month — and then the industry angle, which today is a true two-track story: rail volumes surging while global maritime trade stalls at zero growth. We will close with three items on the watch list and be done. Total runtime today is in the range of twenty-five to twenty-seven minutes.
+
+[HEADLINE ROUNDUP]
+
+The first item is California's opt-out enforcement surge. 
+
+In the span of two weeks, CalPrivacy announced four enforcement actions against companies for alleged violations of the CCPA.
+
+ The largest involved FedEx. 
+
+On November 10, CalPrivacy announced a decision requiring Federal Express to pay a two-point-nine-seven-five million dollar administrative fine to resolve alleged CCPA violations, including failures to process opt-out preference signals and provide consumers a way to opt out of sales and sharing involving online tracking technologies.
+
+ 
+
+CalPrivacy's Enforcement Division alleged that FedEx falsely stated that it did not sell or share personal information when it participated in cross-context behavioral advertising.
+
+ A week later, 
+
+CalPrivacy alleged that Hertz violated Californians' privacy rights by failing to process opt-out preference signals, failing to notify consumers how it processed those signals, and adding unnecessary friction to the opt-out process,
+
+ resulting in a one-point-five-five million dollar fine. And the same day, the agency moved against apparel retailer Filson. 
+
+Through the first six actions of 2026, CCPA fines have now totaled nearly twenty-one million dollars.
+
+ There is also a multistate dimension. 
+
+On November 19, CalPrivacy and the Minnesota Attorney General announced coordinated settlements with Polaris Industries totaling more than one million dollars — the first enforcement action arising from a joint investigation by members of the Consortium of Privacy Regulators.
+
+ 
+
+On November 6, the CalPrivacy Board voted five to zero to begin formal rulemaking on amendments to the opt-out preference signal regulations.
+
+ We will come back to all of this in the deep dive.
+
+The second item is the FTC and Amazon's ad auction. 
+
+The FTC and 22 states recently filed an updated version of their complaint against Amazon, with unredacted details about Amazon's alleged use of deceptive and unfair practices to secretly inflate prices in its online search advertising auction.
+
+ 
+
+The unredacted portions allege that Amazon secretly raised advertising prices by as much as 50 percent above auction results on ordinary days and by as much as 250 percent on major shopping days like Prime Day or Black Friday.
+
+ 
+
+Internally, Amazon acknowledged that its price increases led to decreases in the advertiser's return on ad spend that were, in internal communications, described as destroying campaign performance.
+
+ Amazon has denied wrongdoing. The case is pending in the Western District of Washington. For any media company that buys search ads on Amazon — and that includes properties within the Spacestore e-commerce portfolio — this is a case worth tracking closely. The theory being tested is whether algorithmic auction manipulation is a cognizable antitrust harm, and 
+
+if enforcers can prove that auction design was used to inflate advertiser costs, the case could become a significant test of how antitrust and consumer-protection law apply to algorithmic pricing systems and digital advertising infrastructure.
+
+
+
+Third item: the FTC's public comment period on platform duties for impersonation advertising closes today. 
+
+The FTC has been accepting public comments through November 30 on potential new obligations for platforms that distribute impersonation ads.
+
+ 
+
+Consumers reported fifteen-point-nine billion dollars in fraud losses in 2025, and questions about whether advertising platforms should verify advertisers and remove confirmed impersonation ads are now before federal regulators.
+
+ 
+
+Rhode Island Attorney General Peter Neronha sued Meta on October 22, alleging it failed to adequately combat deceptive advertising.
+
+ 
+
+The advance notice asks whether search, social, and marketplace ad-optimization tools must screen advertisers.
+
+ The rulemaking path from here is uncertain — the FTC has not committed to a specific rule — but the direction of travel is clear. If you are a media publisher running any form of paid promotional placements for third parties, you want to understand where this lands.
+
+Fourth item: the SEC and executive compensation disclosure. 
+
+On November 13, the SEC proposed long-awaited changes to streamline and simplify executive and director compensation disclosure requirements under Item 402 of Regulation S-K, with the proposal designed to make these disclosures more principles-based and materiality-driven.
+
+ 
+
+SEC Chairman Atkins has described this as the second of three pillars of his public company disclosure agenda — the filer status proposal, the compensation proposal, and to come, reform of the business, risk, and governance disclosure requirements of Regulation S-K.
+
+ 
+
+The proposal was published in the Federal Register on November 19; comments are due on or before January 19, 2027.
+
+ Separately on AI disclosure, 
+
+on October 30, SEC Enforcement Director David Woodcock confirmed that the Division of Enforcement is actively scrutinizing public companies' disclosures about artificial intelligence.
+
+ 
+
+As Woodcock emphasized, AI-related enforcement cases are, in his words, really just fraud cases for the most part — the SEC is applying existing disclosure and fraud rules to AI with increasing vigor.
+
+ Firecrown is private, so the direct SEC filing obligations do not apply. But you have investors, lenders, and governance structures where the same materiality standards inform what accurate AI disclosure looks like.
+
+Fifth item: the Third Circuit's Thomson Reuters decision and what it means for publishers. 
+
+On September 29, the US Court of Appeals for the Third Circuit issued its long-awaited decision in Thomson Reuters versus ROSS Intelligence.
+
+ 
+
+As of today, it is the only Circuit Court decision in the US to address AI training, and it was a significant win for copyright owners.
+
+ Meanwhile, 
+
+in the consolidated In re OpenAI copyright litigation in the Southern District of New York, all sides filed summary judgment motions in September, oppositions were filed October 23, reply briefs were due November 20, and the Authors Guild expects a hearing in early 2027.
+
+ And on this date — today — 
+
+OpenAI has asked an Indian court to rule that the country's copyright law cannot cover AI training done on servers abroad, challenging a finding that could expose global AI firms to lawsuits from Indian publishers.
+
+ 
+
+The case raises a question AI companies are fighting worldwide: whether publishers can sue in the countries where chatbots are used, or only where the models are built and trained.
+
+ For a media company whose content lives on the open web and whose readership includes international audiences, that jurisdictional question is not academic.
+
+[DEEP DIVE]
+
+California's Privacy Enforcement Sweep: What a Media GC Needs to Do Before Year-End.
+
+Let me slow this down and work through it properly, because the November enforcement pattern is not noise. It is a signal about where CalPrivacy has decided to put its energy, and the implications for a company like Firecrown are direct.
+
+Start with the pattern. 
+
+Polaris is one of four CCPA enforcement actions CalPrivacy announced in November alone, each centered on consumers' right to opt out of the sale of their personal information or its sharing for cross-context behavioral advertising — including through opt-out preference signals such as the Global Privacy Control, which is a browser setting that automatically tells every website a consumer visits not to sell or share their data.
+
+
+
+That is the operative technology: the Global Privacy Control, or GPC. It is a browser-level signal. Users flip it on. And then every website they visit is legally required, in California and now in thirteen other states, to honor it automatically. 
+
+As of July 1, 2026, fourteen states require businesses that sell or share personal information to honor opt-out preference signals such as GPC in at least some circumstances.
+
+ This is not theoretical exposure for a niche group of ad-tech pure plays. This is the standard for any publisher running behavioral advertising — which describes essentially every Firecrown digital property.
+
+The FedEx case is the most instructive because it involves a company that presumably had a legal team, a privacy program, and outside counsel. 
+
+CalPrivacy's Enforcement Division alleged that FedEx told consumers it did not sell or share personal information while participating in cross-context behavioral advertising — advertising that uses information about consumers' activities across different websites or applications.
+
+ The gap was not between what FedEx wanted to do and what it was permitted to do. The gap was between what FedEx said it was doing in its privacy policy and what was actually happening in the ad-tech stack on its websites. 
+
+The enforcement terms point to several practical review areas: identifying deployed trackers, comparing actual data flows with privacy disclosures, verifying that opt-out signals are honored, and checking that consumer-facing controls work across the technologies they purport to govern.
+
+
+
+That last clause is the one to hold onto. The controls have to work. Not be described. Not be linked. Work.
+
+The Filson case adds another dimension. 
+
+The company's privacy policy instructed California residents to use a "Your Privacy Choices" link to exercise their right to opt out, but that link did not exist.
+
+ Broken links cost real money now. And 
+
+rather than offering two or more of its own methods for opting out, the privacy policy's interest-based advertising section directed consumers to outside resources, such as industry and ad-tech websites.
+
+ That is not compliant. The opt-out mechanism has to be yours, it has to work, and it has to honor GPC signals automatically.
+
+The Minnesota piece requires separate attention. 
+
+Minnesota brought its own enforcement action under its state privacy law. Minnesota expressly states that the mandated cure period expired on January 31 of this year, and the Minnesota AG no longer has to send a warning letter before bringing an action. The takeaway: Minnesota enforcement is here.
+
+ 
+
+The Minnesota action contains a standalone violation for failing to conduct and document a data privacy and protection assessment — the first privacy action, to this analyst's knowledge, to charge the failure to conduct such an assessment as its own violation.
+
+ That is a new exposure category. The documentation of the assessment, not just its performance, is now potentially a charged failure.
+
+Zoom out for a moment. 
+
+These cases show that enforcement has moved past whether you have a cookie manager and a privacy policy.
+
+ The question is whether the technical and contractual systems — the consent management platform, the pixels, the third-party ad tags, the data processing agreements with ad networks — all function in the way the privacy policy says they do.
+
+Now apply this to Firecrown's portfolio specifically. FreightWaves runs audience-targeted advertising. FLYING magazine, Boating and Sailing, Trains dot com — all of them have digital properties, newsletters, and ad inventory that is likely sold in part through behavioral targeting. Spacestore is e-commerce, which means transactional data and potentially retargeting pixels. Every one of those properties has a California user base. Many will have Minnesota users. The question is not whether these companies have a privacy policy. The question is whether, right now, a California user who has GPC enabled in their browser visits any of those sites and has their opt-out automatically honored by the ad tech stack.
+
+Here are three concrete actions. First: commission a technical audit of GPC signal recognition across all Firecrown digital properties before the end of the first quarter. That means loading each property in a browser with GPC enabled, running a network request trace, and verifying that no data is being passed to behavioral advertising partners after the signal fires. This is a discoverable gap, and CalPrivacy has shown it will find it. Second: conduct a privacy notice accuracy review against actual data flows, not against what the consent management platform vendor told you it was configured to do. The FedEx problem was that the privacy notice said one thing and the ad-tech stack did another. That gap is the violation. Third: document your data privacy impact assessments now. Minnesota has made the absence of a documented assessment a standalone charge. Fourteen states have comprehensive privacy laws. The documentation practice has to match the enforcement environment that exists, not the one that existed two years ago.
+
+One more note: 
+
+this enforcement activity coincides with CalPrivacy's regulatory focus on the same issues. At its November 6 meeting, the CalPrivacy Board voted to begin formal rulemaking on proposed amendments to the CCPA regulations regarding opt-out preference signals.
+
+ That means the technical requirements for GPC compliance are going to become more specific, not less. Get ahead of the rulemaking now.
+
+[GC BENCH]
+
+Legal technology and the in-house counsel this week.
+
+Harvey has had an active month, and the velocity of its enterprise deployments is worth noting as a data point for how the legal AI market is consolidating. 
+
+News from Harvey's newsroom in November includes a firmwide collaboration with Addleshaw Goddard on November 9, a Commercial Bank of Dubai selection for its in-house legal team on November 6, and a Wotton Kearney adoption across fourteen Asia-Pacific offices on November 15.
+
+ The in-house deployment at Avianca is instructive. 
+
+Avianca rolled out Harvey's legal AI platform throughout its legal department after a pilot that delivered tailored training to fourteen legal management units.
+
+ 
+
+In their own words, Avianca said it was accelerating the digital transformation of its legal department by adopting artificial intelligence to strengthen legal management, compliance, and organizational efficiency, and that Harvey gives their lawyers the tools to work more efficiently and build on the collective knowledge of the legal organization.
+
+
+
+
+
+Legal AI startup Harvey has held early talks about an IPO as of this month.
+
+ The company raised 550 million dollars at a fifteen-point-five billion dollar valuation in September. These numbers matter because they describe a company that is building enterprise legal infrastructure, not a contract review point tool. The practical implication for a small legal team at a media holding company is this: the platforms being built right now at Harvey and GC AI are increasingly capable of handling the regulatory research, contract review, and compliance monitoring work that otherwise requires outside counsel engagements or manual internal effort.
+
+
+
+GC AI, the purpose-built in-house platform, claims an average of fourteen hours per lawyer saved each week
+
+ across its user base. Take that figure with appropriate skepticism — vendor self-reporting is vendor self-reporting — but the category of tool it represents is real. 
+
+The platform now includes a Regulatory Monitoring Skill Creator that functions as a standing agent, and for in-house legal teams, the strongest fit includes legal-specific citation, regulatory research, contract review, and Microsoft Word integration.
+
+
+
+For a solo or near-solo GC operation covering six or more brands, the ROI calculation on a tool like this is straightforward. The question is vendor selection — specifically, data governance. 
+
+Platforms purpose-built for in-house counsel differ from general-purpose AI tools by including legal-specific training, character-level citation, and security architecture designed for corporate legal teams.
+
+ Before any procurement decision, the data processing agreement and the question of whether your documents are used to train the model have to be resolved contractually. That is not a theoretical concern. It is the same question the courts are currently adjudicating in the OpenAI copyright litigation.
+
+[INDUSTRY ANGLE]
+
+Freight, rail, and marine — the numbers from the week of November 21.
+
+Start with rail. The Association of American Railroads data has been consistent and clear all month. 
+
+US rail traffic rose four-point-seven percent for the week ending November 21, as intermodal volume again drove gains.
+
+ 
+
+That marked the tenth consecutive week of gains, according to the AAR.
+
+ 
+
+Through the first 46 weeks of 2026, total US rail freight traffic is up four percent from 2025. Carloads are better by two-point-seven percent and intermodal units are up five-point-one percent. Coal is the only major group down year-to-date.
+
+
+
+Craig Fuller flagged what the SONAR data shows in real-time terms. 
+
+National truckload tender rejections have climbed to thirteen-point-six-eight percent — roughly double the level from the same week a year ago — and already exceed last year's December holiday peak, with the seasonal peak still ahead.
+
+ 
+
+The tightening is sharpest in refrigerated, where reefer tender rejections reached twenty-two-point-seven-four percent, up from roughly twenty percent in early November and about thirteen percentage points higher than a year ago.
+
+ 
+
+SONAR's Intermodal Contract Savings Index shows intermodal rates running twenty-nine-point-six percent below the truckload contract rate — nearly double the gap recorded a year ago.
+
+ The practical read on that number: shippers are moving freight to rail in meaningful volumes because the price differential has become too wide to ignore. That is a demand signal for intermodal rail that has legs into 2027.
+
+
+
+Fuller has described the largest motor carriers, along with the American Trucking Associations and the Truckload Carriers Association, as having concluded that tighter standards for hiring drivers are desperately needed, and said trucking is suffering from a security crisis, a safety crisis, and an economic crisis.
+
+ The FMCSA enforcement trajectory, he argues, will not soften regardless of the administration. That is a supply constraint thesis, and the rejection rate data supports it.
+
+On the marine side, the UNCTAD Review of Maritime Transport dropped last week. The headline is blunt. 
+
+Maritime trade is projected to record zero growth in 2026 after expanding one-point-nine percent in 2025.
+
+ 
+
+Disruptions to major shipping routes and chokepoints are lengthening voyages, raising operating costs and freight volatility, and putting additional pressure on supply chains.
+
+ 
+
+Shipping demand measured in ton-miles is expected to rise by one-point-five percent in 2026 because ships are covering longer distances to reach their destinations
+
+ — that is the rerouting effect of Hormuz disruptions, which have pushed carriers onto longer Cape of Good Hope routes. 
+
+Drewry's World Container Index sat near four thousand three hundred and eighty-nine dollars per forty-foot container on November 5, and has been drifting down, while revised schedules showed Premier Alliance vessels returning to Suez transits from November onward.
+
+
+
+For a media portfolio that includes Boating and Sailing, the marine economic signal matters more than it might for a typical holding company. Leisure marine is a consumer discretionary category, and when ocean freight rates, fuel costs, and supply chain volatility translate into higher boat prices and longer delivery lead times, that affects advertising velocity in that category. Watch the container rate drift and the Hormuz situation through year-end.
+
+On the air freight side, 
+
+transpacific air freight rates continued to strengthen throughout October and into early November, supported by sustained peak-season demand, with the Baltic Air Freight Index for the Shanghai to North America lane increasing seven-point-one percent entering November, reflecting continued demand from the electronics, semiconductor, AI hardware, and e-commerce sectors.
+
+ The FLYING magazine lens on this is simple: passenger airlines reported record revenue for the summer quarter while air cargo benefited from maritime disruptions. 
+
+Air cargo is earning strongly from a crisis that is hurting the rest of aviation. Demand is growing, capacity is tight, and rates are rising.
+
+
+
+[CLOSING BRIEF]
+
+Three items on the watch list this week.
+
+One: the FTC comment period on impersonation ad platform duties closed today. The agency will now begin reviewing submissions and deciding whether to proceed to rulemaking, issue guidance, or take non-regulatory measures. The outcome will determine whether publishers and platforms face new legal obligations for the ad inventory they carry. Watch for any FTC announcement in the coming sixty to ninety days.
+
+Two: in the OpenAI copyright litigation, reply briefs came due on November 20. 
+
+The Authors Guild expects a hearing in early 2027; none has been scheduled.
+
+ The Third Circuit's Thomson Reuters decision establishes that AI training on headnotes is not fair use, and the Southern District will now have to decide whether that reasoning extends to the broader corpus of publisher content used in generative AI training. Any ruling on summary judgment will be significant for every media company that is simultaneously a potential plaintiff and a potential licensor.
+
+Three: 
+
+on September 30 of this year, the Information Commission took over the functions of the Information Commissioner's Office under the Data Use and Access Act. The government says the regulator's role, responsibilities, and powers did not change.
+
+ What has changed is that 
+
+the ICO's new powers, combined with its settlement procedure and recent enforcement track record, suggest a regulator that intends to use what it has been given.
+
+ For Firecrown properties with UK audiences — and that includes FLYING, which has significant UK readership — the DUAA's new complaint-handling duties and strengthened enforcement powers are live. 
+
+A data subject who considers that an organization has infringed UK GDPR now has a statutory right to complain directly to that organization, and the organization must acknowledge the complaint within 30 days.
+
+ Build that workflow if you have not already.
+
+[SIGNOFF]
+
+That is Morning Docket for Monday, November 30, 2026. We are back tomorrow with any late-breaking developments and a look at the December governance calendar. For Barrister Caputo and the Firecrown legal team — have a measured week.
+END OF EPISODE.
