@@ -1,0 +1,312 @@
+MORNING DOCKET — Wednesday, December 2, 2026
+A daily brief for the general counsel of a media company.
+
+Now I have all the research needed. Let me compile the script.
+
+[COLD OPEN]
+
+Three stories set the frame for your Wednesday morning. California privacy regulators closed November with nearly six million dollars in fines against companies that told their customers they did not sell personal data while their tracking pixels were doing exactly that. Across the Atlantic, the UK's data protection regulator has formally ceased to exist as a single-commissioner office, replaced by a board-led body with broader investigative powers that is already updating guidance under the country's most significant data reform since Brexit. And in the OpenAI copyright litigation in New York, reply briefs landed the week before last, putting the most consequential fair-use question in a generation squarely before a federal judge. This is the terrain.
+
+
+[INTRO]
+
+Good morning. Today is Wednesday, December 2, 2026. This is Morning Docket for Barrister Caputo at Firecrown. In today's edition: a November that may stand as the month state privacy enforcement went from credible threat to routine cost of doing business; the FTC's comment window on platform ad liability closed just two days ago with significant implications for media publishers; the AI copyright docket expanded again with new suits against Brave and an international jurisdictional fight OpenAI is now pressing in India; the SEC proposed the biggest rewrite of executive compensation disclosure since 2006; Harvey shipped a month's worth of product in a week; and Craig Fuller called the truckload market "the most boring market we have covered in years." All of that, plus ocean freight and aviation, is ahead.
+
+
+[HEADLINE ROUNDUP]
+
+First: California's privacy enforcement machine. November was an extraordinary month for the California Privacy Protection Agency, and the enforcement record it has now assembled is one that every media company touching California consumers should study carefully.
+
+
+
+State privacy regulators were especially active through November, with a new enforcement decision coming out seemingly every week. Publicized fines for the month alone totaled nearly six million dollars.
+
+
+
+
+
+The California Privacy Protection Agency's board issued a decision requiring Federal Express to pay an administrative fine of two point nine seven five million dollars, with the agency's enforcement division alleging that FedEx falsely stated it did not sell or share personal information while it participated in cross-context behavioral advertising.
+
+ The fine is the largest the CPPA has handed down. 
+
+The agency's own figures show penalties climbing from six-figure decisions in early 2025 to nearly three million dollars by November 2026.
+
+
+
+
+
+The enforcement division also alleged that Polaris violated Californians' privacy rights, including by failing to honor opt-out preference signals, engaging in multiple prohibited sales and shares after consumer opt-outs, and by requiring verification of opt-out requests.
+
+ That action was brought jointly with Minnesota, which matters because 
+
+the joint enforcement demonstrates the potential reach of the Consortium of Privacy Regulators, a group of eleven states including California, Colorado, Connecticut, Delaware, Indiana, Maryland, Minnesota, New Hampshire, New Jersey, Oregon, and Vermont that have agreed to share legal and technical expertise and coordinate multistate investigations.
+
+
+
+For Firecrown's brands, the operational message from this month is specific. 
+
+If your digital properties use analytics or marketing trackers, stating in your privacy notice that you do not sell or share personal information is likely wrong under the CCPA. You likely do sell or share. Configure your digital properties to honor browser-based opt-out preference signals like the Global Privacy Control.
+
+ That is not counsel's opinion — that is now the CPPA's enforced position.
+
+Second: the FTC and advertising platform liability. The Federal Trade Commission's public comment period on obligations for platforms that distribute impersonation ads formally closed on November 30, two days ago. 
+
+The agency was accepting public comments on potential new obligations for platforms that distribute impersonation advertisements, following a Rhode Island lawsuit alleging Meta failed to adequately combat deceptive advertising.
+
+
+
+This matters for publishing operations because 
+
+through its Advance Notice of Proposed Rulemaking, the agency sought public input on potential amendments to its existing Impersonation Rule, examining how ad-optimization tools and platform practices may facilitate impersonation scams.
+
+ If that rule develops, the question of where platform liability ends and publisher liability begins could get considerably more complicated for anyone running an ad-supported media property.
+
+Also worth noting from the ANA advertising law conference: 
+
+AI-washing enforcement has continued across administrations, including final orders against Cox Media Group and two partner firms in August 2026 for exaggerating the capabilities of an AI smart-listening advertising platform.
+
+ The FTC's position is that deceptive AI claims in advertising pitch decks are enforceable, regardless of which administration is in office.
+
+Third: the AI copyright docket. The consolidated OpenAI copyright litigation in the Southern District of New York continues to build toward a decision. 
+
+Judge Sidney Stein allowed fifty-six amicus briefs on the cross-motions for summary judgment on whether training on copyright works is fair use, and a further order of November 12 gave the plaintiffs until November 25 to seek summary judgment on their output claims.
+
+
+
+Separately and directly relevant to publishing: 
+
+The New York Times and the Daily News each filed copyright claims against Brave Software in the Southern District of New York, extending news publishers' litigation to AI-powered search.
+
+ Brave's browser and API are alleged to scrape and distribute copyrighted news articles to AI companies for training and retrieval-augmented generation. That is now the second major front alongside model training.
+
+And this week the litigation became genuinely global. 
+
+OpenAI has asked an Indian court to rule that India's copyright law cannot cover AI training done on servers abroad, challenging a finding that could expose global AI firms to lawsuits from Indian publishers.
+
+ 
+
+The appeal is due to be heard on December 5
+
+ — that is this Saturday.
+
+Fourth: the SEC's compensation disclosure overhaul. This is a governance story with real in-house consequence. 
+
+The SEC on November 13, 2026 proposed broad amendments to the executive and director compensation disclosure requirements in Item 402 of Regulation S-K.
+
+ 
+
+If adopted, this would be the most significant change to pay disclosure since 2006. Comments are due January 19, 2027.
+
+
+
+The key structural changes: 
+
+named executive officers would be limited to individuals who served as principal executive officer or principal financial officer during the last completed fiscal year, reducing the typical disclosure pool from five or more names to two.
+
+ 
+
+The proposal would eliminate the quantitative hypothetical termination and change-in-control payment disclosure, simplify golden parachute disclosure, and allow greater use of narrative.
+
+ For private companies with any public reporting obligations, or for Firecrown if it ever moves toward a capital markets transaction, this framework is worth tracking now. 
+
+Comments are due January 19, 2027.
+
+
+
+Fifth: SEC enforcement at a historic low. This comes from the November 15 report by Cornerstone Research and the NYU Pollack Center. 
+
+SEC enforcement against public companies and their subsidiaries collapsed to its lowest level on record in fiscal year 2026, with the regulator initiating just sixteen actions — a seventy-one percent decline from the fifty-six brought in the prior year and the smallest annual tally since the Securities Enforcement Empirical Database began tracking data in fiscal year 2010.
+
+
+
+Do not read that as a green light. 
+
+SEC enforcement director David Woodcock characterized fiscal 2026 as a period of recalibration during which the staff reviewed its investigative docket, and emphasized that he is focused on administering an enforcement program that is strong and visible in the marketplace. Companies should expect enforcement activity to tick up as the SEC builds up its pipeline.
+
+
+
+Sixth: the subscription plateau. The Reuters Institute's Nic Newman said it plainly this month: 
+
+subscription growth is reaching a plateau, prompting publishers to explore new ways of delivering value, including bundled news and lifestyle content and premium subscription tiers to increase average revenue per user.
+
+ The data supports that. 
+
+With traffic from search and social more volatile, subscriptions are being positioned as the stabilizing core of some news publishers' businesses. Subscription and membership remain the biggest revenue focus — seventy-six percent — for publishers, ahead of both display at sixty-eight percent and native advertising at sixty-four percent, according to the Reuters Institute's report on journalism trends in 2026.
+
+ But the INMA is now explicit: 
+
+the subscription model is under increasing pressure. Acquisition is harder and retention is a key constraint while discovery is fragmenting across platforms and AI-driven interfaces.
+
+ The strategy question for specialty B2B publishers like Firecrown's brands is whether the niche authority that FLYING or FreightWaves carries translates into defensible subscription pricing — and the evidence says yes, so long as that authority remains genuinely irreplaceable.
+
+
+[DEEP DIVE]
+
+Today's deep dive is the UK Information Commission and what the Data Use and Access Act means for a media company with UK operations or UK readers.
+
+Start with the structural change, because it is not theoretical. 
+
+Under commencement regulations that took effect September 30, 2026, sections 118 and 119 of the Act abolished the office of Information Commissioner and transferred its functions to the Information Commission. The Commission is a body corporate run by a board, not a single commissioner.
+
+ This is the most significant structural change to UK data protection governance since GDPR was adopted. The ICO, as an institution, still exists in common usage and all guidance still carries that branding — but the regulatory authority behind it is now a board-governed body with a materially different governance structure and, critically, expanded powers.
+
+What has actually changed operationally? First, enforcement powers. 
+
+The Data Use and Access Act introduces a new power allowing the Information Commission to compel a person to attend an interview and answer questions if they work, or have worked, for or on behalf of an organization subject to data protection law. This applies where the regulator suspects that a person or organization has failed to comply with data protection law or has committed an offence under it. These new enforcement powers generally only apply to conduct after February 5, 2026.
+
+
+
+Second, cookie consent. This one is commercially meaningful for digital publishing. 
+
+Some storage and access technologies no longer need consent, including those used to collect statistical information to improve a service and those that support the appearance or functionality of a website.
+
+ That is a narrowly drafted but real exemption. If you are running analytics that qualify as improving a service and you have designed your consent architecture around the assumption that you need consent for all analytics, that assumption should be revisited. The practical risk is misconfiguration in the other direction — assuming the exemption is broader than it is.
+
+Third, subject access requests. 
+
+Controllers now only need to carry out reasonable and proportionate searches when responding to a subject access request, and can pause the clock while they seek clarification that is reasonably required.
+
+ For a media company receiving SARs from newsletter subscribers, readers, or in the case of FreightWaves from enterprise data platform customers, the ability to clock-pause while seeking clarification is operationally useful, but it has to be exercised correctly and documented.
+
+Fourth, legitimate interests. 
+
+The Act inserts examples of processing that may be necessary for a legitimate interest into UK GDPR, including direct marketing, intra-group transfers for administrative purposes, and ensuring the security of network and information systems.
+
+ For Firecrown as a holding company, the intra-group transfers clarification is particularly relevant. Data flowing between FreightWaves, FLYING, and the Spacestore e-commerce operation for administrative and financial reporting purposes now has a named legitimate interest basis in UK law, which simplifies the records you need to maintain.
+
+Fifth, the PECR reform. This is the unfinished item. 
+
+As of November 2026, no commencement instrument for the cookie consent reforms under PECR had been laid.
+
+ So the promised simplification of ePrivacy consent rules — which would have made it easier to gate newsletter sign-ups and tracking-dependent ad products — has not arrived. Do not build your 2027 consent architecture assuming that instrument has landed. It has not.
+
+What does the enforcement posture look like? 
+
+The ICO's new powers, combined with its settlement procedure and recent enforcement track record, suggest a regulator that intends to use what it has been given.
+
+ The Reddit and Imgur enforcement actions earlier in 2026 involving children's data signal where the heightened attention is concentrated. 
+
+The ICO launched investigations into how social media and video-sharing platforms use UK children's personal information, with the Reddit and Imgur enforcement actions in 2026 marking the beginning of heightened enforcement in this area.
+
+ If any of Firecrown's brands have UK users who are minors — and FLYING's youth aviation readership is a reasonable flag to examine — that is an audit worth doing before the enforcement division asks for it.
+
+Three concrete actions for you. One: conduct a targeted audit of your UK consent mechanisms, specifically for analytics technologies that may now qualify for the statutory exemption, and make sure you are not under-using exemptions or over-relying on them. Two: update your SAR response workflow documentation to reflect the new proportionate search standard and the clock-pause right, and train whoever handles those requests on when and how to invoke it. Three: document the intra-group legitimate interest basis for data transfers between Firecrown entities that touch UK personal data — do it in writing, include it in your Records of Processing Activities, and have it ready if the Information Commission exercises its new compelled-interview power. This is exactly the kind of documentation gap that creates problems during an investigation.
+
+
+[GC BENCH]
+
+Legal technology. November was Harvey's most active product month of the year, and the substance of what shipped deserves attention beyond the marketing.
+
+The company held its FORUM Chicago event on November 5. 
+
+At that event, Harvey put agents in the Outlook add-in, which triage email, draft replies, and start first-pass review with the lawyer approving each step, and opened early access to Intake, which routes contract requests that arrive by email, and to a fact graph for litigation and investigations.
+
+
+
+The Outlook integration is the item with the most practical near-term relevance for a GC who handles a wide range of incoming commercial and regulatory matters. 
+
+Harvey Agents for Outlook can work across a single email or your entire inbox, acting as your legal AI assistant to handle recurring tasks.
+
+
+
+The more structurally significant product is the fact graph. 
+
+Harvey co-founder and CEO Winston Weinberg described it as a tool designed to address the context problem in legal AI.
+
+ The idea is that instead of starting each matter from scratch, the system builds and maintains a living factual record that agents can draw on. For a GC managing recurring matters across multiple brands — contracts, regulatory responses, IP licensing — the ability to have the system remember context across matters rather than re-establish it every time is the gap that has made general-purpose AI genuinely frustrating for in-house work.
+
+
+
+Harvey also introduced Cite Check, a tool designed to automate the verification of citations, quotes, and pin cites in legal documents. Set to enter early access later this year, Cite Check scans entire briefs, identifies citations, and cross-references them with authoritative sources including US case law.
+
+ For media lawyers who spend time reviewing outside counsel briefs in copyright and defamation matters, citation verification that runs automatically is a meaningful quality control layer.
+
+
+
+Harvey also expanded regulatory horizon scanning to cover Latin American jurisdictions and added more than two hundred sixty-five new sources worldwide.
+
+ For Firecrown's UK operations, the regulatory monitoring question is live — the Information Commission's guidance updates are coming in rolling tranches as it implements the Data Use and Access Act, and having a system that can flag those automatically has genuine operational value.
+
+The practical filter for a solo or small in-house team: Harvey's pricing is enterprise, its setup is complex, and several of the most interesting new features remain in early access. The right question is not whether to adopt Harvey wholesale, but which specific workflow — incoming contract intake, SAR response drafting, or regulatory monitoring — has enough volume and enough repetition to justify the integration investment. Run that calculation before the next budget cycle.
+
+
+[INDUSTRY ANGLE]
+
+Freight, aviation, and marine — the economic signals that sit closest to the core of what Firecrown's brands cover.
+
+On trucking, Craig Fuller's read published Monday on FreightWaves was notably calm. 
+
+The freight market is currently a Goldilocks scenario for many, with stable conditions and improved capacity for shippers. Rejection rates rose heading into the Thanksgiving holiday and tracked well above year-ago levels, but the surge lacked the aggressive momentum seen in the same period last year — a signal that the truckload market has settled into an unusually stable groove.
+
+
+
+
+
+Fuller put it directly: "I could argue that this is the most boring market that we have covered in years because things just aren't moving."
+
+ But he was explicit about what breaks that calm. 
+
+A major winter storm would shut down motor carriers, disrupt freight flows, and hand shippers significant headaches — turning a Goldilocks market into a crisis almost overnight.
+
+ 
+
+Insights from the SONAR Truckload Rejection and Volume Indexes reveal the calm before a potential storm, especially with Super El Niño's influence on winter weather and capacity.
+
+ Earlier in November, the SONAR data showed a brief surge: 
+
+truckload freight demand climbed nearly five percent week over week as of November 9th, pushing the FreightWaves SONAR Tender Volume Index to eleven thousand six hundred from just under eleven thousand on October 22nd. Van spot rates reached three dollars and forty-nine cents per mile, up from three forty-four in September.
+
+
+
+On marine, the picture is a tale of two routes. 
+
+The Drewry World Container Index dropped to four thousand and thirty-two dollars per forty-foot container as Transpacific rates declined for an eighth straight week. Shanghai-to-New York spot rates fell seven percent to seven thousand six hundred fifteen dollars.
+
+ But the structural context is that those declines are from extraordinary highs. 
+
+Despite the softening in October and November, average spot rates to the US West Coast remain up three hundred ten percent compared with pre-Hormuz crisis levels from February 28. Into the US East Coast, average spot rates are up two hundred eighty-three percent.
+
+ The Strait of Hormuz disruption earlier this year created a rate shock that has not unwound. 
+
+Container ship transits through the strait increased from three hundred five in August to four hundred sixty-three in October, but that trend has since turned, with the seven-day average falling twenty-eight percent from a peak in late October to mid-November.
+
+
+
+On aviation, the economic story this quarter is fuel absorbing revenue gains that would otherwise translate into profit. 
+
+American Airlines grew third-quarter revenue by two point six billion dollars and still booked a three hundred thirty-four million dollar pre-tax loss. Fuel alone added one point nine billion to its bill, and the remaining seven hundred million dollars of revenue growth had to carry every other cost line.
+
+ 
+
+As industry profitability comes under pressure, carriers are increasingly prioritizing revenue quality, passenger segmentation, and the financial productivity of limited aircraft capacity over the traditional pursuit of volume.
+
+ For FLYING's commercial context — aircraft ownership, charter, general aviation advertising — the pressure on network carriers to push premium products is creating a parallel shift in how high-net-worth aviation consumers think about access to aviation. That is a readership dynamic worth watching.
+
+
+[CLOSING BRIEF]
+
+Three things on the watch list heading into the week.
+
+One: December 5, the OpenAI versus ANI hearing at the Delhi High Court. 
+
+The case concerns a question AI companies are fighting worldwide: whether publishers can sue in the countries where chatbots are used, or only where the models are built and trained.
+
+ Whatever the Delhi court signals on jurisdiction, it will be cited in every other jurisdiction where the same question is pending — and that includes the cases touching FreightWaves' and FLYING's editorial content.
+
+Two: watch for the FTC's next move on the Impersonation Rule advance notice. The comment period closed November 30. 
+
+The agency is weighing changes to the Impersonation Rule, a separate rule, or non-regulatory measures, and the outcome is open.
+
+ Any rule that creates affirmative duties for platforms to screen advertisers reshapes the ad supply chain that every ad-supported Firecrown title depends on.
+
+Three: the Information Commission's rolling guidance under the Data Use and Access Act continues to land in tranches. 
+
+The explanatory note to the latest commencement regulations, made November 4, notes these are the tenth set of commencement regulations made under the 2025 Act.
+
+ There are still provisions not yet in force, including aspects of the electronic trust services and digital verification framework. Keep the ICO's hub page on a weekly check until that guidance stabilizes.
+
+
+[SIGNOFF]
+
+That is Morning Docket for Wednesday, December 2, 2026. The show is produced for Barrister Darren Caputo at Firecrown. Tomorrow's monitor covers any movement from the Delhi High Court, the first read on December freight tender volumes from SONAR, and any reaction from the SEC to its executive compensation disclosure comment tracker. Have a productive day.
+END OF EPISODE.
