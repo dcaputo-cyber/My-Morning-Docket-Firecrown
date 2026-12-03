@@ -1,0 +1,295 @@
+MORNING DOCKET — Thursday, December 3, 2026
+A daily brief for the general counsel of a media company.
+
+Now I have comprehensive, well-sourced, real-world research across all topic categories. Let me write the full Morning Docket script.
+
+[COLD OPEN]
+
+Three storylines converging this morning tell you something about where the law is headed. A New Delhi courtroom is about to decide whether a publisher can sue an AI company in the country where readers click, or only where the servers sit. The SEC just dropped its biggest rewrite of executive pay disclosure in twenty years. And Craig Fuller is calling the freight market the most boring he has covered in years — which, in freight, is never quite a compliment and never quite the whole story.
+
+It is Thursday, December third, twenty twenty-six. This is Morning Docket.
+
+[INTRO]
+
+Good morning, Darren. We have a full ledger today. In the headline roundup: the OpenAI-ANI copyright jurisdictional fight heads to oral argument in Delhi tomorrow, California regulators hit record CCPA enforcement numbers, the FTC sharpens its sights on advertising platforms that optimize impersonation ads, the ICO completes its transformation under the Data Use and Access Act, and the SEC's executive compensation reform is now in formal comment. In the deep dive, we go deep on that SEC proposal and what it means for Firecrown's disclosure calendar. In the GC Bench, Harvey crosses fifteen-and-a-half billion dollars in valuation and we look at what that tells you about the in-house AI stack decision right now. In the industry angle, we have the freight market's deceptively stable December picture, global maritime trade at zero growth for the year, and a double air cargo peak building out of Asia. Watch list closes it out.
+
+[HEADLINE ROUNDUP]
+
+First. The OpenAI-ANI copyright jurisdictional question is going before a panel of the Delhi High Court tomorrow, December fifth. 
+
+OpenAI has asked the court to rule that India's copyright law cannot cover AI training done on servers abroad, challenging a finding that could expose global AI firms to lawsuits from Indian publishers.
+
+ The underlying dispute was brought by Indian news agency ANI. 
+
+A judge held in July that OpenAI's use of ANI's content to train ChatGPT was protected by a fair-dealing exemption for research, but that Indian copyright law applied because the content was accessed from India.
+
+ 
+
+OpenAI argues that accessing material by itself does not amount to copyright infringement, and that the conduct at issue in the training claim took place on servers outside India, so Indian copyright law should not apply.
+
+ 
+
+ANI argues that training begins with obtaining material from its website in India, a step it considers sufficient for Indian law to apply.
+
+ This extraterritoriality argument is the same one playing out in Ontario, in California, and before the CJEU. For media companies with global readership, the outcome in Delhi matters. If access from a country is sufficient to trigger that country's copyright regime, the compliance map for AI licensing becomes dramatically more complex.
+
+Second. The November copyright litigation wave is worth cataloguing because the volume is now industrialized. 
+
+On November fourth, three lawsuits were filed against Elon Musk's xAI company by academic publisher Cognella, author John Carreyou, and book publisher Chicken Soup for the Soul.
+
+ 
+
+On November sixth, Eight Mile Style and Martin Affiliated filed a complaint against Suno over the unlicensed scraping, copying, and ingesting of their copyright-protected music to train and commercialize Suno's AI music platform.
+
+ And today, December third, that Suno litigation expanded. 
+
+PRS for Music has joined Koda in existing legal proceedings before Denmark's Eastern High Court against Suno, which is accused of training and operating its generative AI system on copyright-protected music without authorisation or payment.
+
+ 
+
+Koda and PRS for Music are demanding transparency over training datasets, prior permission from rightsholders, and fair financial compensation.
+
+ For a media company whose brands produce original audio and written content, the demand for training data transparency is the clause you want in any AI partnership agreement right now.
+
+Third. California's CCPA enforcement trajectory is worth internalizing. 
+
+California announced seventeen-point-one million dollars in CCPA fines in twenty twenty-six — more than double the seven-point-nine million from every earlier year combined.
+
+ 
+
+Of the fourteen settlements to date, the Attorney General led seven, CalPrivacy brought six, and one — the General Motors case — was a joint action.
+
+ 
+
+The General Motors settlement is the Attorney General's first action on the principle that businesses cannot retain data and reuse it for an unrelated purpose
+
+ — which is a data minimization theory that has direct implications for how publisher audience data gets used in ad targeting workflows. 
+
+Regulators have also prioritized dark patterns — manipulative interface designs that discourage consumers from exercising their rights.
+
+ If your brands are running cookie banners with pre-ticked boxes or using friction-heavy opt-out flows, that is the enforcement pattern to watch.
+
+Fourth. The UK regulatory picture is maturing under the Data Use and Access Act. 
+
+The DUAA is now in force, with most provisions commenced on February fifth of this year, the complaints requirement on June nineteenth, and the ICO's governance reforms on September thirtieth.
+
+ 
+
+The regulator is now formally the Information Commission, following the abolition of the office of Information Commissioner on September thirtieth.
+
+ Although the regulator still calls itself the ICO. 
+
+Since June nineteenth, every organisation handling personal data has been under a statutory duty to run a data protection complaints process — acknowledge within thirty days, investigate, and report the outcome back without undue delay.
+
+ 
+
+The DUAA also aligns the UK GDPR and PECR enforcement regimes, increasing regulatory exposure under PECR to potential fines equivalent to the UK GDPR.
+
+ 
+
+The ICO has indicated that cookie compliance will be a renewed area of enforcement, particularly where organisations fail to offer meaningful opt-outs or rely on ambiguous statistical purposes.
+
+ For Firecrown's UK-touching brands, that PECR fine alignment is the change with the most immediate financial bite.
+
+Fifth. The FTC's attention is now turning explicitly to platforms that optimize advertising in ways that enable impersonation and fraud. 
+
+The Commission is considering whether digital platforms should be liable when their advertising tools create, target, or optimize advertisements that impersonate governments or businesses.
+
+ 
+
+FTC Deputy Director White has repeatedly noted the incentives of platforms to maximize clicks and engagement without internalizing the costs — stating that consumer deception is an externality that needs to be addressed.
+
+ Separately, 
+
+the FTC has issued a proposed enforcement policy statement targeting businesses that use consumer personal data to set individualized prices
+
+ — a move that will affect how programmatic advertising is explained to consumers. For media companies selling programmatic inventory, the question of whether your DSP is now a potential co-respondent in an FTC action is worth raising with your ad tech vendors.
+
+Sixth. 
+
+On November thirteenth, the SEC proposed sweeping amendments to the executive and director compensation disclosure requirements in Item 402 of Regulation S-K.
+
+ We will cover this more fully in the deep dive, but the headline is that 
+
+if adopted, these would be the most significant executive compensation disclosure reforms since two thousand and six.
+
+
+
+[DEEP DIVE]
+
+The SEC's proposed overhaul of Item 402 of Regulation S-K deserves ten careful minutes, because it touches the proxy statement, the Form 8-K disclosure calendar, and the internal governance work your board's compensation committee does every year.
+
+Here is what the proposal actually does. 
+
+It aims to make executive and director compensation disclosure more principles-based and to reduce compliance burdens, while maintaining disclosure of material information.
+
+ The scope of "named executive officers" shrinks substantially. 
+
+The proposed amendments would limit named executive officers to the principal executive officer and principal financial officer, reducing the group from typically five or more individuals to two in most cases.
+
+ That is a consequential change in both the volume of disclosure and the internal processes required to produce it.
+
+The table architecture changes fundamentally. 
+
+The proposed rule would replace the current executive compensation tables, including the Summary Compensation Table, with three new primary compensation tables: the Earned Compensation Table, the Granted Compensation Table, and the Status of Equity Awards Table.
+
+ The logic behind the redesign is to separate what executives were given from what they actually earned — a distinction that the existing Summary Compensation Table blurs, particularly for equity-heavy compensation structures.
+
+The pay-versus-performance disclosure requirement is significantly simplified. 
+
+Pay-versus-performance disclosure would be limited to describing the relationship between executive compensation actually paid and the company's cumulative total shareholder return across three years rather than five years, and total shareholder return would be the only performance measure required to be presented.
+
+ The clawback and pay-ratio disclosures are also being streamlined. 
+
+The proposal would significantly scale back pay-versus-performance, pay-ratio, and clawback disclosures and give registrants using long-form registration statements up to one hundred twenty days after fiscal year end to provide executive compensation disclosure.
+
+
+
+For directors specifically, 
+
+the prescribed Director Compensation Table would be eliminated, but quantitative disclosure for each director would remain.
+
+ And two existing requirements would go away entirely: 
+
+the compensation risk disclosure required under Item 402(s) and the Item 402(x) disclosure with respect to equity awards granted close in time to the release of material nonpublic information.
+
+
+
+Practically, what does this mean? 
+
+Commenter surveys cited in the release suggest that limiting disclosure to the principal executive officer and principal financial officer could cut the time spent preparing executive compensation disclosure by thirty to sixty percent.
+
+ That is a meaningful workload reduction for the in-house team and for outside counsel.
+
+However, the proposal is not purely a gift. The shift to a materiality-based, principles-driven framework requires judgment calls where rule-based compliance used to provide certainty. When the form says "disclose material information," lawyers and compensation consultants have to decide what is material. That is a conversation you now need to have affirmatively, rather than relying on a checklist.
+
+Also worth noting: 
+
+the SEC has simultaneously started the process to rescind its stockholder proposal rule, expand discretionary voting authority, and modernize proxy solicitation rules — changes that could affect other aspects of proxy solicitation, including discretionary voting authority for certain proposals omitted from proxy materials.
+
+ 
+
+The SEC's proposed repeal of Rule 14a-8 could curb ESG and DEI activism through shareholder proposals and return corporate governance authority to the states.
+
+ That is a separate proceeding but one that runs in parallel with the Item 402 reform and together they represent the most significant reconstitution of the SEC's governance disclosure architecture since the post-Enron era.
+
+Three concrete actions for you, Darren.
+
+One. The comment period on the Item 402 proposal is open. Even as a private company, Firecrown has interests here. If Firecrown ever pursues a public market exit or a SPAC, legacy disclosure architecture will apply. And your outside compensation counsel's time estimates for proxy prep may need to be rebuilt from scratch. Consider submitting a comment or at minimum reviewing the American Bar Association's comment letter when it drops.
+
+Two. The elimination of the Item 402(x) disclosure — equity grants near MNPI releases — does not eliminate your underlying obligation to manage those situations carefully. It just removes the SEC's visibility into them. This is a good moment to audit your equity plan administration calendar against your earnings release schedule.
+
+Three. The proposed 120-day window for Form S-1 executive compensation disclosure is worth flagging to your CFO now. If Firecrown is planning any registration-statement-triggering transaction in the next 24 months, that timeline expansion changes the planning calendar.
+
+[GC BENCH]
+
+The legal technology market has been moving fast all year, and two data points from the past 90 days sharpen the in-house buying decision.
+
+Harvey closed its latest round in September at a fifteen-and-a-half billion dollar valuation. 
+
+Harvey closed a 550-million-dollar round at a 15.5-billion-dollar valuation, up from 11 billion in March 2026, with co-leads from Lightspeed Venture Partners and Diffusion.
+
+ 
+
+Co-founder Winston Weinberg confirmed Harvey has crossed 400 million dollars in annual recurring revenue, up from roughly 190 million in January.
+
+ 
+
+Harvey leads the category with a 15.5-billion-dollar valuation and 400 million in ARR, serving over 3,000 organizations, including 80 percent of Am Law 100 firms.
+
+
+
+That BigLaw penetration matters for how you think about the in-house market. Harvey's expansion from law firms into corporate legal departments is real, but its pricing and integration model was built for large enterprise practice. 
+
+The in-house counsel AI software landscape in 2026 breaks into four category groups: purpose-built legal AI for in-house counsel, firm-side legal AI, dedicated contract review platforms, and general-purpose AI with legal use cases.
+
+
+
+For a lean in-house team at a media holding company, the architecture question is what to put at the center of the stack. 
+
+Most in-house teams will need more than one tool. The best AI tools for in-house counsel solve the specific problems of corporate legal departments: contract volume, inconsistent review quality, and the need to support multiple business units with limited staff.
+
+
+
+
+
+The use cases cluster around three categories that used to be outside counsel's bread and butter: contract review and analysis, with tools like Ironclad letting in-house teams review, redline, and approve contracts that previously required outside review; legal research; and document review and discovery.
+
+
+
+The practical filter for a GC in your seat is this: Harvey at 15.5 billion is a signal that the category is real and capital is durable — your CFO is not going to ask you whether these tools will exist in three years. But the enterprise pricing and embedded engineering teams Harvey deploys mean it is calibrated for legal departments with very large budgets and very high contract volume. For Firecrown's size, the more productive question may be whether a purpose-built in-house tool anchored in your Word environment handles the volume and complexity you actually face, before you benchmark against BigLaw-grade infrastructure.
+
+One specific note on data governance: 
+
+CoCounsel Legal from Thomson Reuters says content is not used for training, with SOC 2 and ISO 42001 certifications.
+
+ When you evaluate any AI legal tool, that contractual commitment on training data and the audit standard backing it should be on your checklist, particularly given the copyright training litigation you are tracking on behalf of Firecrown's content brands.
+
+[INDUSTRY ANGLE]
+
+Craig Fuller put the freight market in a phrase this week that is both accurate and interesting. 
+
+Rejection rates rose heading into the Thanksgiving holiday and tracked well above year-ago levels, but the surge lacked the aggressive momentum seen in the same period last year. Fuller said the truckload market has settled into an unusually stable groove and called it, quote, "the most boring market that we have covered in years because things just aren't moving."
+
+
+
+
+
+Fuller said the critical question now is whether December, January, and February sustain that volume or give it back — a pattern that will shape shipper and carrier strategy heading into 2027. He cautioned that shippers should not read stability as permanence, noting his sources indicate shippers are "on notice," having found capacity more difficult to secure this year than in prior years.
+
+
+
+
+
+According to FreightWaves' State of the Industry report released yesterday, truckload capacity remains tight heading into peak season, with tender rejections at 13.27 percent and limited evidence of meaningful capacity growth. Dry van spot rates are averaging three dollars and fifty-five cents per mile, up 52 percent year over year.
+
+
+
+The intermodal picture is a useful contrast. 
+
+Intermodal continues to offer a compelling alternative to truckload, with international volumes up nearly 15 percent year over year and average pricing approximately 29 percent below truckload.
+
+ But Fuller has flagged that this pricing gap will close. 
+
+Truckload provides the effective ceiling for intermodal rates — railroads cannot price too far below trucking without risking margin erosion, but they also cannot ignore a tightening over-the-road market forever. As spot truckload strength persists, intermodal providers will face pressure to adjust.
+
+
+
+On the marine side, the UNCTAD Review of Maritime Transport dropped this week with a stark headline. 
+
+Global maritime trade is forecast to record zero growth in 2026, following growth of 1.9 percent in 2025 and 3.9 percent in 2024.
+
+ 
+
+Despite stagnant physical trade volumes, demand for maritime transport measured in tonne-miles is projected to increase by 1.5 percent in 2026, reflecting longer shipping routes caused by geopolitical tensions and navigation restrictions along key maritime corridors.
+
+ On the ocean rate side, carriers are defending margins into year-end. 
+
+Carriers are responding with blank sailings to withdraw capacity and prop up rates, and a transpacific General Rate Increase announced for December fifteenth.
+
+
+
+For air cargo — relevant if any of Firecrown's commercial freight intelligence audience is planning for Q1 — the picture out of Asia is active. 
+
+U.S. importers could drive a second rush for air freight from Asia in January as they move shipments ahead of potential new tariffs. Dimerco expects the first wave of bookings before Christmas, when electronics exporters are already competing for space.
+
+ 
+
+Of the top seven origins for U.S. air imports, proposed tariff rates run from 15 percent for Europe, Japan, and Taiwan up to around 25 percent for India and around 35 percent for Vietnam. China could see an increase to around 48 percent in total with existing duties.
+
+ That pre-tariff pull-forward is a FreightWaves story and a FreightWaves audience story, and SONAR's inbound volume indicators should start showing those signals within the next two weeks.
+
+[CLOSING BRIEF]
+
+Three things on the watch list as you head into the week.
+
+One. The Delhi High Court hearing on December fifth in OpenAI versus ANI is a marker case for extraterritorial copyright jurisdiction. The question of whether a publisher can sue where readers access content — rather than where training servers sit — will shape how every AI content licensing deal is structured globally. Watch for the judgment or any oral argument readout.
+
+Two. The SEC's Item 402 comment period is now open following the November thirteenth proposal. The comment window typically runs sixty days, which puts the deadline in mid-January. If Firecrown has any governance interest in influencing how executive pay disclosure evolves — particularly around the director compensation table elimination and the shrinkage of the named executive officer group — the comment letter window is now.
+
+Three. The CalPrivacy data minimization enforcement pattern — the General Motors theory that you cannot retain data and repurpose it for unrelated uses — is the CCPA enforcement theory most directly relevant to media company audience data operations. If your brands are holding reader data collected for subscription conversion purposes and that data is also feeding programmatic audience segments, that is the fact pattern the California AG is building cases around. A data flow audit anchored to stated collection purposes, rather than just consent mechanics, is the right project for Q1.
+
+[SIGNOFF]
+
+That is Morning Docket for Thursday, December third. Thank you for the commute time, Darren. We will be back tomorrow with any movement out of the Delhi court and a look at the first full week of SEC twenty-three-hour trading readiness disclosures. Take care.
+END OF EPISODE.
