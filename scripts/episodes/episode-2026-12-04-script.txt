@@ -1,0 +1,239 @@
+MORNING DOCKET — Friday, December 4, 2026
+A daily brief for the general counsel of a media company.
+
+I now have comprehensive research across all the required topic areas. Let me write today's Morning Docket script.
+
+[COLD OPEN]
+
+Three things converged this week that any media holding company general counsel should sit with on a Friday morning. The Third Circuit handed publishers their most useful appellate precedent yet on AI training and copyright. The SEC proposed what it is calling the most significant rewrite of executive compensation disclosure rules since 2006. And out on the freight lanes, Craig Fuller says this is the most boring market FreightWaves has ever covered — and in freight, boring has a habit of ending badly and fast. It is Friday, December 4, 2026. Let's get into it.
+
+[INTRO]
+
+Good morning. I'm your Morning Docket anchor for Friday, December the fourth. This week, we watched the AI copyright litigation map expand across three continents, the UK's newly restructured data regulator signal sharper teeth under the Data Use and Access Act, and the FTC's personalized pricing enforcement statement work its way toward a final posture — one with direct implications for subscription and digital media businesses. We also have a full deep dive today on the SEC's sweeping overhaul of executive compensation disclosure under Item 402 of Regulation S-K. That is a proposed rule with real governance homework attached, even for private companies watching the trajectory. And we close, as always, with the freight, aviation, and marine economic signals most likely to move through the supply chains your Firecrown brands cover every day. Here is what landed this week.
+
+[HEADLINE ROUNDUP]
+
+First. The AI copyright training war just added a new front, and it has everything to do with geography. OpenAI is now asking the Delhi High Court to rule that Indian copyright law cannot reach AI training conducted on servers outside of India. The case was brought by ANI Media, one of India's largest news agencies, which alleges that OpenAI used its journalism to train ChatGPT without authorization. 
+
+OpenAI filed its application on November 21st, in proceedings brought by ANI Media, which alleges that OpenAI's service uses its news content without permission. OpenAI's position is that training carried out on servers outside India falls beyond the territorial scope of Indian copyright law.
+
+ This is not an isolated filing. The same week, 
+
+a Canadian federal court struck the authors' amended statement of claim against Meta over Llama training for lack of jurisdiction, without deciding whether the training itself would have infringed. On that first-instance ruling, Canadian authors have limited domestic statutory remedies where all copying and training take place offshore.
+
+ The pattern is clear: AI developers are turning the physical location of servers into their primary legal shield. For a media publisher licensing copyrighted journalism or enthusiast content — which is exactly what Firecrown does across FLYING, Boating and Sailing, and Trains.com — the extraterritoriality defense is not a theoretical problem. If your content is being scraped and your legal claim depends entirely on where the scraping resolves, the jurisdiction where you file matters enormously. Watch the ANI ruling closely.
+
+Second. That brings us to the case that just gave publishers their clearest appellate ammunition yet on domestic soil. 
+
+On September 29th, a three-judge Third Circuit panel affirmed the lower court decision in Thomson Reuters v. ROSS Intelligence, in a landmark copyright ruling concerning artificial intelligence, the fair use defense, and legal search tools.
+
+ 
+
+The Third Circuit found ROSS's use commercial and minimally transformative at best, because both companies used the headnotes to build and improve a legal research platform. The court framed its decision narrowly, emphasizing that ROSS's tool could not generate original expression and was built to substitute for Westlaw.
+
+ Two things to hold at the same time here. First, this is the first federal appellate ruling on fair use in AI training, and it went against the AI developer. Second, 
+
+the Third Circuit explicitly distinguished ROSS Intelligence's AI product from systems that can generate original expression, leaving the central generative AI debate unresolved.
+
+ So for Firecrown's purposes: the Third Circuit decision is useful precedent if you are arguing that an AI system directly substituted your content for a competing product. It is less clearly useful against a general-purpose large language model. Nonetheless, it is the strongest appellate card publishers now hold.
+
+Third. California's privacy enforcement machine is running at a pace that did not exist two years ago. 
+
+The CCPA and CPRA enforcement tracker now shows twelve enforcement actions in 2026 alone, totaling eighteen point one million dollars in penalties.
+
+ 
+
+In the first quarter of 2026 alone, California regulators issued over four million dollars in fines across three enforcement actions, covering Disney at two point seven five million, PlayOn Sports at one point one million, and Ford at three hundred seventy-five thousand dollars.
+
+ The enforcement themes are consistent and tightening. 
+
+Regulators are focused on dark patterns — manipulative interface designs that discourage consumers from exercising their rights — and on data broker accountability, with enforcement sweeps focused on registration requirements continuing under the Delete Act.
+
+ For digital media companies with California traffic, the operative risk right now is opt-out mechanism integrity. If your consent management platform does not cleanly honor Global Privacy Control signals, that is exactly where the California Privacy Protection Agency, now rebranded as CalPrivacy, is looking. 
+
+Twenty states now have comprehensive consumer privacy laws in effect, Congress has not passed a preemptive federal standard, and regulators have moved decisively from issuing guidance to writing checks.
+
+
+
+Fourth. On the other side of the Atlantic, the UK's data protection framework completed its most significant structural change in years, and many in-house teams are still catching up. 
+
+The tenth commencement regulations under the Data Use and Access Act were made as recently as November 4th of this year, and the Information Commission — which is what the ICO is now formally called — confirms that all provisions affecting data protection law and the Privacy and Electronic Communications Regulations are now in force.
+
+ 
+
+The regulator abolished the office of Information Commissioner and transferred its functions on September 30th. The regulator still calls itself the ICO.
+
+ Two things matter practically for a UK-touching media business. 
+
+The DUAA aligns the UK GDPR and PECR enforcement regimes, increasing regulatory exposure under PECR to potential fines equivalent to the UK GDPR. The ICO has indicated that cookie compliance will be a renewed area of enforcement, particularly where organizations fail to offer meaningful opt-outs or rely on ambiguous statistical purposes.
+
+ And 
+
+in December, the ICO published updated guidance on data subject access requests, confirming that controllers may stop the clock on the one-month response deadline where further clarification is reasonably required from the data subject.
+
+ That clock-stop clarification is operationally important for any UK-facing brand managing reader data inquiries.
+
+Fifth. The FTC's personalized pricing enforcement policy statement is now past its comment period and moving toward finalization, and it has a sharp edge for any subscription or e-commerce operation using behavioral data to set prices. 
+
+On August 19th, the FTC announced it was seeking public comment on a proposed enforcement policy statement regarding personalized pricing, which it describes as the use of personal data to set prices of goods and services based on the amount a company believes an individual consumer is willing to pay.
+
+ 
+
+The Commission signaled it will enforce Section 5 of the FTC Act against businesses that use consumer data to set individualized prices without adequate disclosure.
+
+ 
+
+The policy statement signals that the FTC may pursue enforcement actions against companies that use location data, browsing history, demographic information, purchase history, loyalty program data, or other consumer data to set individualized prices without adequate transparency. Companies that rely on algorithmic or AI-driven pricing tools may risk enforcement action if those tools adjust prices based on personal data without corresponding consumer disclosures.
+
+ For Spacestore's e-commerce operation, and for any subscription pricing that varies by audience segment, this is a direct compliance prompt. If your pricing algorithm is touching behavioral data without a disclosed consumer-facing explanation, that gap needs to close.
+
+Sixth. Business Insider announced a major organizational restructuring this week that crystallizes a larger industry pivot. 
+
+Business Insider is reorganizing its journalism into two missions it calls Depth and Reach, and shifting its commercial model toward cross-media partnerships built around franchises, talent, and events. The company acknowledged that its successful model was built on reach alone. Its planned subscription tier and a 2027 model letting franchise anchors share in franchise value would move revenue away from traffic-based advertising toward direct and partnership income.
+
+ This is the most concrete example yet of what the Reuters Institute has been saying all year: 
+
+subscriptions and memberships will remain the single most important revenue stream for news publishers in 2026, as the industry doubles down on paid content, branded advertising, and live experiences to offset sliding platform traffic and growing AI disruption. Upmarket, subscription-led publishers with strong direct traffic see a path to sustainability, while organizations still reliant on advertising, print, and platform referrals remain significantly more exposed.
+
+ The Firecrown portfolio spans both sides of that line, which is precisely what makes the question of brand-specific monetization architecture worth revisiting before the new year.
+
+[DEEP DIVE]
+
+Today's deep dive is the SEC's proposed overhaul of executive compensation disclosure under Item 402 of Regulation S-K. This is a proposed rule, not yet final. But it is a five-hundred-and-forty-page release, and it represents the most ambitious rewrite of executive pay disclosure rules since 2006. Even for a private company general counsel, the trajectory matters.
+
+Here is what happened and why. 
+
+On November 13th, in a release running more than five hundred and forty pages, the SEC proposed the biggest rewrite of the executive and director pay disclosure rules in Item 402 of Regulation S-K.
+
+ This is not a technical amendment. 
+
+The SEC proposed a comprehensive rewrite of Item 402 of Regulation S-K, which governs executive and director compensation disclosure. If adopted, the proposal would be the most significant change to these rules since 2006.
+
+
+
+This builds on a year-long process that began when Chairman Paul Atkins signaled deregulatory intent in January. 
+
+In a statement, Atkins said that today, the disclosure that companies provide in response to the myriad requirements of Regulation S-K does not always reflect information that a reasonable investor would consider important in making an investment or voting decision.
+
+ 
+
+The SEC is seeking to streamline the disclosure requirements of Regulation S-K to elicit the disclosure of material information while avoiding compelling an avalanche of immaterial information that would neither protect investors nor facilitate capital formation.
+
+
+
+The November proposal now gives that philosophy concrete form at the most politically sensitive point in the existing framework: how public companies disclose who gets paid what, and how those decisions connect to business strategy. 
+
+Under the proposal, only individuals who served as principal executive officer or principal financial officer during the last completed fiscal year would be named executive officers, including interim officers and mid-year successors. Companies could choose to include other executives, but they would have to show them in all three new tables. Smaller reporting companies and emerging growth companies would also report only on the PEO and PFO.
+
+
+
+The comment period is running now, and the institutional investor community is already flagging concerns that voluntary disclosure of a narrower executive population could obscure material pay practices at the second tier of management. 
+
+Commenters could prompt the SEC to expand the named executive officer definition in the final rule, but even if the proposed population remains limited to the principal executive and financial officers, companies may face investor pressure to voluntarily offer supplemental disclosure about a wider executive population.
+
+
+
+What does this mean for a general counsel at a private media holding company? Three things.
+
+First, Firecrown is private, so the proposed rule does not bind it directly. But it does set the standard that sophisticated minority investors, lenders, and potential acquirers will increasingly use as a benchmark for what adequate executive compensation disclosure looks like. If Firecrown is ever in a position of needing to show its governance practices to a strategic buyer or institutional debt provider, alignment with the direction of SEC thinking on materiality-driven disclosure strengthens the picture.
+
+Second, the proposed move toward a more principles-based disclosure framework — one that ties executive pay to stated corporate strategy rather than a rigid prescriptive template — is actually more demanding in one respect: it requires companies to articulate a coherent compensation philosophy and document the connection to strategy in writing. That documentation needs to exist before the question is asked, not after.
+
+Third, watch the comment period. The final rule could look materially different from the proposal, especially on the named executive officer definition. The comment deadline is typically sixty days from publication in the Federal Register. Set a calendar flag.
+
+Concrete actions for today. One: brief the board or compensation committee chair on the direction of travel before year-end. Even in a private company, knowing what the SEC considers material to investors helps calibrate what your governance documentation should capture. Two: audit your current executive compensation framework for internal consistency. If your compensation philosophy exists in a board resolution somewhere but has not been updated since your last major brand acquisition, now is the time to reconcile it. Three: if you have outside counsel advising on executive compensation or employment agreements, ask them to flag the November 13th release specifically and assess which elements of the principles-based approach your current practices already satisfy and which represent gaps.
+
+[GC BENCH]
+
+The legal technology developments this week center on Harvey, which has had a dense few days. 
+
+On December 2nd, a top association for corporate legal operations professionals announced that it has partnered with the AI platform Harvey to begin training members in legal engineering, a growing field the group's leadership is eager to formalize.
+
+ This matters because it signals that legal operations roles — the people who sit between general counsel and law firms and manage workflows, technology, and outside counsel spend — are now being credentialed specifically around AI platforms. The implication for in-house teams is that your outside firms and your legal ops vendors are being trained to that platform, which creates alignment pressure if you are on a different stack.
+
+Also this week: 
+
+Trellis announced that its connector is now available in Harvey's Connector Library. Attorneys and legal professionals can now access Trellis' more than two point five billion state trial court records across forty-five states directly within Harvey.
+
+ For a general counsel managing any litigation exposure, particularly contract disputes that end up in state rather than federal court, having that research layer integrated directly into the drafting environment is a meaningful workflow gain.
+
+
+
+Harvey is used by large law firms and by the legal departments of large companies. As of December 2026, Harvey publishes more than two hundred thousand lawyers using the platform, across more than thirty-five hundred law firms and in-house legal teams, in eighty-five-plus countries.
+
+ At that scale, the platform is effectively becoming infrastructure for large firm and enterprise legal practice.
+
+For a lean in-house team at a media holding company, the practical question is not whether Harvey is right for you today — the reported contract size runs fifty thousand dollars or more — but whether the tools your outside counsel are using are building institutional knowledge that stays on their platform rather than transferring to your team. That is a data-portability and institutional-memory question worth raising with your primary outside firms now. 
+
+Harvey hosts more than twenty-five thousand custom agents built by clients. Every agent a firm creates on Harvey is institutional switching cost that raises the exit price for that client.
+
+ The same dynamic applies in reverse: agents your law firm builds using your matter history belong to the relationship. Ask who owns the work product and the underlying prompt libraries.
+
+[INDUSTRY ANGLE]
+
+Freight, aviation, and marine economic signals — this is where FreightWaves, SONAR, and your Trains.com and FLYING franchises have direct editorial and commercial stakes.
+
+On trucking: 
+
+rejection rates rose heading into the Thanksgiving holiday and tracked well above year-ago levels, but the surge lacked the aggressive momentum seen in the same period last year — a signal, according to FreightWaves CEO Craig Fuller, that the truckload market has settled into an unusually stable groove. Fuller characterized it as the most boring market FreightWaves has covered in years because things just are not moving.
+
+ But Fuller is not reading stability as permanence. 
+
+One firm date stands out in the analysis: by December 15th, rejection rates historically accelerate regardless of broader market conditions. As Fuller put it, by far and away, the one thing you can count on, even in a loose environment — which we are not in — by December 15th, rejection rates will start taking off again.
+
+ And the FreightWaves State of the Industry report released December 2nd quantifies the current picture precisely: 
+
+truckload capacity remains tight heading into peak season, with tender rejections at thirteen point two seven percent and limited evidence of meaningful capacity growth. Transportation costs continue to rise, with dry van spot rates averaging three dollars and fifty-five cents per mile, up fifty-two percent year over year. Intermodal continues to offer a compelling alternative, with international volumes up nearly fifteen percent year over year and average pricing approximately twenty-nine percent below truckload.
+
+
+
+On marine: 
+
+after five consecutive decreases, the Drewry World Container Index rose seven percent to four thousand three hundred and eight dollars per forty-foot container this week, driven by higher rates on the Asia-Europe trade route amid strong demand and ongoing port disruptions.
+
+ 
+
+MSC announced an increase in container freight rates from Far East ports to Northern Europe, the Mediterranean, North Africa, and the Black Sea. The new rates take effect December 15th. On the Black Sea route, the cost of shipping a forty-foot container rises by one thousand dollars.
+
+ The divergence between Asia-Europe and Asia-US lanes is the story: transpacific rates remain under downward pressure even as Europe-bound traffic strengthens.
+
+On aviation: 
+
+global commercial aerospace revenue is expected to surge thirteen percent in 2026 and eleven point five percent in 2027 amid higher aircraft deliveries and strong maintenance, repair, and overhaul aftermarket demand, despite geopolitical tensions, mounting fuel costs, and aircraft shortages.
+
+ However, 
+
+American Airlines expects its fuel bill to skyrocket by two point eight billion dollars compared to last year
+
+, and carriers broadly are pruning low-yield December frequencies to protect margins. For FLYING magazine's editorial and commercial lens, the story into 2027 is that the business aviation sector navigated 2026's economic headwinds in decent shape, but political scrutiny of corporate flight departments — paralleling the 2009 playbook — is the emerging risk heading into the new year.
+
+[CLOSING BRIEF]
+
+Three things on the watch list heading into next week.
+
+One: the December 15th freight inflection. 
+
+Dry van rejection rates are near eleven percent — high for a mode covering sixty to sixty-five percent of total tender volume — with spot rates rising broadly across the US.
+
+ FreightWaves has flagged December 15th as the historical trigger date for rejection rate acceleration. If that holds and you have any supply-chain-dependent Spacestore inventory moving in December, the routing guide you filed last month may not hold.
+
+Two: the FTC's personalized pricing enforcement statement. The comment period closed in late September. The final policy statement could arrive any time in the first quarter of 2027. 
+
+California Attorney General Rob Bonta has already opened investigations under the California Consumer Privacy Act's purpose limitation provisions, treating pricing-related data use as potentially exceeding disclosed purposes.
+
+ The state enforcement pressure does not wait for the FTC's final word. If any Firecrown brand or Spacestore is running algorithmic subscription or product pricing that varies by audience segment using behavioral data, this is the moment to audit the disclosure.
+
+Three: the AI training copyright gap between the Third Circuit ruling and the generative AI cases still pending. 
+
+The Third Circuit affirmed that Ross infringed the copyrights in Thomson Reuters's Westlaw headnotes by using them to train an AI-driven legal research tool. The decision marks a significant legal development, while leaving broader questions about AI training and copyright for future cases.
+
+ The publishers now suing OpenAI and Microsoft — including the Seattle Times, Newsday, US News, and Penske Media — are all making arguments on generative AI that the Third Circuit explicitly left open. 
+
+Read alongside the Canadian ruling on jurisdiction the same week, the location of training infrastructure is becoming a front-line fact in AI copyright litigation.
+
+ For Firecrown, the practical question is whether your content licensing agreements — particularly the new AI licensing addenda that have become standard in publishing contracts — are drafted to cover not just training but also retrieval-augmented generation, which is a separate vector of copying that several of the pending complaints now specifically allege.
+
+[SIGNOFF]
+
+That is Morning Docket for Friday, December 4th, 2026. Have a good weekend, and we will be back Monday. If anything breaks over the weekend on the SEC comment period, the FTC pricing statement, or the ANI-OpenAI Delhi ruling, we will lead with it. Travel safely.
+END OF EPISODE.
