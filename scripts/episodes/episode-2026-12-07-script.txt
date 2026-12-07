@@ -1,0 +1,267 @@
+MORNING DOCKET — Monday, December 7, 2026
+A daily brief for the general counsel of a media company.
+
+Now I have sufficient research to write the full Morning Docket script. Let me compose it.
+
+[COLD OPEN]
+
+Two federal courts handed publishers a signal worth reading carefully this past week. On Thursday, December fourth, the Second Circuit revived a copyright lawsuit filed by Raw Story and AlterNet against OpenAI, holding that stripping author names and copyright notices from scraped articles before using them to train ChatGPT was enough injury to bring a claim. The question was not whether training itself is lawful. The question was whether a company may quietly remove the metadata that identifies who owns the words. Courts are answering: probably not without consequence. Meanwhile, in Washington, nine of the country's largest consumer-facing companies are days from their deadline to tell the Federal Trade Commission whether they use personal data to set prices that differ customer by customer. The deadline falls this week. We will explain why both stories matter to a media company with subscriptions, branded advertising, and audience data running through its infrastructure.
+
+[INTRO]
+
+Good morning. It is Monday, December seventh, twenty twenty-six. I am Morning Docket, your Monday briefing for the general counsel's commute. Today we have six headline items moving across your desk, then a deep dive into the Raw Story decision, the DMCA hook that makes it different from the fair use debate, and three things you can do about it before year end. After that, the GC Bench on where legal AI tools stood when the week opened, and our industry angle on the freight market, which FreightWaves is describing in unusually stark terms. Watch list closes us out. Let us begin.
+
+[HEADLINE ROUNDUP]
+
+First. The Second Circuit's Raw Story ruling, December fourth. 
+
+The United States Court of Appeals for the Second Circuit revived a lawsuit by news publishers Raw Story Media and AlterNet Media accusing OpenAI of stripping copyright information from their articles before using them to train ChatGPT.
+
+ 
+
+The ruling allows the publishers to continue pursuing claims under Section twelve-oh-two of the Digital Millennium Copyright Act, which restricts unauthorized removal of copyright management information. That information can include an article's title, author, copyright owner, and usage terms.
+
+ 
+
+The decision does not determine whether OpenAI infringed copyright or whether training on the articles qualifies as fair use.
+
+ What it does do is open a second legal track that sidesteps the fair use debate entirely. 
+
+The ruling reopens a route for publishers to bring DMCA claims over AI training data, where statutory damages run from two thousand five hundred dollars to twenty-five thousand dollars per violation.
+
+ For a company whose brands publish editorial content under bylines, this matters.
+
+Second. The FTC's surveillance pricing deadline. 
+
+The spotlight on so-called surveillance pricing grew more intense after the Federal Trade Commission ordered nine companies to provide detailed information on how personal data and AI are used to set consumer prices and worker compensation.
+
+ 
+
+Under Section six-b of the FTC Act, the agency sent orders to Delta, United, JetBlue, Lyft, Uber, DoorDash, Instacart, Target, and Walmart.
+
+ 
+
+All nine companies must file responses within forty-five days of receiving the orders, placing most deadlines in mid-December twenty twenty-six.
+
+ The FTC is not charging anyone. This is a study order. But it has teeth. 
+
+Personalized pricing is not necessarily illegal, but companies that fail to disclose their use of it could violate federal consumer protection laws. In August, the FTC proposed an enforcement policy statement explaining how undisclosed personalized pricing could be considered an unfair or deceptive business practice.
+
+ If you operate subscription tiers, e-commerce, or digital advertising with dynamic pricing logic tied to user data, this trajectory deserves attention.
+
+Third. CalPrivacy and the Opt-Out Preference Signal rulemaking. 
+
+The California Privacy Protection Agency has opened a formal comment period on Opt-out Preference Signals, running from December fourth through January twentieth, twenty twenty-seven at five in the afternoon Pacific time.
+
+ 
+
+If your business sells or shares personal information and your site does not respond to Global Privacy Control, you are in violation, even if you have a cookie banner.
+
+ This rulemaking codifies enforcement expectations that are already in play. 
+
+California CCPA enforcement has topped thirty million dollars through November twenty twenty-six. Fines were slowly handed out between twenty twenty-two and twenty twenty-four but have spiked dramatically in twenty twenty-five and twenty twenty-six once CalPrivacy's Enforcement Division went fully live and the California Attorney General wrapped up targeted investigative sweeps into streaming services and connected vehicles.
+
+ The comment period closes January twentieth. If you have not tested your sites for GPC compliance, now is an operative deadline.
+
+Fourth. The UK Information Commission and the DUAA transition. 
+
+The tenth and final set of commencement regulations under the Data Use and Access Act was made on November fourth, twenty twenty-six. The Information Commission's hub page now says that all provisions affecting data protection law and PECR are in force.
+
+ And the regulator itself has changed its legal form. 
+
+The regulator is now the Information Commission. The office of Information Commissioner was abolished on September thirtieth, twenty twenty-six, and its functions transferred to the new body corporate. The regulator still calls itself the ICO.
+
+ 
+
+In December, the ICO published updated guidance on Data Subject Access Requests, which aims to interpret changes introduced in the DUAA.
+
+ For UK-facing brands, the PECR fine ceiling has risen. 
+
+The Data Use and Access Act increased penalties to five million pounds or four percent of turnover.
+
+ FLYING, Boating, and Trains.com all have UK readership. This regulator now has sharper tools and has indicated cookie compliance will be a priority.
+
+Fifth. The SEC's proposed overhaul of executive compensation disclosure. 
+
+On November thirteenth, twenty twenty-six, the Securities and Exchange Commission issued proposed amendments to Item four-oh-two of Regulation S-K and related rules, the central executive and director compensation disclosure requirements.
+
+ 
+
+The proposed rules would limit Named Executive Officers to only those persons who served as principal executive officer or principal financial officer in the company's fiscal year.
+
+ 
+
+The risk management discussion requirement is eliminated by the proposed rules.
+
+ 
+
+Pay-versus-performance disclosure would become more targeted and less burdensome, while director compensation disclosure would gain flexibility in format but would still require quantitative disclosure about each director.
+
+ This is a deregulatory proposal, not a final rule. But it signals the direction the Atkins Commission is moving, and it matters for Firecrown's governance calendar if any entity under the holding structure is considering accessing public markets.
+
+Sixth. Business Insider's business model pivot, December second. 
+
+Business Insider is reorganizing its journalism into two missions it calls Depth and Reach, and shifting its commercial model toward cross-media partnerships built around franchises, talent, and events. The company says the successful model of the past was built on reach alone. Its planned subscription tier and a twenty twenty-seven model letting franchise anchors share in franchise value would move revenue away from traffic-based advertising toward direct and partnership income.
+
+ This is precisely the architecture that specialist publishing in freight, aviation, and marine has argued for years. The question is whether general digital media can execute what trade and enthusiast publishers have done natively. Watch how Business Insider's subscription launch lands in the first quarter.
+
+[DEEP DIVE]
+
+Let us stay with the Raw Story ruling and unpack what it actually means for a media holding company.
+
+The case began as a Digital Millennium Copyright Act claim under Section twelve-oh-two. That provision is distinct from the main copyright infringement statute. It prohibits removing or altering what the law calls Copyright Management Information, CMI, defined as the name of a work's author, the name of the copyright owner, the terms of a license, and other identifying metadata. The claim is not: you reproduced my article. The claim is: before you fed my article into your training pipeline, you stripped out the byline, the copyright notice, and the terms under which the work was published, and then you proceeded to infringe.
+
+
+
+The publishers alleged that OpenAI used two programs, called Dragnet and Newspaper, to download their articles and then ran text extraction that produced copies without the copyright management information, which were used as training data.
+
+
+
+The Southern District of New York had dismissed the case at the pleadings stage, finding no concrete injury. The Second Circuit disagreed. 
+
+The Second Circuit found the publishers plausibly alleged harm from unauthorized copying during the process of removing the copyright management information.
+
+ 
+
+The ruling reopens a legal route for publishers whose articles were used to build AI training sets, holding that copying alone, without any later distribution, can be the injury needed to bring a claim, at a time when OpenAI is arguing in the same New York litigation that copyright notices were lost only as a side effect of text extraction.
+
+
+
+That last clause matters. OpenAI's characterization of CMI removal as a side effect of text extraction is now a contested question of fact that will go back to the district court and potentially to trial.
+
+Here is the landscape context. 
+
+Two separate federal appeals courts have now ruled against AI companies on copyright issues within a span of weeks.
+
+ 
+
+The Third Circuit upheld a ruling that an AI startup infringed copyright by training its system on a competitor's legal headnotes in a dispute initiated in twenty twenty, when Thomson Reuters filed a lawsuit against ROSS Intelligence.
+
+ 
+
+The panel concluded that unauthorized scraping and training on such data could negatively affect the market value of the copyrighted material, including potential licensing agreements for AI model training.
+
+ And separately, 
+
+Anthropic's copyright case ended with the biggest confirmed AI payout of twenty twenty-six, a one-point-five-billion-dollar deal for authors whose books trained Anthropic's Claude models.
+
+
+
+For the general counsel of a media company that publishes editorial content across multiple brands, the DMCA Section twelve-oh-two theory is in some ways more actionable than a straight copyright infringement claim. Here is why. Statutory damages under Section twelve-oh-two run from two thousand five hundred dollars to twenty-five thousand dollars per violation without having to prove actual damages. If an AI company scraped an archived article on FreightWaves or FLYING and stripped the byline and copyright notice, each article is a potential independent count. The practical question is at what scale do claims aggregate.
+
+What can you do before year end? Three things.
+
+One. Conduct a metadata integrity audit across your editorial archives. The CMI hook in this case was the removal of author names, copyright owner identification, and usage terms from articles. If your content management systems, syndication feeds, or licensing export pipelines have ever stripped bylines or copyright notices, that is a chain of custody question you want to understand before discovery requests arrive. Many CMS migrations do this silently.
+
+Two. Review your robots.txt files and your Terms of Service for all Firecrown brands. The AI web crawlers run by OpenAI, Google DeepMind, and others do not necessarily honor robots.txt, but documentation of your explicit refusal of consent to AI training is relevant to the scienter element in a CMI claim. It also positions you to participate in any licensing pool structures that emerge from this litigation.
+
+Three. Engage your outside IP counsel about whether any of the brands should file a preservation hold letter or a notice to AI developers. In the Raw Story litigation, standing was partly constructed from the publishers' ability to show they were among the targeted sources. Having a documented contemporaneous assertion of rights is more useful before that fight begins than after.
+
+[GC BENCH]
+
+The legal technology market this week is a study in two parallel stories, both worth tracking from the GC chair.
+
+On the adoption side, the market continues its rapid acceleration. 
+
+As of November twenty twenty-six, eighty-three percent of lawyers report using AI, Harvey has been valued at fifteen-point-five billion dollars, Legora at eight-point-eight billion, and courts have logged more than twenty-two hundred AI hallucination cases globally.
+
+ Those two data points belong next to each other.
+
+
+
+Harvey raised two hundred million dollars at an eleven-billion-dollar valuation in March twenty twenty-six and reached three hundred million dollars in annual recurring revenue by May, up from one hundred ninety-five million at the end of twenty twenty-five, roughly fifty-four percent ARR growth in five months.
+
+ The platform is now embedded in the majority of Am Law one hundred firms.
+
+For in-house teams, the tool landscape has sorted itself into clearer categories. 
+
+For most corporate legal teams in twenty twenty-six, Ironclad is the strongest full contract lifecycle management platform, GC AI is the best generalist assistant with published pricing at five hundred dollars per seat per month, and Streamline AI owns legal intake.
+
+ 
+
+CoCounsel is Thomson Reuters' bundled research and AI product, with in-house pricing starting from one thousand six hundred ninety-four dollars ninety cents per month, working in Word and certifying that content is not used for model training.
+
+ The training data commitment is worth verifying contractually if you are an in-house team concerned about your document set.
+
+On the hallucination liability side, 
+
+the aggregate penalty for AI hallucination sanctions reached one hundred nine thousand seven hundred dollars as of one documented sanction described as the first six-figure AI hallucination sanction in U.S. legal history, while the public tracking database listed over sixteen hundred ninety-six global cases including eleven hundred eighty-seven from U.S. courts.
+
+ The critical point for in-house use: 
+
+in every case, the sanctionable conduct was filing unverified AI output, not the use of AI itself.
+
+ That is a supervision and verification standard, not a prohibition.
+
+The practical filter for Firecrown: if you are using any AI tool to draft vendor agreements, licensing terms, employment documents, or regulatory submissions, build a mandatory human verification step into every workflow that touches final output. That step is both the ethical obligation and the liability shield.
+
+[INDUSTRY ANGLE]
+
+The freight market is entering what FreightWaves called, as of November thirtieth, the most stable market it has covered in years. That stability, however, may be temporary, and the data heading into this week tell a tighter story.
+
+
+
+Truckload capacity remains tight heading into peak season, with tender rejections at thirteen-point-two-seven percent and limited evidence of meaningful capacity growth. Transportation costs continue to rise, with dry van spot rates averaging three dollars and fifty-five cents per mile, up fifty-two percent year over year.
+
+
+
+
+
+The Logistics Managers' Index registered seventy-point-four in November, signaling robust expansion for the sixth straight month. Warehousing capacity has dropped to its lowest point since summer twenty twenty-two while prices surge.
+
+ 
+
+The warehousing subindexes showed prices at eighty-two-point-two, utilization at sixty-three-point-two, and capacity at forty-one-point-one.
+
+ At forty-one-point-one, that capacity reading is well into contraction territory.
+
+
+
+Import activity remains strong, with ocean bookings up more than six percent year over year, suggesting continued freight demand heading into twenty twenty-seven. Intermodal continues to offer a compelling alternative to truckload, with international volumes up nearly fifteen percent year over year and average pricing approximately twenty-nine percent below truckload.
+
+
+
+Craig Fuller's December signal is characteristically direct. 
+
+He framed the psychological dynamic facing carriers: after spot rates crested above three dollars per mile, a retreat to two dollars and fifty-eight cents feels deflating even though the number would have been cause for celebration just twelve months ago. The fact that rates went above three dollars a mile net of fuel feels less exciting when you are sitting at two fifty-eight.
+
+ 
+
+Fuller noted that the narrowing spread between spot and contract rates indicates shippers are willing to lock in higher prices to secure capacity, and his message to shippers entering contract season was blunt: if you do not pay up, you do not get to play.
+
+
+
+For Firecrown's editorial teams at FreightWaves and Trains.com, the story heading into twenty twenty-seven is a carrier market that has structural pricing power for the first time in several years. That is both a news story and a commercial context. Advertisers selling to carriers and logistics operators are in a better position than they were eighteen months ago.
+
+One additional product note from SONAR. 
+
+SONAR announced it will launch the Flex Spot Warehousing Index in partnership with Flex, described as a first-of-its-kind benchmark pairing flexible on-demand warehousing with monthly spot pricing, lease equivalent rates, and spot pricing forecasts.
+
+ That is a new data product in a category, spot warehousing, that is acutely relevant given the capacity readings we just walked through.
+
+[CLOSING BRIEF]
+
+Three things on the watch list as this week opens.
+
+First. The CalPrivacy OOPS comment period closes January twentieth. That is the rulemaking on Opt-Out Preference Signals. 
+
+The CPRA's dark pattern rules mean your Reject All button must be as prominent as Accept All.
+
+ Digital media companies with behavioral advertising on their sites should be reviewing site architecture before that window closes and before CalPrivacy's automated detection tools scan them.
+
+Second. The SEC's proposed amendments to Regulation S-K Item four-oh-two are in the public comment phase. 
+
+On November thirteenth, twenty twenty-six, the SEC proposed long-awaited amendments to executive and director compensation disclosure requirements. The proposal follows a June twenty twenty-five roundtable that generated more than eighty comment letters.
+
+ Even if Firecrown's entities are not public reporting companies today, the Atkins Commission's approach to materiality-first disclosure is shaping the standard of care for private governance documentation as well, particularly if any entity is on a path toward a capital event.
+
+Third. Watch the response filings from Walmart, Delta, United, and the others in the FTC's surveillance pricing inquiry. 
+
+Special reports from the nine companies are due by mid-December. The FTC may finalize its personalized pricing policy statement shortly thereafter.
+
+ The implications for digital subscription pricing, ad targeting, and loyalty program data extend well beyond airlines and retail. Any company that pairs user behavioral data with pricing decisions, including subscription discount offers calibrated to engagement signals, is in adjacent territory.
+
+[SIGNOFF]
+
+That is Morning Docket for Monday, December seventh, twenty twenty-six. We are back tomorrow. If a story shifted over the weekend that belongs on this briefing, you know where to find the producer. Drive safely.
+END OF EPISODE.
