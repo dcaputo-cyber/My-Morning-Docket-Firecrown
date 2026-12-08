@@ -1,0 +1,257 @@
+MORNING DOCKET — Tuesday, December 8, 2026
+A daily brief for the general counsel of a media company.
+
+Now I have all the material I need to write today's Morning Docket script. Let me compile it.
+
+[COLD OPEN]
+
+Two lawsuits filed this week bookend a question that every media company's legal team has been dreading: when an artificial intelligence company ingests your journalism, strips it of your name and your copyright notice, and then sells access to the result, is that theft? Yesterday, the New York Times answered that question the only way a publisher can — it went to court, naming SpaceX Super Intelligence as the defendant. Three days earlier, the Second Circuit told two smaller news publishers their DMCA claims against OpenAI can proceed. Meanwhile, California's privacy regulator opened a new rulemaking that will reach into the ad-tech stack of every digital media company doing business in the state. The legal landscape for US media is not softening. It is consolidating.
+
+[INTRO]
+
+Good morning. It is Tuesday, December 8, 2026. I'm your host for Morning Docket, the daily legal briefing produced for Barrister Darren Caputo, General Counsel at Firecrown. Today's program covers the New York Times copyright action against SpaceX Super Intelligence, the Second Circuit's ruling in Raw Story versus OpenAI, California's new opt-out preference signal rulemaking and what it means for ad-tech compliance, the SEC's proposed rescission of shareholder proposal Rule 14a-8, and the UK Information Commission's expanded enforcement posture under the Data Use and Access Act. Our deep dive today is the publisher-AI copyright confrontation — with concrete actions for an in-house GC whose brands produce original journalism. We will also look at Harvey's September valuation round and what the legal tech consolidation means for how you buy tools, before closing with freight economics drawn directly from SONAR data. That is a full commute. Let's move.
+
+[HEADLINE ROUNDUP]
+
+The first item. The New York Times filed suit in the Northern District of California on December 7 against SpaceX Super Intelligence LLC, the company formerly known as xAI that SpaceX acquired in February and renamed in October. 
+
+The complaint accuses the company behind the Grok chatbot of using millions of Times articles without permission to train it, and demands a jury trial seeking billions of dollars in damages, alleging copyright infringement and that Grok diverts web traffic from the newspaper.
+
+ 
+
+The complaint says Grok can recite Times content verbatim, closely summarize it, and mimic its expressive style, and the filing goes beyond training data to target Grok's grounding feature, which copies articles from the web in real time to answer users' questions.
+
+ 
+
+The suit appears to be the first by a US news outlet against the company over AI training; three book publishers brought similar cases in the same court just last month.
+
+ SpaceX Super Intelligence did not comment when the story broke. We will return to this in depth in the deep dive.
+
+The second item. The Second Circuit moved on AI copyright earlier in the week. 
+
+On Friday, December 4, the US Court of Appeals for the Second Circuit revived a lawsuit by news publishers Raw Story Media and AlterNet Media accusing OpenAI of stripping copyright information from their articles before using them to train ChatGPT.
+
+ The two-to-one decision turned on a question earlier in the pipeline than the fair use debate that has dominated most AI copyright coverage. 
+
+The publishers alleged that OpenAI used extraction software to separate the main text of their articles from the titles, author names, and usage terms around them, producing new copies without that information, and then trained ChatGPT on those copies. The majority opinion said that, taking the amended complaint's allegations as true, the extraction step itself made unauthorized copies, and unauthorized copying is a traditionally recognized harm.
+
+ 
+
+The ruling reopens a route for publishers to bring DMCA claims over AI training data, where statutory damages run from two thousand five hundred to twenty-five thousand dollars per violation.
+
+ That per-violation range, multiplied across a large archive, produces exposure numbers that explain why this ruling matters commercially.
+
+The third item. California's privacy regulator opened two active rulemakings last week that bear directly on digital media operations. 
+
+On December 4, the California Privacy Protection Agency opened the formal public comment period on proposed regulations concerning opt-out preference signals. The proposed regulations would expressly recognize Global Privacy Control as an opt-out preference signal and require businesses to honor opt-out signals before deploying tracking technologies used for the sale or sharing of personal information.
+
+ The comment period runs to January 20. 
+
+The agency estimates approximately fifty thousand businesses fall within the scope of the proposal.
+
+ There is a companion rulemaking on data broker updates and the Delete Request and Opt-Out Platform, with its own comment window running to January 6. 
+
+Businesses subject to the CCPA should consider reviewing how they detect and process opt-out preference signals, covering whether signals are honored before cookies and other tracking technologies are deployed and whether opt-out requests are tracked well enough to meet expanded reporting requirements.
+
+ The practical implication for a publisher running behavioral ad targeting: your consent management platform needs to be processing Global Privacy Control signals before the first cookie fires, not after.
+
+The fourth item. The SEC's proposed rescission of shareholder proposal Rule 14a-8 is attracting institutional comment, and the comment period is shaping up to be contentious. 
+
+On September 16, the SEC proposed the complete rescission of Rule 14a-8.
+
+ 
+
+The proposal would rescind Exchange Act Rule 14a-8 and leave determinations about the role of shareholder proposals to state law and company governing documents.
+
+ This week at the Harvard Law School Forum on Corporate Governance, Norges Bank Investment Management — Norway's sovereign wealth fund and one of the largest institutional investors in the world — posted a formal comment letter opposing rescission. 
+
+NBIM does not support rescission of Rule 14a-8, and believes the goal can best be achieved through targeted amendments developed with input from investors and companies rather than removal of the rule altogether, warning that if the rule is rescinded, shareholder proposal standards would diverge rather than a single settled market standard develop.
+
+ For private companies like Firecrown, the direct operational exposure is low, but if any portfolio company considers a public offering or has institutional investors paying attention to governance standards, the removal of a uniform federal floor matters for how those conversations unfold.
+
+The fifth item. Across the Atlantic, the UK's Information Commission — formerly the ICO, which completed its structural transition on September 30 — is enforcing with expanded tools under the Data Use and Access Act. 
+
+On December 3, the Information Commission issued enforcement notices against the London Borough of Croydon, and on November 27 it issued a reprimand to Dudley Metropolitan Borough Council after audio recording was enabled across its CCTV system at a family support centre without appropriate safeguards.
+
+ Those are public sector cases, but the enforcement infrastructure they demonstrate is the same infrastructure pointed at commercial organisations. 
+
+The Data Use and Access Act increased penalties to five million pounds or four percent of turnover.
+
+ 
+
+The Act also aligns the PECR enforcement regime with those UK GDPR levels, and the regulator has indicated cookie compliance will be a renewed area of enforcement, particularly where organisations fail to offer meaningful opt-outs or rely on ambiguous statistical purposes.
+
+ For Firecrown brands with UK readership — that includes FLYING and the boating titles, which have material UK audiences — this is directly operational.
+
+The sixth item. A brief note on publishing economics before we go to the deep dive. 
+
+Subscription growth is reaching a plateau across the industry, prompting publishers to explore new ways of delivering value, including bundled news and lifestyle content and premium subscription tiers to increase average revenue per user.
+
+ The Reuters Institute's research this year confirmed 
+
+the proportion of people paying for online news across its basket of twenty countries remained at seventeen percent, broadly unchanged from the previous year.
+
+ The shift in the industry is away from the acquisition question and toward the retention and monetization question — which is exactly the strategic logic behind Firecrown's enthusiast-vertical model: a defined reader with a known commercial profile is a more defensible subscriber than a general news consumer.
+
+[DEEP DIVE]
+
+The publisher versus AI training confrontation is no longer a category of cases on a docket. It is an operating condition for media companies. This morning's deep dive unpacks what actually happened this week, what it means legally, and what a GC at a publishing-holding company should be doing before the holidays.
+
+Start with the structure of the litigation. There are now two distinct legal theories in active play, and they are aimed at different parts of the AI pipeline.
+
+The first theory targets what happens during data preparation — before any model is trained. 
+
+Most AI copyright coverage asks whether training is fair use. A Second Circuit ruling on Friday, December 4, turned on something earlier in the pipeline: how the data was prepared.
+
+ The court found that 
+
+thousands of the news outlets' copyrighted articles were scraped from the internet and then stripped of their author, title, and copyright information, input into at least three of OpenAI's training sets, and the news sites argued that the removal of copyright management information prior to training ChatGPT constituted a violation under Section 1202(b)(i) of the Digital Millennium Copyright Act.
+
+ The appellate majority said the unauthorized copying that happens during text extraction is enough to establish Article III standing. 
+
+The key move was treating the copying that happens during text extraction as a harm with a close relationship to traditional copyright infringement, which satisfies the standing requirement under TransUnion.
+
+ This matters because standing has been the motion-to-dismiss weapon that AI defendants have used most effectively. 
+
+For two years, the most reliable tool AI companies had in copyright litigation was the motion to dismiss. Courts in multiple jurisdictions agreed that training data use was too attenuated from any harm publishers could demonstrate at the pleading stage. That defense has not disappeared, but two appellate decisions issued on December 4 make it less reliable.
+
+ The second December 4 decision was from Ontario's Court of Appeal, which rejected OpenAI's attempt to move a Canadian news publishers' copyright suit to US courts.
+
+The second legal theory targets what the model produces, not just how it was trained. That is where the Times complaint against SpaceX Super Intelligence is strategically different from Raw Story. 
+
+The Times complaint first claims direct copyright infringement through the systematic use of millions of articles to train Grok. Second, it claims a commercial injury that goes beyond copying — the complaint argues that SpaceX positions Grok as a news source and that this diverts the newspaper's web traffic away from its own site.
+
+ 
+
+The filing also goes beyond training data to target Grok's grounding feature, which copies articles from the web in real time to answer users' questions.
+
+ The grounding feature allegation is significant because it is a present-tense infringement claim, not a historical one about training sets compiled in prior years. If the court accepts that argument, it creates ongoing liability with no clean cutoff.
+
+Separately, there is the DMCA angle that the Raw Story decision opens up for publishers of all sizes. If you have ever licensed your content to an AI company, or attempted to enforce robots.txt, or put metatags on articles indicating copyright ownership, the question of whether a scraper's extraction process removed that copyright management information is now a viable legal theory, not just a hypothetical one.
+
+What should a GC at a media holding company do with all of this?
+
+First action: audit your copyright management information hygiene. 
+
+The Raw Story complaint specifically identified that articles were stripped of their author, title, and copyright information before being input into training sets.
+
+ Every piece of content Firecrown brands publish should carry machine-readable CMI — author byline, copyright notice, terms of use — in a format that can be verified if content later appears in a training set stripped of that information. That is the predicate for a Section 1202 DMCA claim.
+
+Second action: review every vendor contract that touches content distribution. If you use content delivery networks, syndication partners, or audience data platforms, your contracts should address whether downstream copying for model training is permissible. Any agreement that grants a broad license to process or index content without a carve-out for AI training creates a gap. This is particularly relevant for FreightWaves, which distributes SONAR data and editorial content through multiple commercial channels where counterparties may build AI products.
+
+Third action: document the economic harm. 
+
+The Times argues that if AI companies can copy journalistic work for free, news organizations will be unable to afford the investment required to produce original reporting.
+
+ That framing is important not just as rhetoric — it is the injury-in-fact element that courts will examine. If Firecrown brands can document that AI-generated summaries of their content are reducing direct site traffic or subscription conversion rates, that documentation is potential evidence in both litigation and regulatory proceedings. Build that measurement capability now, before you need it.
+
+[GC BENCH]
+
+The legal technology market is consolidating, and the consolidation is happening fast. The most important data point from this year: 
+
+Harvey announced a five hundred fifty million dollar funding round at a fifteen-point-five billion dollar valuation in September, co-led by Diffusion and Lightspeed Venture Partners. The raise followed the introduction of Harvey's first post-trained open-weight model and the launch of Harvey LAB, a Legal Agent Benchmark, and will accelerate efforts to help law firms, in-house legal teams, and professional services firms build and own their intelligence at scale.
+
+ To put that in market context: 
+
+Harvey's five hundred fifty million dollar raise accounts for sixteen percent of the three-point-three-five billion dollars invested in legal tech companies globally so far in 2026, according to PitchBook data.
+
+ 
+
+Harvey and its chief competitor Legora have used their capital for acquisitions. Alongside its latest fundraise, Harvey announced it was buying AI agent security startup Guardrails AI, its fourth acquisition this year.
+
+
+
+The practical filter for a solo or small in-house function: this consolidation makes the buy-versus-build calculation clearer, not murkier. The two or three platforms that are pulling away from the pack are adding capabilities at a pace that any in-house team building proprietary tooling cannot match. The more useful question for a GC at a company like Firecrown is which category of work justifies a dedicated tool. 
+
+For most corporate legal teams in 2026, Ironclad is the strongest full contract lifecycle management platform, GC AI is the best generalist assistant with published pricing at five hundred dollars per seat per month, and Streamline AI owns intake.
+
+ If your biggest time sink is contract volume — vendor agreements, advertising deals, e-commerce terms — that is a CLM problem. If it is responding to business unit questions and drafting quick memos, that is a generalist assistant problem. If it is legal research on rapidly developing areas like the AI copyright cases we just covered, that is a Westlaw CoCounsel or Lexis Protégé problem. 
+
+The best AI tools for in-house counsel solve the specific problems of corporate legal departments: contract volume, inconsistent review quality, and the need to support multiple business units with limited staff.
+
+ The mistake to avoid is buying a single platform and expecting it to cover all three categories equally well.
+
+One data governance note specific to legal AI procurement: when you evaluate any of these tools, the contract clause that matters most is the data use provision. 
+
+For in-house counsel in 2026, the best AI for legal writing is purpose-built for the in-house buyer, drafts inside Microsoft Word, ships with playbooks the team can adapt, and pairs the platform with training.
+
+ But confirm in writing that your matter-specific content is not being used to train the vendor's model. Given that Firecrown's legal work will touch competitively sensitive freight data, publishing deal terms, and emerging AI licensing positions, the data handling terms are not boilerplate.
+
+[INDUSTRY ANGLE]
+
+A close look at the freight economics this week, because the SONAR data is telling a specific and actionable story heading into the December peak.
+
+
+
+National truckload spot rates reached three dollars and seventy-two cents a mile on December 1, the highest level since an early July peak of nearly three dollars and eighty cents. Spot rates are now more than fifty percent higher year over year, and this divergence from falling diesel prices signals carriers have increased pricing power.
+
+ 
+
+Intermodal growth is soaring seven times faster than truckload tenders, highlighting a significant shift from road to rail as shippers seek cost savings and capacity.
+
+
+
+The diesel story is running in the opposite direction from spot rates, which is the key dynamic. 
+
+US on-highway diesel fell from five dollars and sixty-nine and a half cents to five dollars and forty-seven cents per gallon between November 23 and 30.
+
+ 
+
+The US freight market is entering December with stronger spot linehaul rates, tighter truck capacity, and lower fuel costs. National diesel prices fell thirteen percent during November, while dry van linehaul rates increased thirteen cents per mile in the first week of December.
+
+ Carriers are pocketing the fuel savings while also raising linehaul rates because supply and demand — not diesel — is the driver of the current rate environment.
+
+Craig Fuller captured the market psychology in a recent SONAR breakdown: 
+
+shippers are paying higher contract rates to get capacity. In his SONAR analysis, Fuller breaks down how rising contract rates and a tightening spot-contract spread show shippers prioritizing capacity security over rock-bottom pricing.
+
+ The blunt version, as Fuller put it: if you don't pay up, you don't get to play.
+
+
+
+The latest Logistics Managers Index came in at seventy point four, signaling robust expansion for the sixth straight month.
+
+ That is a macro indicator worth watching alongside SONAR's tender rejection data.
+
+For air freight, the picture is similar. 
+
+Global air freight demand growth slowed to three percent year-on-year in November, but despite weakening momentum during the traditional peak season, global air cargo spot rates climbed thirty-two percent year-on-year and eight percent month-on-month to three dollars and fifty cents per kilogram.
+
+ 
+
+Europe to North America recorded the sharpest monthly increase, rising forty-four percent to three dollars and thirty cents per kilogram following seasonal reductions in passenger aircraft cargo capacity.
+
+ 
+
+Air freight from China to North America rose twenty-eight percent in one week to ten dollars and seventy-five cents per kilogram as of December 1.
+
+ For Firecrown brands that run e-commerce inventory through Spacestore, the air freight premium for small-parcel, high-value product is currently significant, and shipper strategy should reflect that this environment is likely to ease in January.
+
+The winter weather risk is real. 
+
+The most immediate risk to the current market calm is a severe winter. A major winter storm could shut down motor carriers, disrupt freight flows, and create significant headaches for shippers, turning the current stable market into a crisis almost overnight.
+
+
+
+[CLOSING BRIEF]
+
+Three things on the watch list for the week ahead.
+
+First, the Raw Story and Times litigation convergence. The Second Circuit ruling remanded Raw Story back to the Southern District of New York for further proceedings. The Times case against SpaceX Super Intelligence will now begin its procedural march through the Northern District of California. Watch for SpaceXSI's response or any preliminary motion. The two cases together are constructing a theory under which publisher harm from AI training is both cognizable at the pleading stage and ongoing in real time. That is the legal theory Firecrown's editorial brands could potentially rely on if any AI company is processing FreightWaves, FLYING, or Trains.com content without authorization.
+
+Second, the CalPrivacy OOPS comment period, which runs to January 20. 
+
+The proposed regulations would expressly recognize Global Privacy Control as an opt-out preference signal and require businesses to honor opt-out signals before deploying tracking technologies used for the sale or sharing of personal information.
+
+ If Firecrown's ad tech stack is not already processing GPC signals at the point of first contact, before the first tracking pixel fires, that is a gap that needs closing regardless of whether the regulation finalizes. California, Colorado, and Connecticut are already investigating compliance with existing opt-out requirements. The rulemaking codifies what is already an enforcement priority.
+
+Third, the SEC's Rule 14a-8 comment period. The proposed rescission of the federal shareholder proposal rule attracted formal opposition this week from one of the world's largest institutional investors. 
+
+A central theme of the SEC's current proposals is the promotion of private ordering — fewer mandatory requirements and greater flexibility — and the Commission has invited input on additional initiatives including significantly revising Regulation S-K, which prescribes required disclosures in Form 10-K and other SEC filings.
+
+ Firecrown is private, but any planning conversation about an eventual public market or institutional capital raise needs to account for the possibility that the disclosure and governance standards applicable at that moment will look materially different from what exists today.
+
+[SIGNOFF]
+
+That is Morning Docket for Tuesday, December 8, 2026. The cases we covered this morning are moving on parallel tracks — in California, in New York, and in London — and they are converging on the same set of questions about who owns the words, who gets paid for the data, and who is responsible when the platform knows and does not act. For Barrister Caputo and the Firecrown team, the actionable window is now, before any of these cases reach final judgment. We are back tomorrow morning. Travel well.
+END OF EPISODE.
