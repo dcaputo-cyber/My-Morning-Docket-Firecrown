@@ -1,0 +1,313 @@
+MORNING DOCKET — Wednesday, December 9, 2026
+A daily brief for the general counsel of a media company.
+
+Now I have enough material to write a fully sourced, complete Morning Docket script. Let me compose it.
+
+[COLD OPEN]
+
+Two copyright suits. Two appellate rulings. One freight market tightening into the holidays with spot rates up more than fifty percent year over year. And a corporate governance proposal out of Washington that could quietly rewrite the shareholder proposal playbook just in time for proxy season. It is Wednesday, December ninth, twenty twenty-six, and the legal landscape your business depends on shifted again this week.
+
+[INTRO]
+
+Good morning, Darren. You are listening to Morning Docket. Today's episode covers six areas: California and UK data privacy enforcement, a pair of consequential AI copyright decisions, the collapse and reinvention of a major digital media publisher, the SEC's pending overhaul of two foundational governance rules, the latest on legal tech and AI, and what the freight and air cargo data are telling us heading into the final weeks of the year. We will close with three items on the watch list. Let's get through it.
+
+[HEADLINE ROUNDUP]
+
+First. The New York Times filed suit on December seventh in federal court in San Francisco against SpaceX Super Intelligence LLC — the entity that develops the Grok chatbot — 
+
+alleging copyright infringement over the training of large language models on millions of its articles without a license. The complaint seeks damages, a permanent injunction, and destruction of the models.
+
+ 
+
+For the recent Grok models, the Times relied on a training data summary that SpaceXSI itself produced to comply with the European AI Act, which describes more than ten trillion tokens of training data and a proprietary web crawler active from January twenty twenty-four through August twenty twenty-six.
+
+ 
+
+As of December eighth, SpaceXSI had not formally responded. A reply on the platform X noted that these are unproven allegations a court will decide and that fair use in AI training remains an open question.
+
+ This is not an isolated filing. It arrives one business day after a separate appellate decision that matters just as much.
+
+Second. 
+
+On December fourth, the United States Court of Appeals for the Second Circuit vacated a district court's dismissal of copyright claims brought by Raw Story Media and AlterNet Media against OpenAI, ruling that an alleged unauthorized copying step during AI training is enough to establish Article III standing for a DMCA claim.
+
+ 
+
+Raw Story and AlterNet argued that OpenAI removed copyright management information — the metadata identifying authors, ownership, and terms of use — from their articles before using them to train ChatGPT, in violation of Section twelve-oh-two of the Digital Millennium Copyright Act.
+
+ 
+
+For two years, the most reliable tool AI companies had in copyright litigation was the motion to dismiss. Courts in multiple jurisdictions agreed that training data use was too attenuated from any harm publishers could demonstrate at the pleading stage. Those two appellate decisions issued on December fourth make that defense less reliable.
+
+ For media companies with original content libraries — and that description applies directly to Firecrown — the combination of the Times-SpaceXSI filing and the Second Circuit's standing ruling narrows the procedural runway that AI developers have relied on. We will come back to this in the deep dive.
+
+Third. Business Insider cut approximately twenty-five percent of its global workforce on December second, its fourth round of layoffs this year. 
+
+The publisher, owned by Axel Springer, cited a drop in online traffic driven by search engines switching to artificial intelligence to summarize news.
+
+ 
+
+In total, Business Insider cut about twenty-five percent of its staff after a seventy-three percent traffic plunge over the previous five years.
+
+ 
+
+In a memo to employees, CEO Christian Baesler said the company would become a smaller company, and announced plans for a new premium subscription tier launching in the first quarter of twenty twenty-seven.
+
+ 
+
+The restructuring organizes editorial work around journalist-led franchises in areas like markets, venture capital, and AI. The newsroom is being divided into two tracks: Depth for long-form investigation and Reach for breaking news and essays.
+
+ This model — fewer staff, premium subscription, franchise anchors — is the same bet several publishers are making simultaneously. The Reuters Institute's data for twenty twenty-six shows 
+
+subscription and membership as the biggest revenue focus for seventy-six percent of publishers, ahead of both display and native advertising.
+
+ The divergence between the top tier and the median is sharp. 
+
+Among the top ten percent of publishers with subscription businesses, digital subscriber volume has grown seventy-seven percent, while the median publisher has seen flat subscriber volume. The top ten percent has grown subscription revenue by one hundred and twenty percent compared with roughly thirty-five percent for the median publisher.
+
+
+
+Fourth. The FTC's personalized pricing enforcement policy statement, proposed in August, continues to draw industry attention. 
+
+On August nineteenth, the FTC proposed an enforcement policy statement on personalized pricing. The statement concedes that the Commission cannot prohibit personalized pricing outright, but pledges aggressive enforcement against deceptive or unfair practices — such as presenting a data-driven price as a standard discount or hiding the fact that prices are being personalized.
+
+ Separately, the August finalization of the Cox Media Group AI settlement is worth flagging for media counsel. 
+
+The FTC finalized orders requiring Cox Media Group and two partner firms to pay a total of nine hundred and thirty thousand dollars to settle allegations they deceived customers by falsely claiming to offer an AI-powered service that could target localized ads based on conversations captured from consumers' smart devices.
+
+ 
+
+The Cox Media settlement was the fourteenth enforcement action brought under Operation AI Comply, the FTC's dedicated AI enforcement initiative.
+
+ The lesson for anyone selling or buying advertising: the FTC reads promotional AI claims literally, and it expects them to be true.
+
+Fifth. At the SEC, two significant governance developments have been active in the comment period this week. 
+
+On November thirteenth, the Securities and Exchange Commission proposed extensive amendments to executive and director compensation disclosure requirements in Item four-oh-two of Regulation S-K. These sweeping reforms, if adopted, would drastically reduce compliance burdens for registrants while continuing to require disclosure of material information for investors.
+
+ 
+
+The SEC is proposing to replace the Summary Compensation Table with separate Earned Compensation and Granted Compensation tables, distinguishing compensation outcomes from compensation opportunities. The rationale is to align the reporting of equity awards with cash incentives intended to reward the same year's performance.
+
+ On the shareholder proposal front: 
+
+the SEC proposes to rescind Exchange Act Rule fourteen-a-eight entirely and leave determinations about the role of shareholder proposals to state law and company governing documents. The Commission also proposes to amend Rule fourteen-a-four to expand the circumstances under which a company may exercise discretionary voting authority on proposals not included in its proxy materials.
+
+ 
+
+If the Commission were to rescind fourteen-a-eight as proposed, shareholder proposal standards would diverge across states rather than a single settled market standard developing.
+
+ Comments are flowing in from major institutional investors. The SEC's own guidance on proxy voting responsibilities for investment advisers came out on December second.
+
+Sixth. On the UK regulatory front: 
+
+on September thirtieth, twenty twenty-six, the Information Commission formally took over all functions of the Information Commissioner's Office under the Data Use and Access Act twenty twenty-five.
+
+ 
+
+The Data Use and Access Act increased penalties under PECR — the UK's electronic privacy regulation — to five million pounds or four percent of turnover.
+
+ 
+
+In December, the now-rebranded Information Commission published updated guidance on data subject access requests, implementing changes introduced by the DUAA. The guidance confirms that controllers may stop the clock on the one-month response deadline where further clarification is reasonably required from the data subject.
+
+ Any Firecrown publication with UK users — and that includes your aviation and marine brands — is now operating under a materially stronger regulator with materially higher penalty exposure.
+
+[DEEP DIVE]
+
+The AI copyright training wave, and what it means for a media holding company.
+
+Let us spend the next ten minutes properly unpacking the litigation landscape that became measurably more complex this week.
+
+The New York Times is now fighting on two fronts. Its case against OpenAI and Microsoft has been active since December twenty twenty-three. 
+
+On Monday it filed a separate suit against SpaceX's AI unit, SpaceXSI, alleging that the company violated copyright law by training large language models powering the Grok chatbot on Times content. The newspaper has been locked in a separate copyright battle with OpenAI and Microsoft since twenty twenty-three.
+
+ 
+
+According to the forty-one-page complaint, millions of articles were allegedly copied without a license to train the chatbot and to feed its answers.
+
+ 
+
+Reuters described the SpaceXSI complaint as the first from a U.S. news outlet against that company over AI training.
+
+
+
+Simultaneously, 
+
+USA Today separately filed a two-hundred-and-fifty-million-dollar suit against OpenAI over AI training data on December seventh.
+
+ And the secondhand book market is showing a strange signal worth noting as background texture: 
+
+on December third, the New York Times reported that independent secondhand booksellers from New York to Europe are fielding mass orders for obscure and overstocked inventory, with many sellers suspecting AI training buyers.
+
+
+
+Now, the Second Circuit ruling on December fourth is the structural development that matters most for your legal analysis. The core holding was narrow but consequential: 
+
+the Second Circuit ruled that an alleged unauthorized copying step during AI training is enough to establish Article III standing for a DMCA claim.
+
+ The significance of that is procedural but decisive. 
+
+For two years, the most reliable tool AI companies had in copyright litigation was the motion to dismiss. Courts in multiple jurisdictions agreed that training data use was too attenuated from any harm publishers could demonstrate at the pleading stage. That defense hasn't disappeared, but two appellate decisions issued on December fourth make it less reliable.
+
+
+
+The claim at the heart of Raw Story is not classic copyright copying — it is the removal of copyright management information. 
+
+Raw Story and AlterNet claim OpenAI removed copyright management information — the details identifying a copyrighted work, including its title, author, copyright owner, and terms of use — from their articles before using them to train ChatGPT. The publishers argue that this removal violated Section twelve-oh-two of the Digital Millennium Copyright Act.
+
+
+
+Why does this matter for Firecrown specifically? Three reasons.
+
+First, your content has commercial licensing value that AI training arguably exploits without compensation. FreightWaves produces daily journalism and market analysis. 
+
+SONAR is a real-time data and analytics platform that aggregates data from over four hundred sources. The company also operates a news division that covers the transportation and supply chain sectors, producing daily journalism and market analysis.
+
+ That content carries copyright. Bylines carry CMI. If a large language model's training data pipeline strips those bylines before ingestion, that is precisely the conduct the Second Circuit just ruled gives publishers standing to sue under the DMCA, without having to prove market harm at the pleading stage.
+
+Second, your publishing brands — FLYING, Boating and Sailing, Trains dot com — produce original long-form editorial and photography. That material is exactly what secondhand AI training pipelines are actively seeking, based on the bookseller reports and the EU AI Act disclosure from SpaceXSI. Having a content audit that maps your copyrighted output against terms-of-service language and robots dot txt configurations is no longer a theoretical exercise.
+
+Third, the EU AI Act disclosure requirement that the Times relied on in its complaint against SpaceXSI — the Grok training data summary — sets a precedent. If European regulators require AI developers to disclose their training datasets, and if those disclosures show your content without a licensing agreement, you have a roadmap to a claim.
+
+Concrete actions for the in-house GC.
+
+One. Conduct a CMI audit across all Firecrown digital properties within sixty days. Confirm that every piece of published content carries embedded or machine-readable copyright management information — author, copyright owner, publication date, terms of use. Document it. If your CMS strips bylines from metadata during publication, that is a remediation priority. The Raw Story case was won on CMI. You want yours to be intact.
+
+Two. Review and update robots dot txt and terms of service on every Firecrown web property to explicitly exclude AI training crawlers. This does not give you a copyright claim on its own, but it strengthens your position on DMCA Section twelve-oh-two if you later assert that a training pipeline was operating in knowing violation of your restrictions.
+
+Three. Assess whether Firecrown's content volume and publishing cadence create a viable licensing position. 
+
+Some publishers are licensing content to AI companies while building subscriptions and direct audience relationships as their primary growth levers.
+
+ You are at a scale where approaching AI developers with a licensing term sheet is a legitimate commercial conversation — not just a legal remedy of last resort. Knowing your leverage requires knowing what your content looks like in a training corpus. The SpaceXSI disclosure model may become the template for understanding that.
+
+[GC BENCH]
+
+The legal technology market in December twenty twenty-six is consolidating fast, and the signal-to-noise ratio for in-house buyers has gotten worse as a result. Here is the practical filter.
+
+
+
+In September twenty twenty-six, Harvey raised five hundred and fifty million dollars at a fifteen-point-five-billion-dollar valuation, co-led by Diffusion and Lightspeed Venture Partners, with Sapphire Ventures and Whale Rock joining as new investors alongside returning backers including Sequoia and Andreessen Horowitz. The round lifted Harvey's valuation approximately forty-one percent in six months and brought total disclosed funding to roughly one-point-seven-eight billion dollars.
+
+
+
+
+
+Harvey's five-hundred-and-fifty-million-dollar raise accounts for sixteen percent of the three-point-three-five billion dollars invested in legal tech companies globally so far in twenty twenty-six, according to PitchBook data.
+
+ 
+
+Harvey's previous two-hundred-million-dollar fundraise in March, plus competitor Legora's six-hundred-million-dollar Series D, means three mega deals account for more than forty percent of all legal tech capital this year.
+
+
+
+The practical implication for a GC at a media holding company of Firecrown's size is not that you should run Harvey at enterprise scale today. The valuation is built on law firm penetration — 
+
+Harvey's September twenty twenty-six funding announcement stated that eighty percent of AmLaw one hundred firms use it, along with in-house legal teams at five of the Fortune Ten.
+
+ That is a different budget and procurement profile than a Firecrown-sized legal department.
+
+What that capital wave does do is accelerate feature maturity across the full market. 
+
+For most corporate legal teams in twenty twenty-six, Ironclad is the strongest full contract lifecycle management platform, GC AI is the best generalist assistant with published pricing at five hundred dollars per seat per month, and Streamline AI owns legal intake.
+
+
+
+For a solo or small-team GC, the practical stack worth evaluating is: a generalist assistant that works inside your existing document environment — GC AI is the most accessible with self-serve pricing — combined with a contract lifecycle management tool if your volume justifies it, and a legal research layer if you have regulatory complexity that warrants it. 
+
+Legora and Harvey both raised again in twenty twenty-six, and both now pitch in-house teams directly. Judge them on fit, quote, and contract terms.
+
+ Do not pay enterprise pricing for law firm tooling you will use at a fraction of its capacity.
+
+One procurement note worth flagging: when evaluating any legal AI vendor, ask explicitly whether your documents are used to train their models. 
+
+CoCounsel says its content is not used for training. Paxton AI allows de-identified data use. Terms vary significantly by vendor.
+
+ Given that your day job includes advising on AI training data rights, you should know precisely what your legal AI vendor's training data policy says about your work product.
+
+[INDUSTRY ANGLE]
+
+The freight market is sending clear signals this week, and they point in a consistent direction: capacity is tight, rates are up, and the year-end crunch is arriving on schedule.
+
+
+
+Despite a seasonal decline in truckload volumes following Thanksgiving, national spot rates have increased four-point-eight percent over the past two weeks to three dollars and seventy-three cents per mile. The continued rise in rates underscores the limited capacity available in the market, even in the absence of strong freight demand.
+
+ 
+
+Capacity concerns are particularly pronounced in the flatbed market, where tender rejection rates have increased from approximately twenty percent to thirty-two percent over the past two weeks. Refrigerated tender rejections remain elevated at approximately twenty-one percent, compared with the national truckload rejection rate of thirteen percent.
+
+
+
+Craig Fuller has been consistent on the structural interpretation. 
+
+At Optym's Convergence twenty twenty-six conference in November, Fuller said the period marks the most transformative time in trucking since deregulation in nineteen eighty. The largest motor carriers, along with the American Trucking Associations and the Truckload Carriers Association, have concluded that tighter driver hiring standards are, in Fuller's words, the only way they will survive.
+
+ 
+
+Supply-side constraints — led by non-domiciled CDL enforcement and elevated fuel and insurance costs — are keeping truckload rates elevated into late twenty twenty-six. Dry van, reefer, and flatbed linehaul spot rates are up thirty-one to thirty-six percent year over year, while third-quarter contract rates rose ten-point-one percent as shippers repriced freight to protect routing guides.
+
+
+
+
+
+On SONAR, Fuller has been noting that shippers are paying higher contract rates to get capacity. In his SONAR breakdown this week, Fuller attributes rising contract rates and a tightening spot-to-contract spread to shippers prioritizing capacity security over rock-bottom pricing.
+
+
+
+On the air freight side, the IATA December outlook is relevant to your aviation coverage at FLYING. 
+
+Air cargo enters twenty twenty-seven from a much stronger position than expected earlier in the year. Cargo tonne-kilometer growth is forecast to increase five-point-three percent in twenty twenty-six, driven by the rapid growth in high-value technology goods.
+
+ 
+
+Air cargo performed significantly better than expected in twenty twenty-six, benefitting from the continued boom in AI-related goods trade and from disruptions in maritime shipping that gave air cargo a relative price advantage.
+
+ On the acute rate side: 
+
+air freight from China to North America rose twenty-eight percent in one week to ten dollars and seventy-five cents per kilogram as of Freightos's December first update.
+
+
+
+For your marine coverage, the picture is bifurcated. Asia-Europe ocean rates are softening as the Suez Canal route reopens incrementally, while 
+
+Asia-Pacific freight flows in December are being shaped by new US tariffs pulling air cargo demand forward ahead of a February deadline, an accelerating Suez Canal return pressing down Asia-Europe ocean rates, and a Lunar New Year falling eleven days earlier than last year that is compressing the booking window for every shipper moving cargo out of Asia into January twenty twenty-seven.
+
+
+
+[CLOSING BRIEF]
+
+Three things on the watch list for the next thirty days.
+
+One. The SEC comment period on Rule fourteen-a-eight rescission. 
+
+In twenty twenty-five the SEC stepped away from its historic role advising companies on whether they could exclude proposals, and in September twenty twenty-six, it proposed rescinding Rule fourteen-a-eight altogether. In August the Division announced it would cease responding to no-action requests entirely. On September sixteenth, the SEC proposed complete rescission of the rule.
+
+ Major institutional investors including Norges Bank Investment Management have submitted comments opposing rescission. 
+
+If the Commission proceeds, shareholder proposal standards would diverge state by state rather than a single settled market standard developing.
+
+ The comment period closes soon. For a private media company like Firecrown, this matters mostly through your governance obligations to investors and lenders, but the proxy landscape change affects the M-and-A environment you operate in.
+
+Two. CalPrivacy's fourth-quarter enforcement sweep. 
+
+Throughout twenty twenty-six, CalPrivacy continued its aggressive enforcement campaign against data brokers for alleged violations of the Delete Act, data broker registration obligations, and privacy rights requirements.
+
+ 
+
+Privacy leaders should prioritize children's privacy programs, vendor and ad tech reviews, AI governance frameworks, sensitive data controls, and privacy-by-design initiatives, as these areas appear most likely to attract regulatory attention in the coming months.
+
+ FreightWaves operates analytics products. SONAR handles freight market data at scale. The question is whether any of that data pipeline involves personal information that CalPrivacy would classify as subject to its broker registration regime. That is a specific legal question worth putting to your privacy counsel before year-end.
+
+Three. The UK Information Commission's cookie enforcement trajectory. 
+
+The Data Use and Access Act aligned the PECR enforcement regime with UK GDPR penalties. The Information Commission has indicated that cookie compliance will be a renewed area of enforcement, particularly where organizations fail to offer meaningful opt-outs or rely on ambiguous statistical purposes.
+
+ Every Firecrown publication with UK users — FLYING, Trains dot com, Boating and Sailing — carries a cookie consent obligation that now sits under a materially stronger regulator. A consent banner audit before the first quarter of twenty twenty-seven is a reasonable precaution.
+
+[SIGNOFF]
+
+That is Morning Docket for Wednesday, December ninth, twenty twenty-six. The script notes and citations are available in your inbox. If the Second Circuit's CMI standing ruling, the Times-SpaceXSI complaint, or the SEC's fourteen-a-eight proposal warrant a deeper solo treatment, flag them and we will build a focused episode. Safe travels, Darren. Tomorrow's brief will be in your queue by six.
+END OF EPISODE.
