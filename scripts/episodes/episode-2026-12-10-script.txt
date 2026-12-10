@@ -1,0 +1,287 @@
+MORNING DOCKET — Thursday, December 10, 2026
+A daily brief for the general counsel of a media company.
+
+Now I have enough material to write the full Morning Docket script. Let me compose it.
+
+[COLD OPEN]
+
+Three stories dropped this week that together define the legal terrain for media companies heading into twenty-twenty-seven. The New York Times filed a multi-billion-dollar copyright complaint against SpaceXAI over Grok, the Second Circuit handed publishers a standing victory in an OpenAI copyright case, and California's privacy agency opened formal rulemaking that will touch every ad tag on every Firecrown web property. The decisions are separate. The legal theory running through all of them is the same: content and consent are becoming enforceable property rights, and regulators and courts are ready to treat violations as such.
+
+[INTRO]
+
+Good morning. It is Thursday, December tenth, twenty-twenty-six. I'm your Morning Docket host, and today we have a full slate. We will cover California's new CCPA opt-out preference signal rulemaking, the FTC's finalized AI-washing settlement with Cox Media Group and what it means for media ad products, the week's avalanche of AI training copyright litigation, the SEC's proposed overhaul of executive compensation disclosure under Regulation S-K, the UK's new Information Commission and its first full enforcement cycle under the Data Use and Access Act, and what the freight market is telling us heading into the last three weeks of the year. The deep dive today is on the AI training copyright wave: specifically what in-house counsel at a media publisher should do about it right now. Let's begin.
+
+[HEADLINE ROUNDUP]
+
+First. California doubles down on opt-out signals. On December fourth, the California Privacy Protection Agency, now operating publicly under the brand CalPrivacy, opened formal rulemaking on what it is calling the Opt-out Preference Signal regulations — OOPS, by its acronym — with a forty-five-day comment period that runs through January twentieth, twenty-twenty-seven. 
+
+The agency began the formal rulemaking process by opening a public comment period last Friday, December fourth.
+
+ The proposed amendments do three things worth noting for a media company. 
+
+The proposal would expressly identify the Global Privacy Control as an example of a signal that businesses selling or sharing personal information must process as a valid opt-out request, add new illustrative examples addressing when a business must process the signal as a valid opt-out, and expand the CCPA's metrics-reporting obligations.
+
+ Pay particular attention to the timing example. 
+
+Under the new illustrative standard, a business must determine whether it has received an opt-out preference signal before it sets cookies or loads other technologies that sell or share personal information. A business whose consent management platform and tag manager check for a GPC signal only after third-party advertising and analytics tags have already fired fails to honor the opt-out as soon as feasibly possible.
+
+ That is a direct shot at the standard tag-firing architecture that most publisher ad stacks use. If you have a CMP that sequentially loads ad tech before checking for GPC, you should treat this proposed rule as if it were already in force, because CalPrivacy has stated explicitly that this problem exists in the market. Separately, CalPrivacy also announced on December eighth that CCPA civil penalties will increase on January first, twenty-twenty-seven. 
+
+Beginning in twenty-twenty-seven, the per-consumer statutory damage range will run from not less than one hundred fourteen dollars to not more than eight hundred fifty-five dollars per consumer per incident.
+
+ That is up from the current one-oh-seven to seven-ninety-nine range, tracking CPI. For a company with millions of digital readers, that arithmetic is not theoretical.
+
+Second. The FTC's AI-washing case against Cox Media Group closed. This one is from August, but it has been getting renewed attention this week because the final consent orders are now in the enforcement record and the industry is processing the implications. 
+
+The FTC finalized its case against Cox Media Group over an advertising product that regulators say falsely promised to use artificial intelligence and smart-device conversations to identify potential customers, locking in an eight hundred eighty thousand dollar payment by the radio and television company.
+
+ 
+
+The FTC voted two to zero to give final approval to its consent agreement with CMG, along with settlements involving two marketing firms. MindSift and 1010 Digital Works will each pay twenty-five thousand dollars, bringing the combined payments to nine hundred thirty thousand dollars.
+
+ Here is the operational reality behind the case: 
+
+the service did not use voice data at all and did not accurately place ads in customers' target locations. What the companies actually provided was resold email lists purchased from data brokers at a large markup.
+
+ The lesson for a media holding company reviewing its own ad products is direct. If your advertising team is describing any targeting capability as AI-powered — particularly anything that sounds like behavioral inference from device signals — that claim needs to survive a materiality review before it goes to market. 
+
+The consent orders bar all three firms from making future misrepresentations about voice data collection, consumer consent, and AI capabilities.
+
+ Twenty years of federal oversight came with that nine hundred thirty thousand dollar check.
+
+Third. CCPA fines and the twenty-state privacy map. CalPrivacy's new penalty numbers are part of a broader picture. 
+
+Twenty US state privacy laws are now in effect in twenty-twenty-six, with Indiana, Kentucky, and Rhode Island the newest entrants.
+
+ 
+
+In May, the largest CCPA penalty to date — twelve point seventy-five million dollars — came from a General Motors settlement with CalPrivacy over the sale and sharing of driving and location data.
+
+ 
+
+Eight state attorneys general now share enforcement intelligence through a formal consortium. Texas filed the first-ever enforcement action under a state comprehensive privacy law in January twenty-twenty-five and has investigated more than two hundred companies since June twenty-twenty-four.
+
+ For a publisher like Firecrown with brands reaching readers across all fifty states, the practical implication is that this is no longer a California compliance problem. It is a twenty-jurisdiction matrix, and the consortium means that a California sweep can produce parallel inquiries in Connecticut, Colorado, and Texas within the same cycle.
+
+Fourth. SEC proposes the most significant rewrite of executive compensation disclosure since two thousand six. 
+
+On November thirteenth, the SEC proposed comprehensive amendments to its executive and director compensation disclosure rules in Item four-oh-two of Regulation S-K, which apply to proxy statements, annual reports, and registration statements of publicly traded companies.
+
+ 
+
+The proposal is described as the most significant rewrite of the executive compensation disclosure rules since two thousand six.
+
+ In plain terms: the SEC wants to reduce the number of named executive officers required to be disclosed, streamline compensation tables, and move toward a more principles-based disclosure regime. 
+
+SEC Chairman Paul Atkins stated that the amendments reflect a comprehensive reform of Item four-oh-two, transforming the public company disclosure regime to one rooted in materiality. The proposed amendments would permit registrants to tailor disclosure in a way that provides greater transparency regarding compensation practices and is more efficient for investors to read and understand.
+
+ 
+
+If the rules are finalized in twenty-twenty-seven, compliance for calendar year filers would be mandatory for annual reports and proxy statements filed in twenty-twenty-nine, covering fiscal twenty-twenty-eight compensation.
+
+ Firecrown is a private company, so this does not directly bind you. But your institutional investors, any co-shareholders in portfolio companies, and any future liquidity path make it worth tracking closely.
+
+Fifth. UK's Information Commission and the Data Use and Access Act move into active enforcement. This is the story that UK-side operations and cross-border data flows need to watch. 
+
+Under a statutory instrument that came into force September thirtieth, twenty-twenty-six, the ICO was formally abolished and its functions moved to the new Information Commission.
+
+ The underlying law, the Data Use and Access Act, has been in effect since February fifth. 
+
+The Act introduces eight material changes to the UK data protection framework, spanning lawful bases, automated decision-making, data subject rights, cookie compliance, and ICO enforcement powers.
+
+ Two things matter most for a media publisher with UK readers. First, 
+
+the Act aligns the UK GDPR and PECR enforcement regimes — increasing regulatory exposure under PECR to potential fines equivalent to UK GDPR.
+
+ That means cookie consent failures, which previously carried much smaller penalties, now carry the same headline maximum as a data breach under UK GDPR. Second, 
+
+in December, the now-Information Commission published updated guidance on data subject access requests. The guidance confirms that controllers may stop the clock on the one-month response deadline where further clarification is reasonably required from the data subject.
+
+ That is a practical operational gift — but it only protects you if your DSAR process is documented and your team knows how to invoke the stop-clock correctly.
+
+[DEEP DIVE]
+
+The AI training copyright wave, and what in-house counsel at a media publisher actually needs to do about it right now.
+
+This week delivered two of the most consequential developments in AI training copyright litigation since the cases started filing. Let me take them in order and then draw out the operational implications for Firecrown.
+
+
+
+On December eighth, the New York Times launched what it describes as a multi-billion-dollar lawsuit against Elon Musk's company SpaceXAI, operator of the Grok chatbot, over claims it misused the newspaper's articles for AI training. The complaint appears to be the first from a US news outlet against SpaceXAI over AI training.
+
+ 
+
+The Times alleged in the complaint that SpaceXAI specifically promotes the use of Grok as a news source and that the chatbot recites Times content verbatim, closely summarizes it, and mimics its expressive style.
+
+ 
+
+The lawsuit requests billions of dollars in damages, claiming SpaceXAI infringes the Times' copyrights and diverts its web traffic to Grok.
+
+
+
+That is the litigation news. But four days before the Times filing, two appellate decisions came down that may matter even more to the trajectory of these cases. 
+
+On December fourth, two appellate rulings made the motion-to-dismiss defense less reliable. The US Court of Appeals for the Second Circuit vacated a district court's dismissal of copyright claims brought by Raw Story Media and AlterNet Media against OpenAI, ruling that an alleged unauthorized copying step during AI training is enough to establish Article III standing for a DMCA claim.
+
+ That is a significant procedural shift. For the past two years, AI defendants have had a reliable tool: challenge standing early, get the case dismissed before discovery, and avoid the expensive question of what was actually in the training corpus. The Second Circuit just said that the copying itself is sufficient injury to get through the courthouse door.
+
+
+
+Each new lawsuit reinforces the legal argument that unlicensed use of copyrighted content in AI training is actionable, and this raises litigation risk for any organization deploying AI tools whose training data provenance is undisclosed or unverified.
+
+
+
+Now, what does this mean operationally for a media holding company?
+
+
+
+On December fourth, News Corp and Brave settled their copyright dispute.
+
+ 
+
+And Future renewed its deal with OpenAI on December third.
+
+ The market is bifurcating. Publishers with scale and distinctive content are either licensing or litigating. Publishers without clear legal strategies are sitting in a posture of uncontrolled exposure.
+
+Here are three concrete actions for a GC in your seat.
+
+Action one: Conduct a training data audit of every AI vendor contract you have signed. 
+
+Review existing AI vendor contracts to confirm whether indemnification clauses cover copyright infringement claims arising from training data, and flag contracts that limit or exclude this coverage for legal review.
+
+ This applies to any tool — a summarization product, a recommendation engine, a content generation tool — that may have been trained on third-party content. If your vendor cannot or will not answer the question about training data provenance, treat that contract as an unhedged risk.
+
+Action two: Assess your own copyright position with respect to your editorial and original content. FreightWaves produces original journalism on freight markets. FLYING magazine produces original aviation content. Boating and Sailing produces original marine coverage. All of that is licensable. 
+
+As the Times' complaint argues, if AI companies can copy this work for free, depriving the original publishers of much-needed revenues, news organizations will be incapable of making the enormous investment required to create and publish new, expressive, original articles — and large language models correspondingly will not have the new, original works they need to ground their responses.
+
+ That is a legal argument. It is also a licensing negotiation argument. You have leverage with AI labs if you have original content they want. The question is whether you are using it.
+
+Action three: Establish a clear internal protocol for when and how to respond to inbound AI licensing inquiries. The pace of these deals is accelerating. Reach and CNN signed deals with Google within the last week. The window for advantageous first-mover licensing positions may be shorter than it looks from the outside.
+
+One additional note on the litigation map. 
+
+The expanding litigation map now covers OpenAI, Microsoft, Perplexity, and SpaceXAI.
+
+ 
+
+A group of Canadian news publishers is also now suing Anthropic.
+
+ This is becoming a global, cross-platform enforcement environment. Any content your brands create that has genuine originality and market value is potentially a licensing asset — and potentially a litigation claim if it has been ingested without permission.
+
+[GC BENCH]
+
+Legal technology and in-house counsel AI. December ninth brought one of the clearest data points of the year on where in-house legal departments actually stand with AI.
+
+
+
+The eighth annual General Counsel Report released by Relativity and FTI Consulting, published December eighth, found that eighty-seven percent of legal leaders are optimistic about AI's potential, while ninety-one percent say they are using enterprise or legal-specific AI for at least one legal function.
+
+ 
+
+Common use cases include legal operations, compliance monitoring, early case assessment, and privilege review.
+
+
+
+The number that deserves attention is the fifty-four percent. 
+
+The same survey found that ninety-one percent of chief legal officers already use AI in at least one legal function, while fifty-four percent reported experiencing or observing negative outcomes from it.
+
+ That is not a small figure. More than half of GCs who are using AI have already seen something go wrong.
+
+The report identifies two categories of negative outcome that are particularly worth noting for in-house teams. First, hallucination and unverified output. 
+
+General counsel cited overreliance on unverified AI output as a key challenge in interviews.
+
+ Second, and this one is specifically relevant to anyone running a lean legal team inside a media company: 
+
+regulators are seeing negative outcomes from other departments that use AI to perform legal work in lieu of the legal department, even questioning the judgment of the lawyer, which can be dangerous.
+
+
+
+
+
+In a separate item this week, Bill Ackman's Pershing Square disclosed that its in-house legal team moved from Harvey to Legora, a company Pershing Square had invested twenty million dollars in.
+
+ That story got attention partly because of Ackman, but it surfaces a real question for any GC managing AI tool selection: are you choosing your legal AI vendor on merit, or are you going to be asked to defend a conflict of interest if your company has financial relationships with the vendor?
+
+
+
+Some general counsels find they can accomplish much of what they need using AI technology their companies already have rather than purchasing specialized legal AI tools.
+
+ That is a legitimate position for a mid-sized in-house team. The practical filter: before purchasing a new legal AI platform, run the same workflow through your existing enterprise tools for thirty days and document the gap. Buy to close a proven gap, not to have the product.
+
+[INDUSTRY ANGLE]
+
+The freight market is heading into the final three weeks of the year with an unusual split in its signals, and that split has specific implications for anyone who reads SONAR.
+
+
+
+The National Truckload Index, SONAR's all-in spot rate seven-day average, stood at three dollars and seventy-seven cents per mile as of this week. Dry van spot rates and tender rejection rates, which moved in near-perfect tandem through most of the first half of twenty-twenty-six, sharply diverged in the fourth quarter.
+
+ In plain terms: spot rates are high, but the routing guide rejection rate is not correspondingly high. That divergence suggests shippers are going to the spot market proactively rather than getting bounced out of contracted lanes. 
+
+For shippers, this means transportation costs are rising even though the national contracted capacity network is not showing the same degree of disruption experienced earlier in the year. Seasonal freight concentration, regional equipment imbalances, and reduced carrier availability around Thanksgiving may all be contributing.
+
+
+
+
+
+One firm date stands out in the analysis: by December fifteenth, rejection rates historically accelerate regardless of broader market conditions. As one FreightWaves presenter put it, even in a loose environment — which this is not — by December fifteenth, rejection rates will start taking off again.
+
+ That means the next five days are the last window before capacity gets more expensive for anyone still managing spot procurement for year-end freight needs.
+
+Looking beyond trucking: on the marine side, 
+
+the Baltic Dry Index climbed seven point one percent on the week to three thousand two hundred ninety-eight points on December fourth, its highest reading since late September, as iron ore miners entered the West Australia–Qingdao corridor simultaneously.
+
+ But the broader maritime picture is sobering. 
+
+UNCTAD's Review of Maritime Transport forecasts zero growth in global maritime trade for twenty-twenty-six after volumes reached twelve point three billion tonnes in twenty-twenty-five.
+
+
+
+On air cargo: 
+
+air cargo performed significantly better than expected in twenty-twenty-six, benefiting from the continued boom in AI-related goods trade and from disruptions in maritime shipping that gave air cargo a relative price advantage. Air cargo growth is expected to moderate from five point three percent year over year in twenty-twenty-six to three point one percent in twenty-twenty-seven as those temporary supports fade.
+
+ 
+
+Airlines' EBIT is estimated to fall from seventy-five point two billion dollars in twenty-twenty-five to forty-seven billion dollars in twenty-twenty-six, with the operating margin declining from seven percent to three point nine percent.
+
+ Those margin numbers matter for FLYING's coverage universe.
+
+[CLOSING BRIEF]
+
+Three things on the watch list heading into next week.
+
+One. The CalPrivacy OOPS comment period is now open through January twentieth. 
+
+The CPPA has noted that since twenty-twenty, enforcement actions by the agency and the Attorney General's office demonstrate that many businesses fail to detect, honor, or properly implement opt-out preference signals in accordance with existing law.
+
+ 
+
+The new proposed rule includes clarification on cookie syncing, cross-device tracking and timing, plus a new rule requiring browsers to honor opt-out signals before firing tracking technologies.
+
+ Every Firecrown brand with a consent management platform needs a technical review against that timing standard before the comment period closes. File or don't file a comment — but know the rule.
+
+Two. The surveillance pricing wave is heading for the twenty-twenty-seven legislative sessions with real momentum. 
+
+The News/Media Alliance expects to spend significant time in the coming year on bills addressing surveillance and personalized pricing. Many news outlets have experimented with using algorithms to set subscription offers, and surveillance pricing laws seek to prevent outlets from using personal data to drive those algorithms.
+
+ 
+
+A class action was already filed in DC Superior Court against the Washington Post in June, alleging it used personal data to set renewal prices ranging from sixty dollars to one hundred seventy dollars for the same subscription.
+
+ If Firecrown brands use any algorithmic subscription pricing — introductory offers, renewal pricing, churn-prevention discounts — that methodology needs a legal review before the first state session gavels in.
+
+Three. SONAR's AI-powered Coverage Guide launched this week, and it is worth a look as both a freight intelligence tool and as a signal about how FreightWaves is evolving its data product suite. 
+
+December also brings SONAR's December updates, which include AI-powered insights and an enhanced user experience.
+
+ As a Firecrown brand, FreightWaves sits at the intersection of freight data and media — and the way SONAR packages AI-generated market intelligence is directly relevant to how the broader Firecrown portfolio should think about data-driven content products. Watch how the product develops.
+
+[SIGNOFF]
+
+That is Morning Docket for Thursday, December tenth, twenty-twenty-six. The script will be in your briefing folder with sourcing. If CalPrivacy's OOPS rulemaking or the SEC Reg S-K proposal are items you want to run through legal ops before next week, those files are worth pulling today. Have a productive morning, Darren.
+END OF EPISODE.
