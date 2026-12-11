@@ -1,0 +1,271 @@
+MORNING DOCKET — Friday, December 11, 2026
+A daily brief for the general counsel of a media company.
+
+Now I have comprehensive, well-sourced information across all required topic areas. Let me compose the full Morning Docket script.
+
+[COLD OPEN]
+
+Two federal courts issued rulings within four days of each other that are reshaping the IP landscape for every publisher that is now licensing — or refusing to license — its content to artificial intelligence companies. And California's privacy regulator opened a formal comment window that will determine whether the Global Privacy Control becomes a mandatory, enforceable signal across your digital properties. Those two threads alone define the week. We will work through both, and much more, this Friday morning.
+
+[INTRO]
+
+Good morning. It is Friday, December eleventh, twenty twenty-six. I am your Morning Docket, produced for Barrister Darren Caputo, General Counsel of Firecrown. This week's agenda covers the Second Circuit's revival of the Raw Story DMCA suit against OpenAI, the New York Times' new copyright action against SpaceX's AI subsidiary, California's new opt-out preference signal rulemaking, the ICO's final automated decision-making guidance issued yesterday, the SEC's proposed overhaul of executive compensation disclosure under Item 402 of Regulation S-K, a fresh read from the GAMA aircraft data that speaks directly to the FLYING and aviation audience, and a tightening freight market where the SONAR data continues to press shippers. We also have the eighth annual General Counsel Report from Relativity and FTI landing this week — it has numbers worth knowing. Let us begin with the headlines.
+
+[HEADLINE ROUNDUP]
+
+First. The Second Circuit, in a two-to-one decision issued on December fourth, revived the copyright lawsuit brought by Raw Story Media and AlterNet Media against OpenAI. 
+
+The court revived the lawsuit by those news publishers, accusing OpenAI of stripping copyright information from their articles before using them to train ChatGPT.
+
+ The significance is not about the fair use question — that remains unresolved. 
+
+Most AI copyright coverage asks whether training is fair use; this ruling, issued on Friday December fourth, turned on something earlier in the pipeline: how the data was prepared.
+
+ 
+
+The publishers allege that OpenAI used extraction software to separate the main text of their articles from the titles, author names, and usage terms around them, producing new copies without that information, and then trained ChatGPT on those copies. Under the Digital Millennium Copyright Act, removing such copyright management information can be actionable if the person knows it will facilitate infringement.
+
+ 
+
+The ruling reopens a route for publishers to bring DMCA claims over AI training data, where statutory damages run from twenty-five hundred to twenty-five thousand dollars per violation.
+
+ For every Firecrown brand — FreightWaves, FLYING, Boating and Sailing, Trains dot com — the specific production process by which a potential AI licensee or scraper extracts and stores your content is now a legally material question.
+
+Second. Four days after the Second Circuit spoke, the New York Times filed a new lawsuit. 
+
+The Times sued SpaceXSI in San Francisco federal court on Monday, alleging Elon Musk's company misused millions of the news organization's articles without permission to train its AI-powered chatbot Grok.
+
+ 
+
+The newspaper claims the company misused millions of copyright-protected articles without permission to develop and deploy generative AI, and the complaint appears to be the first from a U.S. news outlet against SpaceXSI over AI training.
+
+ This is the Times' third major AI copyright action, following suits against OpenAI and Microsoft in twenty twenty-three and Perplexity in twenty twenty-five. Notice also the deal side of the ledger: 
+
+News Corp and Brave settled their copyright dispute on December fourth
+
+, and 
+
+Future has renewed its deal with OpenAI as of December third of this year.
+
+ The market is bifurcating between publishers who sue and publishers who license. That is a decision every media company general counsel needs to have documented board-level reasoning for.
+
+Third. California's privacy agency moved this week. 
+
+The California Privacy Protection Agency opened the formal comment period on proposed amendments to implement regulations under the CCPA regarding opt-out preference signals
+
+ — referred to throughout the rulemaking as OOPS — on December fourth. 
+
+The proposal would expressly identify the Global Privacy Control as an example of a signal that businesses selling or sharing personal information must process as a valid opt-out request, add new illustrative examples addressing when a business must process the signal as a valid sale and share opt-out, and expand the CCPA's metrics-reporting obligations.
+
+ 
+
+The rulemaking also offers regulations that would clarify how preference signals apply to pseudonymous profiles, cookie syncing, and browser features, and requirements that businesses honor opt-out signals before firing tracking technologies.
+
+ 
+
+Written comments are due January twentieth, the same day the agency will host a public hearing.
+
+ If your digital properties run any kind of behavioral advertising or audience targeting — and several Firecrown properties do — you need to be in this comment period or at minimum tracking what comes out of it.
+
+Fourth. Across the Atlantic. 
+
+The Information Commissioner's Office of the United Kingdom published final guidance on automated decision-making on December ninth, twenty twenty-six.
+
+ 
+
+It explains how changes introduced by the Data Use and Access Act twenty twenty-five affect organisations using personal information to make decisions about people. The regulator said organisations may already be using automated decision-making when they score, rank, or prioritise people or assess eligibility for a service.
+
+ This is worth keeping close because 
+
+the Data Use and Access Act increased PECR penalties to five million pounds or four percent of turnover
+
+, and 
+
+the ICO has indicated that cookie compliance will be a renewed area of enforcement, particularly where organisations fail to offer meaningful opt-outs or rely on ambiguous statistical purposes.
+
+ Firecrown's UK-facing operations, including any audience data processed through the brands accessible to UK readers, sit inside this framework.
+
+Fifth. The SEC's proposed overhaul of executive compensation disclosure landed in the Federal Register on November nineteenth and is in its comment window now. 
+
+On November thirteenth, twenty twenty-six, the Securities and Exchange Commission proposed transformative amendments to Item 402 of Regulation S-K and related rules and forms governing executive and director compensation disclosure.
+
+ 
+
+If adopted, the rules would be the most significant executive compensation disclosure reform since two thousand and six.
+
+ 
+
+The proposed amendments would limit named executive officers to the principal executive officer and principal financial officer, reducing the group from typically five or more individuals to two in most cases.
+
+ 
+
+Comments are due on or before January nineteenth, twenty twenty-seven.
+
+ Firecrown is private, so the direct S-K obligation does not apply, but if the company is considering capital market activity or if any debt instruments impose reporting analogues, the direction of regulatory travel matters.
+
+Sixth. The Federal Maritime Commission entered the picture this week with an enforcement action against two of the world's largest container carriers. 
+
+The FMC launched enforcement proceedings against MSC Mediterranean Shipping Company and ZIM Integrated Shipping Services over an undisclosed cooperation agreement and potential regulatory violations.
+
+ This sits alongside the broader container shipping picture, which is shifting materially heading into next year. 
+
+Container shipping lines face a glut of new vessels next year that threatens to erode profits, ending a windfall year fueled by war-related disruption and port congestion.
+
+ For Boating and Sailing and the broader marine audience at Firecrown, the FMC enforcement story is live coverage territory and worth noting editorially.
+
+[DEEP DIVE]
+
+This week's deep dive is the AI copyright litigation environment for media publishers, because the Raw Story Second Circuit decision and the New York Times SpaceXSI filing arrived in the same week, and together they materially change the risk calculus for a company like Firecrown.
+
+Start with what the Second Circuit actually decided — and what it did not. 
+
+For two years, the most reliable tool AI companies had in copyright litigation was the motion to dismiss. Two appellate decisions issued on December fourth, twenty twenty-six, make that defense less reliable.
+
+ The Raw Story ruling did not hold that OpenAI infringed copyright. It held that the plaintiffs have standing to bring the DMCA claim. 
+
+The case is Raw Story Media and AlterNet Media against OpenAI, part of the consolidated copyright litigation in New York. The publishers allege that OpenAI used extraction software to separate the main text of their articles from the titles, author names and usage terms around them, producing new copies without that information, and then trained ChatGPT on those copies.
+
+ The standing question was whether stripping metadata constitutes a harm close enough to traditional copyright infringement to satisfy Article III. The court said yes. 
+
+If it survives a second motion to dismiss, the case enters discovery, and what emerges from discovery about OpenAI's training pipeline practices will be relevant to every AI developer that built on web-scraped text.
+
+
+
+That discovery phase is the number that matters for publishers. The damages exposure under DMCA Section 1202 is statutory — 
+
+damages run from twenty-five hundred to twenty-five thousand dollars per violation
+
+ — and when you are talking about the systematic processing of thousands of articles across dozens of publishers, the arithmetic scales quickly.
+
+Now layer on the Times versus SpaceXSI action. 
+
+The Times said in the complaint that SpaceXSI specifically promotes the use of Grok as a news source and that the chatbot recites Times content verbatim, closely summarizes it, and mimics its expressive style.
+
+ The verbatim reproduction claim is the most aggressive theory. It essentially argues that the trained model is not just the product of copyrighted inputs — it actively regenerates that copyrighted material at inference time. That is a meaningfully different and more direct harm theory than what Raw Story is pursuing.
+
+Where does this leave Firecrown? In several places simultaneously. FreightWaves, FLYING, Trains dot com, Boating and Sailing — all produce original journalism and original data products. That content has economic value, it carries copyright, and the DMCA theory now has appellate standing authority behind it. The licensing decision is no longer just a commercial question. It is also a risk-management question about what happens to your content after it leaves your servers.
+
+
+
+Conde Nast has signed a multi-year AI licensing deal with Meta.
+
+ Future renewed with OpenAI this week. News Corp settled with Brave. The licensing market is active. But so is the litigation market. The question you need a documented position on is: which posture is Firecrown in, and why?
+
+Three concrete actions for a general counsel heading into next week.
+
+First, commission a content audit across all Firecrown brands to establish what has been crawled and when. Check your robots dot txt files, your sitemap exposure, and whether any existing terms of service explicitly address AI training use. That audit becomes the foundation for any DMCA Section 1202 analysis you might want to undertake.
+
+Second, before any AI licensing conversation — and there will be more of them — ensure the term sheet addresses not just the right to use the content for training, but how the data is extracted and prepared. The Raw Story ruling means the metadata handling at extraction time is independently actionable. That needs to be a representation and warranty in any licensing agreement.
+
+Third, brief your editorial leadership and your board on the bifurcated market: some publishers are licensing and some are litigating. Neither path is obviously correct. What you should not be is undecided and undocumented. Put a memo in front of the board before the end of the first quarter of twenty twenty-seven.
+
+[GC BENCH]
+
+The legal technology and in-house AI story of the week is the eighth annual General Counsel Report from Relativity and FTI Consulting, released December eighth. The numbers are striking in both directions. 
+
+While in-house lawyers were once skeptical about AI, or simply didn't deploy tools that used the technology, a new survey by Relativity shows that eighty-seven percent of general counsel are today optimistic about AI's potential.
+
+ 
+
+Ninety-one percent of chief legal officers say they are using enterprise or legal-specific AI, including agentic and generative AI, for at least one legal function. Common use cases include legal operations, compliance monitoring, early case assessment, and privilege review.
+
+
+
+But the same report surfaces a friction point that general counsel will recognize immediately. 
+
+In interviews, general counsel cited overreliance on unverified AI output and non-lawyers using AI in place of legal counsel as key challenges.
+
+ 
+
+As one in-house lawyer put it in the report: we are seeing negative outcomes from other departments that use AI to perform legal work in lieu of the legal department, even questioning the judgment of the lawyer, which can be dangerous.
+
+
+
+The finding that stands out from a risk-management perspective: 
+
+sixty-eight percent of legal department leaders report improved work quality from AI, but fifty-four percent also cite drawbacks.
+
+ The gap between those two numbers is where governance lives. 
+
+General counsel evaluating platforms should establish a formal legal AI governance framework before scaling adoption across the department.
+
+ For a holding company like Firecrown with multiple operating brands and lean legal resources, the risk of brand-level staff bypassing legal for AI-generated advice is real and worth addressing with an internal policy before the end of the year. 
+
+Purpose-built platforms like Harvey, Legora, and Onit consistently receive strong reviews from legal ops professionals
+
+ as alternatives to general-purpose consumer AI tools, and the distinction matters for privilege and confidentiality.
+
+[INDUSTRY ANGLE]
+
+Freight, aviation, and marine all have concrete data points this week.
+
+On freight. SONAR and Craig Fuller have been characterizing the market over the last couple of weeks in terms that are precise and worth parsing. 
+
+The SONAR Outbound Tender Rejection Index sits at twelve point seven eight percent, a figure roughly equal to the peak reached during all of December twenty twenty-four. While that level reflects a healthy market by historical standards, the deceleration from earlier momentum has tempered optimism.
+
+ Fuller framed it this way in a recent FreightWaves analysis: 
+
+"Is this a strong year or is it a weakening year? I would say we've lost some momentum, but things are actually pretty good."
+
+ 
+
+And more recently, in a SONAR breakdown, Fuller notes that rising contract rates and a tightening spot-contract spread show shippers prioritizing capacity security over rock-bottom pricing.
+
+ The SONAR signal for freight entering year-end is tight capacity, with shippers locking in higher contract rates to secure positions. That dynamic has a direct editorial throughline for FreightWaves going into first-quarter coverage.
+
+
+
+The Logistics Managers' Index came in at seventy point four this week, signaling robust expansion for the sixth straight month.
+
+ That is a warehousing and logistics indicator worth noting editorially — a sustained expansion signal in the face of a volatile macro backdrop.
+
+On aviation. GAMA published its Third Quarter twenty twenty-six aircraft shipment and billing report on December ninth. 
+
+Overall airplane deliveries were essentially flat year-over-year at twenty-two hundred and four units through the first nine months of twenty twenty-six, but total airplane billings surged thirteen point three percent to nearly twenty-two billion dollars due to increased sales of pricier turboprops and business jets against declining piston shipments.
+
+ 
+
+Business jets increased seven point two percent to five hundred ninety-four units and turboprops rose two point four percent to four hundred nineteen, while piston airplanes decreased four percent to eleven hundred ninety-one.
+
+ For the FLYING editorial team, the story here is bifurcation: the high end of the market is healthy, but the piston segment — the entry point into general aviation ownership — is contracting. That affordability conversation is a durable editorial thread for the brand.
+
+On marine. 
+
+UNCTAD projects zero growth for global maritime trade this year due to the ongoing conflict in the Middle East.
+
+ 
+
+IMO negotiations concluded on December fourth with no agreement on a shipping carbon price, prolonging a deadlock that began after a postponement last year under pressure from the United States.
+
+ And 
+
+the United States warned major shipping nations it would impose sanctions on their ships and cargo if they backed a global carbon tax under discussion at the IMO.
+
+ For Boating and Sailing and the broader marine coverage, the carbon pricing deadlock and the tanker sanctions environment are both live stories heading into twenty twenty-seven.
+
+[CLOSING BRIEF]
+
+Three things on the watch list heading into next week and the close of the year.
+
+First, the CPPA opt-out preference signal comment window. 
+
+The formal comment period is open from December fourth through January twentieth, twenty twenty-seven.
+
+ Every Firecrown digital property that runs targeted advertising needs to be assessed against the proposed GPC and cookie syncing requirements before that window closes. If you plan to file a comment, you need to begin drafting now.
+
+Second, the SEC's executive compensation disclosure comment deadline. 
+
+Comments on the proposed Item 402 Regulation S-K amendments are due January nineteenth, twenty twenty-seven.
+
+ Even as a private company, Firecrown's commercial lenders, potential acquirers, and any SPAC or IPO path will expect familiarity with the direction of this rule. Track it.
+
+Third, the AI copyright litigation trajectory. The Raw Story standing ruling and the Times SpaceXSI complaint both arrived this week. 
+
+The majority of AI copyright suits filed since twenty twenty-three have stumbled at the first gate: the motion to dismiss.
+
+ That gate just got harder to hold. Watch for how courts respond to follow-on motions in both the Raw Story case and the Times versus SpaceXSI action over the next sixty days. The discovery that follows will be industry-defining.
+
+[SIGNOFF]
+
+That is your Morning Docket for Friday, December eleventh. You have been commuting with real data, real rulings, and real deadlines. This broadcast is produced for Barrister Darren Caputo, General Counsel at Firecrown. Have a productive day, and we will be back Monday morning.
+END OF EPISODE.
