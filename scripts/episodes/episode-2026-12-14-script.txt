@@ -1,0 +1,287 @@
+MORNING DOCKET — Monday, December 14, 2026
+A daily brief for the general counsel of a media company.
+
+Now I have comprehensive research across all the required topic areas. Let me write the full Morning Docket script.
+
+[COLD OPEN]
+
+Three stories set the legal and economic table for the week ahead. In the most consequential AI training copyright development of the year, the Third Circuit refused to rehear Thomson Reuters versus Ross, leaving intact the first federal appellate ruling that AI training on proprietary data is not automatically fair use — and setting a course toward a likely Supreme Court petition. At the same time, the New York Times filed a forty-one-page federal copyright complaint against Elon Musk's SpaceX Super Intelligence over the Grok chatbot, while California's privacy regulator simultaneously opened formal rulemaking on how every browser opt-out signal in the country must work. For a general counsel at a media company that publishes proprietary data, trains reader-facing tools, and operates across multiple US states and the UK, this is a week that earns its Monday morning coffee.
+
+[INTRO]
+
+Good morning. It is Monday, December fourteenth, twenty twenty-six. This is Morning Docket, the daily audio briefing for Barrister Darren Caputo, General Counsel at Firecrown. I'm your producer and host.
+
+Today's program runs through six segments. The headline roundup covers the AI copyright cascade, California's new opt-out preference signal rulemaking, the SEC's proposed overhaul of executive compensation disclosure, UK automated decision-making guidance from the Information Commission, and Business Insider's restructuring — a live case study in publishing pivot economics. Our deep dive examines the Third Circuit's Ross decision and what it means right now for every media company that hosts proprietary editorial data, trains recommendation systems, or provides data products to enterprise clients. The GC Bench looks at Harvey's Outlook integration and Amazon's new AI agents for in-house legal work. And the industry angle surveys the freight market, air cargo, and ocean rate signals going into the final weeks of twenty twenty-six.
+
+[HEADLINE ROUNDUP]
+
+First item. The New York Times versus SpaceX Super Intelligence. On December seventh, the Times filed a forty-one-page federal copyright lawsuit against SpaceXSI — the Palo Alto-based AI subsidiary of SpaceX that absorbed Elon Musk's former xAI operation and operates the Grok chatbot. 
+
+The complaint was filed in federal court and argues that SpaceXSI illegally copied millions of copyright-protected articles to develop and deploy the Grok chatbot.
+
+ The theory goes beyond pre-training ingestion. 
+
+The Times emphasized live product behavior, including real-time paywall circumvention and verbatim retrieval, raising what the complaint characterizes as vendor-risk questions for anyone who deploys the platform.
+
+ The same week, 
+
+Skyhorse Publishing filed a separate copyright lawsuit accusing SpaceXSI of using pirated books from shadow libraries to train its Grok models.
+
+ This is the third major AI copyright defendant the Times has sued, after OpenAI and Microsoft in twenty twenty-three and Perplexity in twenty twenty-five. The practical upshot for Firecrown: every content asset that FreightWaves, FLYING, Boating and Sailing, or Trains dot com publishes behind a subscription or registration gate is now a potential damages exhibit in someone else's lawsuit — or your own.
+
+Second item. The Third Circuit's Ross decision becomes firmer ground. 
+
+On December second, the Third Circuit denied Ross Intelligence's petition for panel rehearing and rehearing en banc, leaving intact the court's September twenty-ninth ruling — the first time a federal appellate court has addressed whether training AI on copyrighted material qualifies as fair use.
+
+ 
+
+Ross's attorney said the ruling distorts copyright law and exposes AI developers to crippling liability, and said Ross plans to petition the Supreme Court.
+
+ 
+
+Whether training a large language model on copyrighted works is fair use therefore remains unresolved at appellate level, and the denial of rehearing does nothing to change that.
+
+ So we have a narrow ruling — covering non-generative AI, proprietary legal headnotes — that is nonetheless now the best-available appellate guidance. And simultaneously, 
+
+the Second Circuit on December fourth vacated a district court's dismissal of copyright claims brought by Raw Story Media and AlterNet Media against OpenAI, ruling that an alleged unauthorized copying step during AI training is enough to establish Article Three standing for a DMCA claim.
+
+ Two circuits, same week, both moving in the rights-holder direction. That trend has a direction, and you should be reading it.
+
+Third item. CalPrivacy's OOPS rulemaking opens. 
+
+The California Privacy Protection Agency, which now brands itself CalPrivacy, published its Notice of Proposed Rulemaking on Opt-out Preference Signals on December fourth, twenty twenty-six.
+
+ The acronym — OOPS — is intentional. The agency is proposing to formally codify Global Privacy Control as the named example of a compliant opt-out signal, 
+
+and preliminary enforcement findings already show that many businesses fail to detect, honor, or properly implement opt-out preference signals in accordance with existing law.
+
+ 
+
+The written comment period closes January twentieth, twenty twenty-seven.
+
+ The proposed rules would also require businesses subject to metrics reporting to disclose how many opt-out requests they received through OOPS — which is a transparency obligation with teeth. For publishers that sell targeted advertising, this is not abstract. If your ad tech stack is not reading and honoring GPC signals before dropping tracking cookies, you are already in the enforcement zone. 
+
+In the first quarter of twenty twenty-six alone, California regulators issued over four million dollars in fines across three enforcement actions, including two point seven five million from Disney and ABC.
+
+
+
+Fourth item. The SEC proposes an overhaul of executive compensation disclosure. 
+
+On December tenth, the Securities and Exchange Commission proposed a fundamental overhaul of its executive and director compensation disclosure rules — a substantial shift from the current framework that has been in place since two thousand six.
+
+ The headline changes: 
+
+the complex compensation-actually-paid calculation and the prescribed pay-versus-performance table would be eliminated. Companies would instead describe the relationship between the top executive's total compensation earned and the company's three-year cumulative total shareholder return. Net income, peer group TSR, and the tabular list of performance measures would be dropped.
+
+ Additionally, 
+
+the aggregate perquisite disclosure threshold would rise from ten thousand dollars to one hundred fifty thousand dollars per named executive officer.
+
+ For private companies like Firecrown, the direct compliance impact is limited. But the direction of travel matters: 
+
+the SEC stepped back from its traditional role in reviewing shareholder proposals in twenty twenty-six, putting greater responsibility on companies and investors to navigate disputes over proxy disclosure and proposal exclusions.
+
+
+
+Fifth item. The UK Information Commission publishes final automated decision-making guidance. 
+
+On December ninth, the Information Commissioner's Office published final guidance on automated decision-making. It explains how changes introduced by the Data Use and Access Act twenty twenty-five affect organisations using personal information to make decisions about people.
+
+ This matters for Firecrown's UK-touching operations because 
+
+the Data Use and Access Act increased PECR penalties to five million pounds or four percent of turnover.
+
+ 
+
+The ICO has indicated that enforcement action may be prioritised where automated decision-making systems lack transparency or fail to offer meaningful human intervention.
+
+ Any recommendation engine, paywall decision system, or audience-scoring tool that operates on UK readers now carries disclosure obligations that did not exist in the same form under the old regime. 
+
+As of September thirtieth, twenty twenty-six, the Information Commission formally took over all functions of the ICO under the Data Use and Access Act.
+
+ The regulator has changed its legal name. Its enforcement appetite has not shrunk.
+
+Sixth item. Business Insider as a publishing cautionary and strategic signal. 
+
+Business Insider announced on December second that it will cut twenty-five percent of its workforce as AI search summaries reduce visits to news sites. Its CEO says the outlet will become a smaller company built around journalist-led franchises, newsletters, live events, and a premium subscription tier due in the first quarter of twenty twenty-seven.
+
+ 
+
+The company points to a drop in online traffic as search engines and chatbots summarize the news, and its CEO said the model built on reach alone is no longer enough.
+
+ This mirrors a broader data point: 
+
+Google traffic from organic search to more than twenty-five hundred sites was down by a third globally last year, according to Chartbeat data cited in the Reuters Institute's Journalism and Technology Trends and Predictions report for twenty twenty-six.
+
+ 
+
+Subscription and membership remain the biggest revenue focus — seventy-six percent — for publishers, ahead of both display and native advertising, according to the Reuters Institute's report.
+
+ Firecrown's model, anchored in specialist audience and proprietary data, is structurally better positioned than general news. But the Business Insider story is a live signal about which revenue lines are compressing and which must be accelerated.
+
+[DEEP DIVE]
+
+The Thomson Reuters versus Ross ruling, now hardened by the December second denial of rehearing, is the most consequential intellectual property development of this year for a media company that is also in the data business. Take eleven minutes to understand what it actually says and what it does not say, because misreading it in either direction creates risk.
+
+What the ruling says: 
+
+the Third Circuit affirmed the district court's summary judgment rulings for Thomson Reuters, holding that Westlaw's headnotes are copyrightable and that Ross's use of them was not fair use.
+
+ On the first fair use factor, 
+
+the court found that Ross's use was commercial and minimally transformative at best — the headnotes served the same purpose in Ross's product as they do in Westlaw, namely powering legal research.
+
+ On the fourth factor, the market harm analysis, 
+
+the court treated AI training licences as a cognisable market whose loss counts against fair use.
+
+ That is the sentence that changes enterprise AI procurement decisions. It means that when a company builds a competing product by training on your proprietary editorial content, the fact that you have not yet licensed that content for training purposes is not a defence for them — it is evidence of a harm you have suffered. Practically: a licensing market for AI training data now has appellate recognition in the Third Circuit, even if you have never signed a single licensing agreement.
+
+What the ruling does not say: 
+
+Ross's search engine did not feature generative AI.
+
+ 
+
+Whether training a large language model on copyrighted works is fair use therefore remains unresolved at appellate level.
+
+ The court explicitly limited its analysis to non-generative AI, and the relationship between training and output in a generative system was not before it. So when someone says this ruling decides whether OpenAI's training practices are fair use, they are wrong. When someone says it is irrelevant to Firecrown's situation, they may also be wrong.
+
+Where does Firecrown sit? Consider three exposure lanes. First, as a potential plaintiff. FreightWaves, SONAR, Trains dot com, FLYING, and the other Firecrown brands generate proprietary editorial content, data products, and curated industry intelligence. 
+
+The Third Circuit recognized harm to a rapidly developing market for licensing content as AI training data, even though Thomson Reuters had never licensed its headnotes to others. Rights holders should build evidence of that market, such as their own use of the content to train AI tools, which the court noted Thomson Reuters already does.
+
+ That is a direct action item. If SONAR's freight market data, FreightWaves' editorial archive, or FLYING's aviation content is appearing in AI-generated answers without a licensing agreement, you now have a cleaner argument than existed six months ago.
+
+Second, as a vendor-risk manager. 
+
+Together with the Times's earlier litigation against OpenAI, Microsoft, and Perplexity, the December actions underscore that major rights holders are escalating both the financial stakes and the breadth of defendants across the frontier AI ecosystem.
+
+ Firecrown's AI vendors — any tool that is ingesting your internal documents, editorial content, or subscriber data to generate outputs — need to be evaluated for how they handle training data. If a vendor is using your content to train or fine-tune a model that then competes with you, the Ross framework is now legally live.
+
+Third, as a data publisher thinking about contractual infrastructure. 
+
+A licensing deal signed this week that permits AI-based retrieval without granting training rights means the same content is now being licensed along two separate axes — retrieval and training — and the exact wording of a licence is more important than it has ever been.
+
+ Every content licensing agreement in Firecrown's portfolio should now have an explicit AI training provision. If those agreements were signed before twenty twenty-four, they almost certainly do not.
+
+The Second Circuit Raw Story decision adds a parallel pressure point. 
+
+The court's standing analysis focused on OpenAI's text extraction process, which allegedly created unauthorized copies of articles by separating main content from copyright management information.
+
+ That is a technical process argument about how scraping software works. It means that even if a vendor claims no content ever appeared in their model's output, the mechanical process of ingestion may still trigger liability if copyright management information was stripped along the way. For publishers: embed copyright management information in your digital assets and audit whether your content licensing agreements require downstream preservation of that information.
+
+Three concrete actions. One: commission an AI content audit in January. Map which Firecrown editorial assets, data indices, and subscription content are publicly crawlable versus gated, identify what copyright management information is embedded in each asset, and assess whether any vendor agreement explicitly addresses AI training use. Two: build a brief internal licensing memo. The Third Circuit has just told you that an AI training licensing market exists even if you have never tried to sell into it. Document Firecrown's internal use of its own content for any AI tool — SONAR's AI features, any recommendation engine — because that documentation is now evidence of market existence if you ever need to enforce. Three: add an AI training carve-out to your standard content syndication and licensing terms in the next contract refresh cycle. The language should specifically prohibit use of Firecrown content for AI model training or fine-tuning absent a separate written licence, and should require downstream licensees to impose the same restriction on sub-licensees.
+
+[GC BENCH]
+
+Legal technology moved materially last week, and two items are relevant to your day-to-day stack.
+
+First: Harvey's Outlook integration. 
+
+On December tenth, Harvey announced it is bringing AI-powered legal work directly into Microsoft Outlook, with agents for email and attachment review, reply drafting in the user's own writing style, bulk filing and search in its Vault, and seamless continuation of threads in the web application.
+
+ Early access begins December ninth with general availability planned for early twenty twenty-seven. The significance for a small in-house legal function like Firecrown's is that this collapses the gap between where legal work starts — the inbox — and where it gets actioned. The practical caution: drafts generated in Outlook will carry the credibility of a human-authored reply unless you establish a team protocol for review. Build the workflow before the tool. Separately, 
+
+on December tenth, Pilot5 — an AI platform that puts five models from different providers on the same legal question simultaneously — joined Harvey's Connector Library, allowing lawyers to build a brief with Pilot5's companion, run a deliberation, and read the resulting recommendation without leaving Harvey.
+
+ That is a meaningful step toward structured second-opinion processes for legal analysis inside a single environment.
+
+Second: AWS launches AI agents for legal work. 
+
+Amazon Web Services launched AI agents for contract, litigation, and regulatory work on its Quick platform, with Harvey, Legora, and Thomson Reuters among the providers aboard, with the requirement that lawyers still sign off on all outputs.
+
+ This is significant for procurement reasons. AWS is now a credible deployment environment for legal AI, which means Firecrown's existing AWS infrastructure agreements may already provide a commercial path to in-house legal AI tools without a separate enterprise negotiation with each vendor. Worth a conversation with your IT procurement lead.
+
+One broader observation on the legal tech market: 
+
+Harvey raised five hundred fifty million dollars in September twenty twenty-six at a valuation of fifteen point five billion dollars.
+
+ The AI-for-law category is attracting capital at a scale that is forcing platform consolidation. Tools that looked stable eighteen months ago are now being repositioned, bundled, or acquired. Any legal tech contract you sign for more than one year should include data portability provisions and clear termination rights, because the vendor landscape will look different when that term expires.
+
+[INDUSTRY ANGLE]
+
+The freight market enters December in a configuration Craig Fuller has described as unlike any he has tracked before. 
+
+Rejection rates rose heading into the Thanksgiving holiday and tracked well above year-ago levels, but the surge lacked the aggressive momentum seen in the same period last year — a signal, Fuller said, that the truckload market has settled into an unusually stable groove. "I could argue that this is the most boring market that we have covered in years," he said.
+
+ 
+
+Fuller said the critical question now is whether December, January, and February sustain that volume or give it back — a pattern that will shape shipper and carrier strategy heading into twenty twenty-seven.
+
+
+
+The stability, however, is not fragility in the shipper's favour. 
+
+As truckload capacity tightens and regulatory enforcement continues to reshape the market, industry analysts say carriers have regained pricing power, creating higher rates, greater service pressures and renewed challenges for shippers.
+
+ The FMCSA added a regulatory dimension on December tenth. 
+
+The Federal Motor Carrier Safety Administration published a supplemental proposal that could fundamentally change how digital freight marketplaces, load boards, and transportation intermediaries are regulated across the United States.
+
+ 
+
+The revised proposal would establish a five-business-day response period following receipt of a qualifying request, under which a party to a brokered transaction could request an electronic copy of the applicable transaction record.
+
+ FreightWaves and SONAR cover the broker community extensively. This is a development your editorial and product teams will want to track.
+
+On the SONAR product side: 
+
+SONAR announced a significant expansion of its Coverage Guide tool in April and continued building through the year, introducing Coverage Guide Connect — an API-driven capability that allows carrier sales teams to send loads directly from their TMS or internal systems into SONAR, where they are automatically displayed in the Coverage Guide user interface and enriched with real-time market intelligence, difficulty scoring, and coverage guidance.
+
+ That product line represents a material expansion of SONAR's enterprise footprint into brokerage operations — directly relevant to FreightWaves' commercial positioning.
+
+On air cargo: 
+
+the latest WorldACD figures, published December seventh, reveal a growing disconnect between air cargo demand and pricing, with global tonnage declining three percent in November compared with October, while average spot rates increased by eleven percent. Global spot rates were forty-two percent higher than a year earlier.
+
+ 
+
+TAC Index recorded a fifty-two percent year-on-year increase in average freight rates from Frankfurt to North America in November.
+
+ 
+
+Air freight from China to North America rose twenty-eight percent in one week to ten dollars and seventy-five cents per kilogram as of December first.
+
+
+
+For ocean, the market is bifurcated by trade lane. 
+
+As of December ninth, Asia-Europe spot rates jumped in the week to December third on rate increases and port congestion as Suez services returned, while rates to the US kept sliding.
+
+ 
+
+Drewry's World Container Index assessed Shanghai to Los Angeles at six thousand six hundred ninety-six dollars and Shanghai to New York at seven thousand four hundred five dollars per forty-foot container on December third.
+
+ Pre-Lunar New Year front-loading and potential tariff pressures could tighten vessel space in the final weeks of the month.
+
+[CLOSING BRIEF]
+
+Three things on the watch list for the week ahead.
+
+First, the Ross Supreme Court petition. 
+
+The denial of rehearing sets up the first US Supreme Court appeal in a copyright case over AI training, and Ross's attorney said Ross plans to petition the Court.
+
+ Watch for the petition filing. If the Court grants certiorari, every content deal, vendor agreement, and AI strategy document you are negotiating becomes a Supreme Court litigation artifact.
+
+Second, the CalPrivacy OOPS comment period. 
+
+CalPrivacy opened formal rulemaking on opt-out preference signals on December fourth.
+
+ The comment window closes January twentieth. Media companies and publishers have standing to comment on how the rules apply to editorial sites, subscription paywalls, and registered-user tracking. If Firecrown's ad tech stack relies on pixel-based tracking of non-subscribers, you have six weeks to either comment on the proposed rules or begin a compliance gap analysis — ideally both.
+
+Third, the December freight market inflection point. 
+
+Despite the calm, Fuller has cautioned that shippers should not read stability as permanence. His sources across the freight market indicate shippers are on notice, having found capacity more difficult to secure this year than in previous years.
+
+ 
+
+The most immediate risk to the current market calm is severe winter weather. A major storm could shut down motor carriers, disrupt freight flows, and turn the Goldilocks market into a crisis almost overnight.
+
+ FreightWaves' SONAR Pricing Power Index and the Outbound Tender Rejection Index are the instruments to watch. If rejection rates spike above fifteen percent before year end, the two thousand twenty-seven contract season repricing that shippers were hoping to avoid will arrive on an accelerated timeline.
+
+[SIGNOFF]
+
+That is Morning Docket for Monday, December fourteenth. The script and citations are on file. I will be back tomorrow morning with any intraday developments on the Ross Supreme Court petition, further earnings signals from the freight sector, and updates from the SEC's December rulemaking calendar. Have a focused week.
+END OF EPISODE.
