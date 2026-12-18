@@ -1,0 +1,357 @@
+MORNING DOCKET — Friday, December 18, 2026
+A daily brief for the general counsel of a media company.
+
+Now I have enough material from the searches to write a thorough, well-sourced Morning Docket script. Let me compose it.
+
+[COLD OPEN]
+
+The freight market is knocking on a record door. Trucking spot rates hit three dollars and seventy-nine cents per mile this week — one cent below an all-time high — and Craig Fuller says the holiday weekend could push them over the top. Meanwhile, in federal court in Seattle, Amazon is fighting to stay out of discovery on a case alleging it secretly overcharged a million-plus advertisers by as much as two hundred and fifty percent on peak shopping days. And two new publisher copyright suits against AI companies landed in the last forty-eight hours alone. This is a week where the freight market, the ad-tech docket, and the AI copyright front all moved simultaneously. It is Friday, December 18, 2026. Let's get to it.
+
+[INTRO]
+
+Good morning. This is Morning Docket, your legal and business briefing for Firecrown General Counsel. Today is Friday, December 18. Coming up: California raises its privacy fines heading into 2027, and issues four new opt-out enforcement orders. The UK's Information Commission puts out fresh guidance on automated decision-making, with PECR fines now capped at seventeen-and-a-half million pounds. The Second Circuit revives a DMCA case against OpenAI and gives publishers new standing theory — Newsweek filed its own class action against OpenAI yesterday. The SEC is watching every AI disclosure in every Form 10-K in real time. And the Union Pacific-Norfolk Southern merger hits a credibility problem at the Surface Transportation Board. All of that plus the GC Bench and your freight-and-industry close. Let's move.
+
+[HEADLINE ROUNDUP]
+
+First item. California raises CCPA fines seven percent, effective January 1st.
+
+
+
+On December 8, the California Privacy Protection Agency announced updated monetary amounts associated with the applicability and enforcement of the CCPA.
+
+ The inflation adjustment is not trivial. 
+
+California increases CCPA fines and penalties by seven percent for 2027, raising potential costs for businesses that violate state privacy requirements. Administrative fines will move to two thousand eight hundred and forty-nine dollars per violation, and to eight thousand five hundred and forty-seven dollars for intentional violations or those involving consumers under sixteen. Data breach statutory damages will now range from one hundred and fourteen to eight hundred and fifty-five dollars per consumer per incident.
+
+
+
+Alongside those numbers, CalPrivacy issued substantive enforcement orders this week. 
+
+The agency issued final orders in four enforcement actions involving alleged failures to comply with the CCPA's requirements for opting out of the sale or sharing of personal information.
+
+ The common thread: broken or absent opt-out signals. 
+
+Three of the four companies' privacy policies did not explain how they process opt-out preference signals, as the CCPA regulations require.
+
+ And there is a rulemaking in motion. 
+
+On December 4, CalPrivacy began formal rulemaking on proposed opt-out preference signal regulations. The proposal would expressly recognize Global Privacy Control as a qualifying signal.
+
+
+
+For Firecrown: every brand — FreightWaves, FLYING, Boating and Sailing, Spacestore — needs a live, documented Global Privacy Control response before January 1. That is twelve days from today.
+
+Second item. The FTC and Amazon, now in active motion practice.
+
+
+
+The Federal Trade Commission sued Amazon, alleging the e-commerce giant secretly and systematically overcharged advertisers on its platform by manipulating its pricing and auction systems.
+
+ That suit, filed in August, has escalated sharply this month. 
+
+Amazon filed a motion to dismiss on December 7th — fifty-seven pages, oral argument requested, noting date February 17th.
+
+ 
+
+Amazon then filed a motion to stay discovery on December 11th.
+
+ The numbers in the complaint are significant for anyone who buys programmatic advertising. 
+
+The unredacted portions of the complaint allege that Amazon secretly raises advertising prices by as much as fifty percent above auction results on ordinary days and by as much as two hundred and fifty percent on major shopping days like Prime Day or Black Friday.
+
+
+
+There is a document-behavior angle worth noting. 
+
+The revised auction help page was live by December 16, nine days after Amazon filed its motion to dismiss.
+
+ The FTC had identified that page as the only one that disclosed reserve prices. If your company buys Sponsored Products or Sponsored Brands on Amazon, preserve your records from this period. This case will produce discovery that reshapes how the buy side understands what it has actually been paying.
+
+Third item. The Second Circuit hands publishers a new DMCA weapon against OpenAI.
+
+This is the most consequential IP development this week for a media holding company. 
+
+The U.S. Court of Appeals for the Second Circuit on December 4 vacated a district court's dismissal of copyright claims brought by Raw Story Media and AlterNet Media against OpenAI, ruling that an alleged unauthorized copying step during AI training is enough to establish Article III standing for a DMCA claim.
+
+ The theory is specific: 
+
+the court found that copyright owners plausibly alleged standing to pursue claims under the Digital Millennium Copyright Act where the process of removing copyright management information resulted in unauthorized copies of their copyrighted works.
+
+
+
+That ruling opened the door and publishers are walking through it fast. 
+
+Newsweek filed a proposed class action lawsuit against OpenAI on December 17 over alleged misuse of copyrighted material.
+
+ 
+
+The suit alleges defendants acted without permission, without payment, and without regard to copyright notices, terms of service, paywalls, or machine-readable signals such as robots-dot-txt.
+
+ And the New York Times moved on a different front. 
+
+The Times sued SpaceX's AI division in the U.S. District Court for the Northern District of California. The division, now called SpaceX Super Intelligence and formerly xAI, is alleged to have trained Grok models on millions of the Times' copyrighted works without permission, and to have pulled Times journalism by getting around its paywalls.
+
+ 
+
+The complaint seeks damages, a permanent injunction, and an order to destroy AI models and training datasets that use Times works.
+
+
+
+For Firecrown: the Second Circuit ruling means plaintiffs can now clear the motion-to-dismiss stage more reliably. 
+
+If this case survives a second motion to dismiss and enters discovery, what emerges about OpenAI's training pipeline practices will be relevant to every AI developer that built on web-scraped text.
+
+ Every Firecrown brand that has licensed or not licensed its content to an AI company should have a current content-protection audit on file.
+
+Fourth item. The UK Information Commission steps up on automated decision-making and PECR.
+
+
+
+Enforcement now sits with the Information Commission, which replaced the ICO on September 30, 2026.
+
+ Two things happened in the last ten days that matter for Firecrown's UK operations. 
+
+The new guidance on automated decision-making technology came on December 10 in direct response to the Data Use and Access Act 2025.
+
+ 
+
+Organizations should ensure that safeguards are not only documented but operationalized — the Information Commission has indicated enforcement action may be prioritized where automated decision-making systems lack transparency or fail to offer meaningful human intervention.
+
+
+
+Separately, PECR fines have moved dramatically. 
+
+The Act gives the Information Commission new powers, including the ability to compel witnesses to attend interviews, request technical reports, and issue fines of up to seventeen-and-a-half million pounds or four percent of global turnover under the Privacy and Electronic Communications Regulations.
+
+ The old cap was five hundred thousand pounds. 
+
+The Commission has indicated that cookie compliance will be a renewed area of enforcement, particularly where organizations fail to offer meaningful opt-outs or rely on ambiguous statistical purposes.
+
+ If Firecrown's UK-facing brands — including Trains-dot-com and FLYING in their UK digital editions — are not running consent management that satisfies the revised PECR standard, the exposure is now material.
+
+Fifth item. The SEC is reading AI disclosures like it reads earnings guidance.
+
+
+
+On October 30, SEC Enforcement Director David Woodcock told Reuters that the agency is examining AI companies' corporate disclosures, stating that the agency's principal concern is that people are making accurate disclosures about material information so that investors know what they are getting into.
+
+ 
+
+The Division of Enforcement communicated it is actively monitoring corporate AI disclosures for accuracy, and the Division of Examinations released its fiscal year 2027 examination priorities with a heightened emphasis on AI and cybersecurity at SEC-registered investment advisers and broker-dealers.
+
+
+
+
+
+As of December 17, Silicon Valley's alarms about artificial intelligence are growing louder as Washington's debate over what to do grows more intense. Almost unnoticed, public companies have started writing part of the answer in their own securities filings.
+
+ The underlying framework matters: 
+
+Chair Atkins has said the SEC's approach is anchored in materiality, and in January 2026 launched a review of Regulation S-K on that theme.
+
+ There is no AI-specific disclosure rule. 
+
+Where AI is identified as a material risk, staff has asked companies to describe their AI governance policies, including board-level oversight, and to disclose their AI risk management and corporate governance policies and the oversight of those risks by the board of directors.
+
+ Firecrown is private, so the direct SEC filing obligation does not apply, but the standard of disclosure governance being set here defines best practice for board reporting and investor communications regardless of registration status.
+
+Sixth item. The Amazon-FTC ad auction case and subscription enforcement at the FTC.
+
+
+
+On December 1, Chris Mufarrige, who leads the FTC's Bureau of Consumer Protection and is nominated to be a commissioner, told the Senate Commerce Committee that consumer protection will remain a top priority. He pledged vigorous enforcement against fraud, deceptive advertising, hidden fees, and unfair practices.
+
+ 
+
+On December 10, the FTC and five states announced a twenty-seven-and-a-half million dollar settlement with a personal finance app that marketed itself as a way to save money, including by canceling unwanted subscriptions.
+
+ For media companies running digital subscription products — which describes most of Firecrown's consumer brands — the FTC is enforcing the existing rules on cancellation and renewal, not waiting for new rulemaking.
+
+[DEEP DIVE]
+
+Today's deep dive: the publisher copyright wars against AI, what the Second Circuit ruling actually changes, and what a GC at a media holding company needs to do about it right now.
+
+Let's start with the terrain. 
+
+More than one hundred and sixty copyright infringement lawsuits have been filed against AI companies in the US, with plaintiffs ranging from news organizations and book publishers to music labels.
+
+ Until this month, AI defendants had a reliable tool: the motion to dismiss. Courts were skeptical that publishers could show concrete harm at the pleading stage. That is changing.
+
+The Second Circuit decision is the pivot. 
+
+Raw Story Media and AlterNet Media sued OpenAI, the creator of ChatGPT, alleging that it intentionally removed copyright management information from their copyrighted news articles in violation of the DMCA. According to the plaintiffs, OpenAI used software to download their articles, extract the text, and create copies without copyright management information for purposes of training its AI models.
+
+ The district court said that was not enough injury to get into federal court. The Second Circuit disagreed. 
+
+Courts in multiple jurisdictions had agreed that training data use was too attenuated from any harm publishers could demonstrate at the pleading stage. That defense has not disappeared, but two appellate decisions issued on December 4, 2026 make it less reliable.
+
+
+
+Why does that matter for Firecrown specifically? FreightWaves publishes proprietary market intelligence, original journalism, and data-driven analysis. FLYING publishes expert aviation content built over decades. Boating and Sailing has archive depth. Each of those is exactly the kind of well-edited, fact-checked, authoritative content that AI companies have targeted. 
+
+As Newsweek's complaint notes, OpenAI chose periodical-publisher articles because they pass through a rigorous process of research and reporting, drafting, editing, and fact-checking before they ever reach the public, which makes them especially valuable for training models intended to produce accurate, well-formed natural-language text.
+
+ That is a description of Firecrown's editorial product.
+
+There are now two theories on the table. The first is the classic training-data theory — massive copying without license. The second, freshly validated in the Second Circuit, is the DMCA copyright management information theory — the act of stripping metadata and bylines during the scraping process itself constitutes infringement. 
+
+Publishers are now going after real-time retrieval as well as training, so AI deployers should review how their products fetch and display third-party content.
+
+
+
+Meanwhile, settlements are establishing real prices. 
+
+Anthropic's settlement in the books litigation showed just how costly copyright missteps can be in AI development
+
+ — the number was one-and-a-half billion dollars. That is the reference point against which every AI licensing negotiation is now being conducted.
+
+There is also a UK dimension that matters for Firecrown. 
+
+In December, the High Court in London ruled that Getty's case against Stability AI could go to trial after Stability AI failed to persuade a judge that two aspects of the claim — relating to training and development as well as copyright — should be struck out.
+
+ The UK litigation is proceeding in parallel with the US cases. Cross-border IP risk is real.
+
+Here are three concrete actions for the GC bench.
+
+Action one: conduct a content-protection audit across all Firecrown brands before the end of Q1. That means checking robots-dot-txt configurations, reviewing whether copyright management information — bylines, publication dates, ownership metadata — is embedded in HTML and structured data, and confirming that Terms of Service prohibit AI training scraping. This is now a first-line legal defense, not just a technical housekeeping item.
+
+Action two: evaluate licensing positions proactively. The major AI companies are negotiating deals. 
+
+Newsweek, filing its class action on December 17, is positioning itself as a lead plaintiff in a proposed class of news publishers.
+
+ Firecrown needs to decide whether to join, opt out and negotiate independently, or maintain a purely defensive posture. That decision should be made with full knowledge of the content audit results from action one.
+
+Action three: map which Firecrown content, particularly SONAR data and FreightWaves proprietary market analysis, is appearing in AI-generated outputs. Tools exist to detect this. The difference between licensed and unlicensed use of freight market data is not just a copyright question — it is a data asset valuation question that affects how SONAR is priced and positioned commercially.
+
+[GC BENCH]
+
+GC Bench. Legal technology and AI tools for in-house counsel.
+
+The clearest signal in legal tech this week is market consolidation at the top. 
+
+In September 2026, Harvey announced a five hundred and fifty million dollar raise at a valuation of fifteen-and-a-half billion dollars, in a round co-led by Diffusion Capital Partners.
+
+ To calibrate that number: 
+
+Harvey's five hundred and fifty million dollar raise accounts for sixteen percent of the three-point-three-five billion dollars invested in legal tech companies globally so far in 2026, according to PitchBook data.
+
+ 
+
+Harvey and Legora have used their coffers to go on an acquisition spree. Alongside its latest fundraise, Harvey announced it was buying AI agent security startup Guardrails AI, its fourth acquisition this year.
+
+
+
+What does this mean practically for a solo or small in-house legal team at a media holding company? The enterprise tools — Harvey, Legora — are sized and priced for law firms and large in-house departments. 
+
+For most corporate legal teams in 2026, Ironclad is the strongest full contract lifecycle management platform, GC AI is the best generalist assistant with published pricing at five hundred dollars per seat per month, and Streamline AI owns intake.
+
+ 
+
+GC AI describes itself as the only legal AI built end to end for in-house counsel, from the web app and Word add-in to agent connectors that bring thirty-plus apps into one chat.
+
+
+
+There is a governance note attached to all of this. 
+
+The SEC Division official who flagged generic AI disclosures has encouraged companies that identified material AI risks to disclose their AI risk management and corporate governance policies, and the oversight of those risks by the board of directors.
+
+ Even as a private company, Firecrown's board should have a formal AI governance policy on file, because that document becomes important the moment any investor, lender, or acquisition counterpart conducts due diligence. The GC is typically the author of that document.
+
+One specific tool development worth noting: 
+
+the Information Commission published guidance on AI-generated subject access requests in December.
+
+ 
+
+The deciding factor of whether a data subject access request is valid or not is whether the individual is seeking to access their own personal data.
+
+ This matters because Firecrown's subscriber databases, newsletter lists, and e-commerce customer records across Spacestore are all subject to DSAR obligations in both California and the UK. If someone uses an AI tool to file a DSAR on behalf of a subscriber, the guidance says the request is valid. Build that into your response workflows now.
+
+[INDUSTRY ANGLE]
+
+Industry angle. Freight, rail, aviation, and marine — the economic signals from Firecrown's core beats.
+
+The freight market is the story this week. 
+
+Trucking spot rates are on the verge of an all-time high, with FreightWaves CEO Craig Fuller warning that the market could cross the three-dollar-and-eighty-cents-per-mile threshold before the weekend. SONAR's National Truckload Index currently stands at three dollars and seventy-nine cents per mile — one cent below the existing record — and the holiday period could supply the final push needed to set a new benchmark.
+
+
+
+The underlying dynamics are specific. 
+
+Fuller noted that consumer freight demand remains softer than the market would prefer, while the industrial economy has seen quite substantial growth compared to eighteen months ago. Capacity, meanwhile, has tightened meaningfully in the final months of the year, and channel checks indicate freight volumes are good, not great.
+
+ 
+
+Shippers are likely to agree to sizable contract rate concessions to secure truck capacity heading into the new year, Fuller said.
+
+
+
+For Trains-dot-com readers, the rail picture is equally active — and legally complicated. 
+
+The Surface Transportation Board has ordered Union Pacific and Norfolk Southern to review all support statements they submitted for their planned merger after two people said their names appeared on letters they did not write.
+
+ 
+
+The railroads had until December 17 to certify that they completed the review and remove any unauthorized statements.
+
+ That deadline was yesterday. 
+
+Union Pacific wants to buy Norfolk Southern in an eighty-five billion dollar deal that would create the largest railroad in American history, spanning forty-three states.
+
+ 
+
+The Justice Department filed a preliminary comment on the merger on December 3.
+
+ Nine state attorneys general have also weighed in with concerns about pricing and competition. This will be a Trains-dot-com story well into 2027.
+
+On the intermodal side: 
+
+U.S. rail traffic rose seven-point-seven percent year over year in the week ending December 5, led by a ten-point-seven percent increase in intermodal volume.
+
+ 
+
+U.S. retailers raised their first-quarter import forecast after projecting a December record of two-point-three-two million TEUs, up nearly sixteen percent year over year at major U.S. ports. Trans-Pacific carriers have scheduled up to thirty percent more weekly capacity for December, and spot rates could rebound ahead of the February 6 Lunar New Year as shippers move cargo before factory closures.
+
+
+
+For the marine and aviation verticals: 
+
+the International Maritime Organization reported one hundred and sixty-three confirmed maritime incidents across the Middle East and Strait of Hormuz as of December 15, compared with one hundred and fifty-five reported the week prior.
+
+ Escalating. And on the air cargo side: 
+
+FedEx plans to retire its MD-11 fleet by 2032 as it adds long-haul capacity for expedited freight, with eight Boeing 777 freighters due through 2029 and eight 777-8F variants expected from 2032 through 2034.
+
+ That is an editorial story for FLYING and a commercial signal for anyone modeling air freight economics.
+
+[CLOSING BRIEF]
+
+Three things on the watch list heading into next week.
+
+One. The CalPrivacy opt-out preference signal rulemaking. 
+
+Because many state privacy laws contain similar opt-out requirements, a single practice such as failing to honor opt-out preference signals can violate several state laws at once, which makes these issues well suited to joint investigations.
+
+ 
+
+Consortium members have committed to sharing resources and coordinating enforcement, so a state that has been relatively quiet on privacy enforcement may still bring a significant action, particularly in partnership with California.
+
+ Firecrown has brands operating across multiple states and in the UK. A single broken opt-out signal is now a multi-jurisdiction problem.
+
+Two. The Amazon ad auction discovery fight. 
+
+The case affects Amazon's roughly one-point-two million advertising customers, including more than five hundred thousand small and medium-size businesses.
+
+ Any Firecrown brand spending money on Amazon Sponsored Products or Sponsored Brands should document its ad spend history now, while the evidence is fresh. The damages theory in this case, if it survives the motion to dismiss, could mean refunds or credits at scale. You want clean records.
+
+Three. The Union Pacific-Norfolk Southern merger certification deadline was yesterday. Watch the STB's response to that certification, and watch whether the Department of Justice preliminary comment hardens into a formal opposition. 
+
+If approved, the merger would create the nation's first single-company transcontinental railroad.
+
+ That is a generational change to the rail landscape that every FreightWaves and Trains-dot-com reader is watching closely, and it is a story that now has a legal integrity dimension on top of the competitive economics story.
+
+[SIGNOFF]
+
+That is Morning Docket for Friday, December 18. The script and citation index will be in your inbox by nine. Have a good weekend, Darren. We are back Monday.
+END OF EPISODE.
