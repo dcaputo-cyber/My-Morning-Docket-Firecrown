@@ -1,0 +1,293 @@
+MORNING DOCKET — Wednesday, December 23, 2026
+A daily brief for the general counsel of a media company.
+
+Now I have enough sourced material to write the full script. Let me compose it.
+
+[COLD OPEN]
+
+The last full work week before Christmas delivered a lot for the in-house lawyer to absorb. Nine state privacy regulators announced a coordinated sweep targeting companies that ignore opt-out signals — the same week Newsweek filed a proposed publisher class action against OpenAI in Manhattan federal court, seeking up to one hundred fifty thousand dollars per infringed work. And on the freight docks and truck lanes, holiday capacity tightened so sharply that SONAR's tender rejection rate hit sixteen point four seven percent — a figure Craig Fuller called the perfect environment for carriers. That is where we begin.
+
+[INTRO]
+
+Good morning. It is Wednesday, December twenty-third, twenty twenty-six. This is Morning Docket, your legal and business briefing for Firecrown and its portfolio. Today's program runs through six topic areas: a privacy enforcement wave that every media company with a website should be watching; the publisher copyright litigation against AI developers, now escalating fast; a consequential SEC proposal on executive compensation disclosure; two items from the GC Bench on legal AI; the freight and transport market picture heading into the new year; and three things on the watch list for the week ahead. Let us get into it.
+
+[HEADLINE ROUNDUP]
+
+
+
+On December ninth, the California Privacy Protection Agency, the California Attorney General, and the attorneys general of seven other states announced a bipartisan investigative sweep into possible noncompliance with the Global Privacy Control signal and other opt-out preference signals.
+
+ This is not a background inquiry. 
+
+The sweep came on the heels of a three-week span in which CalPrivacy and the California Office of the Attorney General resolved five CCPA enforcement actions and collected almost seven and a half million dollars in penalties.
+
+ The pattern across those resolved actions is worth internalizing in detail. 
+
+Between late October and mid-November, the agency and attorney general finalized four enforcement actions covering conduct that ranged from claiming a company did not sell or share personal information while cookies were actually sharing data, to failing to display an opt-out link, to not honoring the Global Privacy Control signal.
+
+ 
+
+Separately, on December fourth, CalPrivacy launched formal rulemaking on proposed opt-out preference signal regulations that would expressly recognize Global Privacy Control as a qualifying signal.
+
+ 
+
+Because many state privacy laws carry similar opt-out requirements, a single practice — such as failing to honor opt-out signals or conditioning opt-out on email verification — can violate several state laws simultaneously, making these issues well suited to joint investigations.
+
+ For a media holding company whose brands run consent management platforms on dozens of web properties, that last sentence is the operative one.
+
+Turning to AI and copyright. 
+
+On December seventeenth, Newsweek filed a proposed publisher class action against OpenAI in Manhattan federal court, alleging unauthorized use of copyrighted articles to train and operate AI models.
+
+ 
+
+The magazine is seeking damages of up to one hundred fifty thousand dollars per copyrighted work for willful infringement, along with a court order requiring destruction of AI models and training datasets containing the allegedly infringing material.
+
+ That filing lands within days of two other significant developments in the same litigation ecosystem. 
+
+The New York Times sued SpaceX's AI division — the unit now called SpaceX Super Intelligence, formerly xAI — in the Northern District of California, alleging that Grok models were trained on millions of copyrighted Times works without permission and that Grok circumvented the Times's paywalls.
+
+ And on the appellate front, 
+
+the Second Circuit, on December fourth, vacated a district court's dismissal of copyright claims brought by Raw Story Media and AlterNet Media against OpenAI, ruling that an alleged unauthorized copying step during AI training is enough to establish Article Three standing for a DMCA claim.
+
+ 
+
+For two years, the most reliable tool AI companies had in copyright litigation was the motion to dismiss — courts agreed that training data use was too attenuated from any harm publishers could demonstrate at the pleading stage. That defense has not disappeared, but the December fourth appellate decision makes it considerably less reliable.
+
+ There is also a parallel licensing track worth noting: 
+
+the New York Times reached a multiyear licensing agreement with Google, announced December fifteenth, allowing Google to use the newspaper's journalism to train AI models and display summaries across AI-powered products.
+
+ The litigation and the licensing are two ends of the same rope that every publisher is now holding.
+
+Third headline. The SEC is in the middle of a significant rewrite of executive compensation disclosure. 
+
+The SEC has proposed a significant overhaul of its executive compensation disclosure rules that would reduce the number of named executive officers required to be covered, replace several existing compensation tables, and streamline other required disclosures.
+
+ 
+
+The proposal would replace the existing six tables with three: the Earned Compensation Table, the Granted Compensation Table, and the Status of Equity Awards Table.
+
+ 
+
+The minimum aggregate reporting threshold for perquisites and other personal benefits would rise from ten thousand dollars to one hundred fifty thousand dollars per named executive officer, which the SEC says would preserve disclosure of material perquisites while reducing compliance burdens.
+
+ 
+
+Under the SEC's proposed timeline, final rules published in twenty twenty-seven would first be mandatory for calendar-year companies in twenty twenty-nine proxy statements covering twenty twenty-eight compensation.
+
+ Private companies are not directly affected, but if Firecrown or any portfolio entity ever considers a public path, this reshapes what the proxy looks like. And for understanding how peers are disclosing — which matters for benchmarking executive pay — these changes are worth tracking now.
+
+Fourth headline, brief but material. 
+
+On December third, the SEC released a statement by Chief Accountant Kurt Hohl relating to the use of artificial intelligence in financial reporting.
+
+ 
+
+The statement creates no new legal obligations but signals how the SEC staff will evaluate AI-assisted financial reporting and clarifies the staff's expectations of audit committees and external auditors in overseeing and testing AI use.
+
+ 
+
+The statement emphasizes that AI technology does not change the long-standing principles of human accountability, effective governance, and internal controls found in the Sarbanes-Oxley Act, and that how a company applies them should depend on materiality and its own facts and circumstances.
+
+ If your CFO's team is using AI to assist in financial close processes or disclosures — even at a private company level — this statement sets the tone for the standard of care the SEC is now articulating.
+
+Fifth headline: UK data regulation. 
+
+Enforcement under the UK's data protection regime now sits with the Information Commission, which replaced the ICO on September thirtieth of this year, with penalty exposure of up to seventeen and a half million pounds or four percent of global turnover.
+
+ 
+
+In December, the former ICO published updated guidance on data subject access requests that confirms controllers may stop the clock on the one-month response deadline where further clarification is reasonably required from the data subject.
+
+ 
+
+In addition, the regulator published guidance on AI-generated subject access requests
+
+ — a signal that regulators are actively grappling with the fact that AI tools are increasingly being used to generate and batch DSARs. For Firecrown's brands that have UK users — including aviation and marine enthusiast titles — the DSAR workflow and the cookie consent posture under the Data Use and Access Act are both live obligations requiring current documentation.
+
+Sixth headline: publishing business model. 
+
+Subscription and membership remain the biggest revenue focus for publishers at seventy-six percent, ahead of both display and native advertising, according to the Reuters Institute's report on journalism trends.
+
+ 
+
+Among the top ten percent of publishers with subscription businesses, digital subscriber volume has grown by seventy-seven percent over a measured period, while median publishers have increased digital subscription revenue by about thirty-five percent — and the top ten percent has grown subscription revenue by one hundred twenty percent.
+
+ At the same time, 
+
+Business Insider is reorganizing its journalism into two missions it is calling Depth and Reach, acknowledging that the successful model of the past was built on reach alone — and plans a new premium subscription tier alongside a twenty twenty-seven model letting franchise anchors share in franchise value, moving revenue away from traffic-based advertising toward direct and partnership income.
+
+ The underlying pressure is structural: AI-powered search is answering more queries without a click, and traffic-dependent ad revenue is in secular decline. The specialty and enthusiast publishing model — which is essentially the Firecrown architecture — is better positioned than general news, but the subscription infrastructure and pricing logic still require active review.
+
+[DEEP DIVE]
+
+Today's deep dive is the Global Privacy Control enforcement wave, and what it specifically requires of a media company in-house counsel right now.
+
+Let us set the context precisely. The Global Privacy Control, or GPC, is a browser-level signal — a technical flag a user sets once that propagates across websites telling each one not to sell or share their personal information. California law has required businesses to honor it since regulations took effect. What is new is the velocity and coordination of enforcement, and the multistate architecture that is now operational.
+
+
+
+On December eighth, CalPrivacy announced updated monetary amounts associated with CCPA applicability and enforcement thresholds, with new figures taking effect January first, twenty twenty-seven.
+
+ Then, one day later, 
+
+CalPrivacy, the California Attorney General, and the attorneys general of seven other states launched a bipartisan investigative sweep into possible noncompliance with Global Privacy Control and other opt-out preference signals.
+
+
+
+What do the resolved enforcement actions tell us about what investigators are actually looking for? The pattern is consistent across all four recently resolved cases. 
+
+Three of the four companies' privacy policies did not explain how they process opt-out preference signals, as CCPA regulations require.
+
+ 
+
+These practices did not comply with state privacy law requirements that opt-out requests be frictionless and not conditioned on authentication.
+
+ And in at least one case the enforcement order covered a company that stated it did not sell or share personal information while its cookie infrastructure was doing exactly that.
+
+
+
+CalPrivacy has a formal comment period open from December fourth through January twentieth, twenty twenty-seven on proposed opt-out preference signal regulations.
+
+ If those regulations finalize as proposed, 
+
+Global Privacy Control would be expressly recognized as a qualifying signal
+
+ under a formal rulemaking record — which will make it harder for any company to argue it was ambiguous.
+
+Now, the multistate dimension. 
+
+Because a single practice can violate several state laws simultaneously, states that have been relatively quiet on privacy enforcement may still bring a significant action, particularly in partnership with California. Consortium members have committed to sharing resources and coordinating enforcement.
+
+ 
+
+Twenty states now have comprehensive consumer privacy laws in effect, Congress has not passed a preemptive federal standard, and regulators have moved decisively from issuing guidance to writing checks.
+
+
+
+For a media and publishing holding company, the specific risk surface is this: every brand website that runs digital advertising — which is most of them — is likely sharing data through ad tech stacks in ways that require either a valid legal basis or effective opt-out mechanisms. The consent management platform configuration, the cookie banner design, the GPC integration, and the privacy policy language all have to align. If any one element is off, the enforcement pattern we just walked through suggests the exposure is real.
+
+Here are three concrete actions for the week.
+
+First: commission a GPC signal test across all brand domains. This is not a legal opinion exercise — it is a technical audit. Have your digital team or an outside vendor verify that each website's consent management platform actually receives the GPC signal from a browser with GPC enabled and suppresses all downstream ad tech data sharing accordingly. The enforcement actions make clear that regulators are testing this directly.
+
+Second: pull every privacy policy for each Firecrown brand and check whether it explicitly describes how GPC and other opt-out preference signals are processed. Three of the four recently penalized companies failed precisely this disclosure requirement. The fix is a paragraph of text — but that paragraph needs to be accurate, meaning the technical behavior has to match the written description.
+
+Third: map the ad tech vendors receiving data from each brand's ad stack against the CCPA definitions of sale and sharing. If a vendor is receiving identifiers or behavioral data to serve targeted ads, that is likely sharing under California law, requiring either an active opt-in for that purpose or an effective opt-out mechanism. With the multistate sweep now operational, this analysis is not California-specific — it is a fifty-state posture question.
+
+[GC BENCH]
+
+The GC Bench this week is dominated by one announcement that landed yesterday, and a broader market shift that is redefining what in-house counsel should expect from legal AI platforms.
+
+Yesterday — December twenty-second — 
+
+Harvey announced it will bring S&P Global financial and market data into its legal AI platform starting in January twenty twenty-seven, allowing licensed customers to research company financials, transactions, ownership, and corporate relationships alongside their own deal documents.
+
+ 
+
+The integration requires an S&P Global AI Data Portal license and individual S&P Global credentials for each user, but Harvey charges nothing extra for it.
+
+ This is a meaningful expansion of what a legal AI platform does. For years, the criticism of these tools was that they were good at document manipulation but had no grounding in live financial data. Pulling S&P Global data into the same workflow where you are reviewing contracts or running due diligence changes the utility calculation. The practical question for a GC is whether your team already has an S&P subscription that could be extended to the AI data portal, or whether this would require a new licensing relationship. That is a spend question worth assessing in January.
+
+The broader context is that Harvey is in an aggressive global deployment phase. 
+
+GA-Alliance, an international legal and tax network spanning eighty countries and more than twenty-six hundred professionals, selected Harvey's platform for a gradual rollout announced December fourth.
+
+ And 
+
+on December seventeenth, Harvey published its Legal Agent Benchmark two point zero — a framework for evaluating AI legal agents on realistic legal tasks with open-world task structures.
+
+
+
+That benchmark matters for a GC evaluating competing tools. 
+
+Harvey has also brought AI-powered legal work directly into Outlook, with agents for email and attachment review and reply drafting in the user's own writing style.
+
+ The direction of travel across all major legal AI platforms is toward agentic workflows — meaning the AI does not just answer a question but takes a sequence of actions. 
+
+Harvey's twenty twenty-six internal report highlights agentic AI's role in reimagining legal workflows from patent filings to procurement reviews.
+
+
+
+For a solo or small in-house team at a holding company like Firecrown, the practical stack question is not which single tool to pick but how to layer them. 
+
+For most corporate legal teams in twenty twenty-six, Ironclad remains the strongest full contract lifecycle management platform, while GC AI is the leading generalist assistant with published pricing at five hundred dollars per seat per month, and Streamline AI handles legal intake.
+
+ The S&P integration into Harvey now adds a data dimension that is relevant if your work involves transaction diligence, competitive benchmarking, or anything that requires live market context alongside legal documents.
+
+[INDUSTRY ANGLE]
+
+For the freight, rail, aviation, and marine angle today, the headline number comes from SONAR. 
+
+Tender rejections across the United States truckload market climbed to sixteen point four seven percent heading into the Christmas holiday week, according to FreightWaves SONAR data — a sharp rise from ten point four five percent in twenty twenty-five and more than double the five point six nine percent recorded in twenty twenty-three.
+
+ 
+
+The jump comes as drivers go off duty for the holidays, shrinking available capacity even as shippers scramble to move last-minute freight.
+
+ 
+
+The seven-day rolling average of the National Truckload Index hit three hundred eighty-one cents per mile, eclipsing the prior record of three hundred eighty.
+
+ 
+
+Craig Fuller noted that diesel prices have declined sharply at the same time spot rates are rising, compressing costs for small carriers and owner-operators who pay for fuel out of pocket — a dynamic that benefits carrier margins even as the market tightens.
+
+
+
+
+
+Fuller and his co-presenter pointed to rising barriers to entry for new carriers and pending FMCSA broker transparency rulemaking — including proposed reporting requirements for brokers, shippers, and carriers — as factors that could further tighten the market into the new year.
+
+
+
+On the intermodal and rail side, 
+
+United States intermodal volumes are rising as shippers seek relief from rising truckload costs, with peak-season conditions expected to last into twenty twenty-seven, and railroads expected to push larger rate increases in the first quarter.
+
+ 
+
+As of December eleventh, over seventeen thousand import containers were waiting for on-dock rail trains at Los Angeles, with roughly thirty-two percent of them nine days or older — an improvement from earlier in the month but still a significant constraint on inland movement.
+
+
+
+On air freight — relevant to Firecrown's aviation brands and their audience of operators and business aviation professionals — 
+
+air freight rates remain high despite falling aviation fuel prices, with seasonal demand continuing to influence pricing.
+
+ 
+
+Load factors stayed above ninety percent on Taiwan-to-US, China-to-US, and Vietnam-to-China lanes in November, leaving little spare space.
+
+ For marine and ocean freight, 
+
+Hormuz inbound containership transits fell ninety-five percent year over year in week forty-seven due to Middle East airspace restrictions, while a potential Suez Canal reopening could release ocean capacity — but vessel bunching may disrupt European ports.
+
+
+
+For FreightWaves, SONAR, and Firecrown's freight-facing brands, the current market is a commercially interesting moment. A tightening spot market, rising tender rejections, and carriers with improving margin profiles make for a constructive editorial and data environment heading into twenty twenty-seven.
+
+[CLOSING BRIEF]
+
+Three things on the watch list this week.
+
+First: the FMCSA broker transparency rulemaking. Fuller flagged it Tuesday, and it carries real implications. If proposed reporting requirements for brokers and carriers advance in the new year, FreightWaves and SONAR are well-positioned to cover and analyze the data flow — but Firecrown's legal team should also understand whether any e-commerce or logistics-adjacent commercial activity in the portfolio is affected by the disclosure obligations.
+
+Second: the Newsweek class action certification timeline. 
+
+Newsweek filed a request to treat its action as related to the existing multidistrict copyright litigation already pending in Manhattan.
+
+ If the MDL court consolidates it, the proceeding accelerates for every publisher — including those who have not yet decided whether to sue or license. Firecrown's brands produce substantial original content. That content is almost certainly in AI training sets. The question of whether to join litigation, seek licensing revenue, or implement technical blocks requires a board-level conversation, and the window for strategic positioning is narrowing.
+
+Third: the Information Commission's cookie enforcement posture in the United Kingdom. 
+
+The regulator's active review of the UK's top one thousand websites for cookie compliance underscores that enforcement in this area is not theoretical.
+
+ With Firecrown's aviation, marine, and rail titles carrying UK readership, the question is not whether you are on that list — it is whether your cookie infrastructure would survive the scrutiny if you were. Run the technical audit before the regulator does.
+
+[SIGNOFF]
+
+That is Morning Docket for Wednesday, December twenty-third, twenty twenty-six. If you are off for the holiday, have a restorative break. The show returns in the new year, and there is plenty in the pipeline: the Information Commission's cookie enforcement guidance, the Newsweek MDL hearing, and the first SONAR data prints of twenty twenty-seven. Stay considered. Travel well. We will see you on the other side.
+END OF EPISODE.
