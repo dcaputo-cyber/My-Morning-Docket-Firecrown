@@ -1,0 +1,349 @@
+MORNING DOCKET — Thursday, December 24, 2026
+A daily brief for the general counsel of a media company.
+
+Now I have everything I need to write the script. Let me compile it.
+
+[COLD OPEN]
+
+Three stories set up this Christmas Eve morning. Nine state regulators are coordinating a bipartisan sweep targeting companies that ignore the Global Privacy Control signal — and they are doing it with the momentum of seven-and-a-half million dollars in California penalties already collected. In the courts, Newsweek filed a proposed publisher class action against OpenAI last week, adding to a docket of sixty active AI copyright cases. And in the freight market, SONAR's Tender Rejection Index is climbing toward eighteen or nineteen percent heading into the holiday weekend — a level that, if it holds, would be the tightest Christmas week reading in four years. Law, publishing economics, and freight all in motion. This is Morning Docket.
+
+[INTRO]
+
+Good morning. It is Thursday, December twenty-fourth, twenty twenty-six. I am your host. Today's briefing runs five sections. We will cover the multistate GPC enforcement sweep and what it means for media publishers. We will walk through the FTC's unsealed Amazon advertising auction complaint. We will brief the AI copyright litigation wave, including two appellate-level developments from earlier this month. The deep dive today is the SEC's proposed overhaul of executive compensation disclosure under Item 402 of Regulation S-K — a proposal that lands on every media company general counsel's desk before the next proxy season. We will check in on legal tech, specifically where Harvey AI and GC AI fit into a small in-house team. And we will close with freight, aviation, and marine economic signals out of SONAR and IATA. Let us get started.
+
+[HEADLINE ROUNDUP]
+
+First. Nine regulators, one bipartisan sweep.
+
+
+
+On December ninth, the California Privacy Protection Agency, California Attorney General Rob Bonta, and attorneys general of seven other states announced a bipartisan investigative sweep into possible noncompliance with Global Privacy Control and other opt-out preference signals.
+
+ 
+
+The sweep followed a three-week span in which CalPrivacy and the California Office of the Attorney General resolved five CCPA enforcement actions and collected almost seven-and-a-half million dollars in penalties.
+
+ 
+
+Participating states include Delaware, Connecticut, Minnesota, New Jersey, and Oregon, with their announcements arriving December ninth and tenth.
+
+
+
+The pattern in the underlying enforcement actions is worth noting. 
+
+One action against a global shipping and logistics company resulted in a nearly three-million-dollar administrative fine — based on conduct including cookies that shared data while the company claimed it did not sell or share personal information, the absence of an opt-out link, and failure to honor GPC.
+
+ 
+
+A national multi-brand vehicle rental company paid one-and-a-half million dollars for failure to honor GPC for part of the relevant period and a confusing cookie-preference interface.
+
+
+
+For Firecrown's brands — FreightWaves, Trains.com, FLYING, Boating and Sailing — this sweep is a direct call to audit your cookie management platform configurations. The question is not whether you have a consent banner. The question is whether that banner correctly passes GPC signals through every tag and pixel on the page and whether your privacy policy says so explicitly. Three years of obligations attach to settlements. That is the exposure window you are managing.
+
+Second. The FTC's Amazon advertising auction complaint goes unredacted.
+
+
+
+The FTC and twenty-two states filed an updated complaint against Amazon with unredacted details alleging deceptive practices in Amazon's online search advertising auction; the unredacted portions allege that Amazon secretly raised advertising prices by as much as fifty percent above auction results on ordinary days and by as much as two hundred fifty percent on major shopping days like Prime Day or Black Friday.
+
+ 
+
+The complaint also alleges Amazon executives discussed needing an additional forty million dollars in revenue in a single year to hit corporate financial targets.
+
+
+
+The case is in the Western District of Washington. No court has ruled. Amazon disputes the allegations. But for any media company running programmatic or direct advertising inventory, this case matters. If the FTC succeeds in establishing that undisclosed reserve pricing in a second-price auction is deceptive, the precedent extends beyond Amazon to any platform that tells advertisers one thing about its auction mechanics while doing another. That is the structural risk in this litigation.
+
+Third. Two appellate decisions reshape AI copyright standing in a single day.
+
+
+
+The U.S. Court of Appeals for the Second Circuit, on December fourth, vacated a district court's dismissal of copyright claims brought by Raw Story Media and AlterNet Media against OpenAI, ruling that an alleged unauthorized copying step during AI training is enough to establish Article III standing for a DMCA claim.
+
+ 
+
+The Second Circuit's Raw Story decision revived a claim that OpenAI stripped titles, author names, and copyright owner names from articles before training on them.
+
+
+
+
+
+On that same day, Ontario's Court of Appeal issued a ruling rejecting OpenAI's attempt to move a Canadian news publishers' copyright suit to U.S. courts.
+
+
+
+Then came Newsweek. 
+
+Newsweek filed a proposed publisher class action against OpenAI in Manhattan federal court on December seventeenth, alleging unauthorized use of copyrighted articles to train and operate AI models, seeking compensation and restrictions on further use, and raising questions about training-data rights for publishers, including certain academic publications.
+
+
+
+
+
+There are sixty-nine copyright, training-data, and scraping lawsuits against AI companies, sixty of them — eighty-seven percent — still active as of December nineteenth, with only three having settled outright.
+
+ The only significant settlement remains Anthropic's. 
+
+Anthropic is the only AI copyright settlement paying money as of December twenty twenty-six. Its one-point-five-billion-dollar payout covered four hundred forty-seven thousand works at roughly two-thousand-two-hundred-three dollars per first installment and set the financial benchmark that every future AI copyright case will be measured against.
+
+
+
+For publishers with archived article catalogs — which describes every Firecrown brand — the trajectory here is clear. Standing is becoming easier to establish, settlements are becoming more visible, and the class action vehicle Newsweek just deployed could encompass many publishers if the court certifies it.
+
+Fourth. UK data protection now has a materially stronger regulator.
+
+
+
+Enforcement now sits with the Information Commission, which replaced the ICO on September thirtieth, twenty twenty-six, with penalty authority of up to seventeen-and-a-half million pounds or four percent of global turnover, whichever is higher.
+
+ 
+
+The Data Use and Access Act's main provisions commenced on February fifth, twenty twenty-six, introducing a new recognized legitimate interests lawful basis, updated cookie and PECR rules, automated decision-making reform, expanded enforcement powers, and fines now aligned with UK GDPR levels.
+
+
+
+
+
+In December, the Information Commission published updated guidance on data subject access requests, which confirms that controllers may stop the clock on the one-month response deadline where further clarification is reasonably required from the data subject.
+
+
+
+
+
+The DUAA also aligns the UK GDPR and PECR enforcement regimes, increasing regulatory exposure under PECR to potential fines equivalent to the UK GDPR.
+
+ For media companies with any UK user base — which applies to Boating and Sailing and FLYING given their international readership — PECR is no longer a backwater. It is now a meaningful penalty track.
+
+Fifth. Publishing subscription economics: the website ceiling.
+
+
+
+Research published December thirteenth by the International News Media Association examined the growing pressure on traditional subscriber acquisition. The Reuters Institute's twenty twenty-six Digital News Report found that across forty-eight markets, more respondents used social media and video networks for news in the previous week — fifty-four percent — than publishers' own websites and apps, at fifty-one percent.
+
+
+
+
+
+Subscription and membership remain the biggest revenue focus — seventy-six percent — for publishers, ahead of both display advertising at sixty-eight percent and native advertising at sixty-four percent, according to the Reuters Institute's report on journalism trends in twenty twenty-six.
+
+ 
+
+Of the top ten percent of publishers with subscription businesses, digital subscriber volume has grown by seventy-seven percent over the same period. Median publishers have increased digital subscription revenue by about thirty-five percent, while the top ten percent has grown subscription revenue by one hundred twenty percent.
+
+
+
+
+
+Business Insider is reorganizing its journalism into two missions — Depth and Reach — and shifting its commercial model toward cross-media partnerships built around franchises, talent, and events.
+
+ 
+
+Business Insider plans to launch a new premium subscription tier in Q one of twenty twenty-seven.
+
+ The speed at which that model pivots will tell you something about the direction the broader B-to-C digital media sector is heading.
+
+[DEEP DIVE]
+
+Today's deep dive is the SEC's proposed overhaul of executive compensation disclosure, and why it belongs on the general counsel's radar well before anyone else in the building has heard of it.
+
+On November thirteenth, the SEC proposed comprehensive amendments to Item 402 of Regulation S-K — the provision that governs how public companies disclose executive and director compensation in proxy statements, annual reports, and registration statements. 
+
+The proposal shifts from a prescriptive regime requiring disclosure of all plan and non-plan compensation to a principles-based standard focused on material information relevant to assessing executive and director pay.
+
+
+
+Firecrown is a private company, so Item 402 does not apply directly today. But there are three reasons this matters to Barrister Caputo nonetheless.
+
+First, any path to a public market event — IPO, SPAC, secondary offering — immediately invokes Regulation S-K. The structure of compensation disclosure you build today, and the records you maintain, become the raw material for future registration statements. Getting that architecture right now is significantly cheaper than rebuilding it under time pressure during an offering process.
+
+Second, Firecrown's portfolio includes brands that compete for talent and advertising relationships with public media companies. Understanding how your public competitors will disclose compensation structures in the next proxy season is commercially useful information.
+
+Third, your outside counsel and accounting advisors will shortly be working through this proposal with public company clients. If you are not tracking it, you will be getting advice that is calibrated for a public company default, not for a private holding company's particular needs.
+
+What does the proposal actually do? 
+
+On November thirteenth, the SEC released proposed rules intended to simplify and streamline required executive and director compensation disclosures by requiring more principles-based and materiality-driven disclosures.
+
+
+
+
+
+Named executive officer coverage would be revised to consist only of individuals who served during the fiscal year as principal executive officer — typically the CEO — and principal financial officer — typically the CFO — resulting in only two named executive officers in most circumstances.
+
+ Currently, that number is typically five or more. That is a significant reduction in disclosure scope for public companies.
+
+
+
+Tabular disclosure would be reorganized to provide for only three tables — an Earned Compensation Table, a Granted Compensation Table, and a Status of Equity Awards Table — along with related disclosures, replacing the four primary tables currently required, including the Summary Compensation Table.
+
+
+
+
+
+The aggregate disclosure threshold for perquisites would rise from ten thousand dollars to one hundred fifty thousand dollars per named executive officer.
+
+ 
+
+The SEC would also rescind its prior perquisite examples and defer to a company's reasonable, good-faith determination that a benefit is integrally and directly related to the executive's duties.
+
+
+
+
+
+The prescribed Director Compensation Table would be eliminated.
+
+
+
+On pay-versus-performance: 
+
+the proposed amendments would replace the specialized Compensation Actually Paid measure of executive compensation with the total amount indicated in the Earned Compensation Table, eliminating the current complex calculation of Compensation Actually Paid.
+
+
+
+Separately, on December third, the SEC's Chief Accountant issued a statement on AI in financial reporting. 
+
+SEC Chief Accountant Kurt Hohl issued a statement outlining how existing financial reporting, accounting, and internal control requirements apply when companies use artificial intelligence in financial reporting. The statement creates no new legal obligations but signals how the SEC staff will evaluate AI-assisted financial reporting and clarifies the staff's expectations of audit committees and external auditors in overseeing and testing the use of AI.
+
+
+
+
+
+The statement notes that delegating functions traditionally performed by employees or contractors to AI raises distinct compliance concerns, including whether the company, its board, and management understand the underlying AI use and its risks, what is authorized, who has oversight responsibility, and whether controls reasonably address the risks of the AI activity.
+
+
+
+That last point has real teeth for a media holding company. If Firecrown's finance team is using AI to assist in preparing financial summaries, board materials, or reporting packages — and the answer to that question is almost certainly yes by now — then the Chief Accountant's signal about audit committee oversight applies as a matter of governance best practice, even in the private company context.
+
+Three things to do in the next thirty days. One: flag the Item 402 proposal to your CFO and outside securities counsel. Even as a private company, you want your compensation record-keeping infrastructure to be consistent with where the rules are heading. Two: conduct a brief inventory of every AI-assisted process in the finance function. The SEC's Chief Accountant has essentially published the checklist a future auditor will use. Build your documentation now. Three: on the perquisite threshold change — if Firecrown ever enters a registration process, the new one-hundred-fifty-thousand-dollar threshold and the good-faith standard give meaningful flexibility on benefits that sit in a gray zone today. Document the rationale for any executive benefit now, while memories are fresh and practices are current.
+
+
+
+Under the SEC's proposed timeline, final rules published in twenty twenty-seven would first be mandatory for calendar-year companies in twenty twenty-nine proxy statements covering twenty twenty-eight compensation.
+
+ So the runway is real. But the runway is also the reason to start now rather than in twenty twenty-eight.
+
+[GC BENCH]
+
+Legal technology. The legal AI market just had a remarkable year, and the numbers matter for a solo or small-team general counsel evaluating build-versus-buy decisions.
+
+
+
+Harvey raised five hundred fifty million dollars at a fifteen-and-a-half-billion-dollar valuation in September twenty twenty-six, co-led by Diffusion and Lightspeed Venture Partners.
+
+ 
+
+In its September funding announcement, Harvey said eighty percent of Am Law one hundred firms use it, along with in-house legal teams at five of the Fortune Ten.
+
+
+
+That enterprise adoption curve has a practical implication for Firecrown. When your outside counsel is using Harvey to do first-pass research and document review, the billing rate on that work should reflect the efficiency gain. If your outside counsel guidelines do not currently address AI-assisted work, they should. 
+
+Everlaw's combination of AI-powered review and native summarization gives general counsel the clearest path to reducing outside-counsel review spend on litigation and investigations
+
+, according to Diligent's analysis of the category.
+
+For the solo or small in-house team, the tool architecture looks like this. 
+
+For a solo generalist, GC AI is a natural starting point — it lists five hundred dollars per month or five thousand dollars per year for one seat, with a fourteen-day trial and no credit card required.
+
+ 
+
+GC AI is built for the generalist who fields every question type. Ivo and LegalOn are designed for contract review. Spellbook for drafting in Word. Paxton AI or CoCounsel for research.
+
+
+
+The GC bench note for today is about the SEC Chief Accountant's December third statement, discussed in the deep dive. 
+
+The UK Information Commission has also published guidance this month on AI-generated subject access requests
+
+, which matters for Firecrown's brands with UK users. The question the IC is asking: is an AI-submitted DSAR valid? The answer is essentially yes — what matters is whether the individual is seeking their own personal data, not whether a machine helped draft the request. That means your DSAR intake workflow needs to be volume-ready, because AI tooling is about to lower the friction for data subjects to submit requests en masse. Build a triage layer now.
+
+[INDUSTRY ANGLE]
+
+Freight, rail, aviation, and marine — out of SONAR and IATA's December data.
+
+
+
+Tender rejection rates are climbing toward an eighteen-to-nineteen-percent holiday peak, signaling a major shift in carrier capacity and spot market pricing.
+
+ 
+
+Tender rejection rates are climbing sharply heading into the Christmas holiday week and are on track to hit eighteen to nineteen percent, according to FreightWaves analyst Zach Strickland in a SONAR Market Update.
+
+
+
+That is the story Craig Fuller and the SONAR team have been tracking all month. 
+
+SONAR's van contract rate hit a fifty-two-week high of two dollars and eighty-eight cents per mile, up about twenty-five percent year-over-year, while spot linehaul was up about forty-nine percent.
+
+ 
+
+Tight truckload capacity will trump squishy demand next year, leading to double-digit rate gains, analysts predicted.
+
+
+
+On intermodal: 
+
+transcon intermodal contract rates excluding fuel are up about five percent, and Eastern rates are up about two percent. SONAR's Intermodal Contract Savings Index shows intermodal thirty percent below truckload, compared with sixteen percent a year ago.
+
+ That savings gap is pushing freight to rail. 
+
+Intermodal drove the rail traffic gain with a ten-percent year-over-year increase, while Union Pacific posted an eighteen-point-two-percent intermodal gain and BNSF rose fifteen-point-six-percent, both above their four-week trends, as western carriers continued clearing a backlog at the ports of Los Angeles and Long Beach.
+
+
+
+The intermodal story connects directly to a congestion picture at the ports. 
+
+As of December fourteenth, seventeen-thousand-seven-hundred-sixty-nine import containers were awaiting on-dock rail transportation at the Port of Los Angeles, with approximately thirty-two percent having remained at terminals for nine days or longer — an improvement from approximately forty-two percent on December fourth.
+
+
+
+For aviation and marine: 
+
+air cargo performed significantly better than expected in twenty twenty-six, benefiting from the continued boom in AI-related goods trade and from disruptions in maritime shipping that gave air cargo a relative price advantage. Air cargo growth is expected to moderate from five-point-three percent year-over-year in twenty twenty-six to three-point-one percent in twenty twenty-seven, as several temporary supports fade.
+
+
+
+
+
+Air cargo became more price-competitive against maritime transport in twenty twenty-six despite a sharp increase in cargo yields, as the Middle East conflict drove up ocean freight prices and imposed greater operational constraints on maritime shipping.
+
+ 
+
+Hormuz inbound containership transits fell ninety-five percent year-over-year in week forty-seven. The potential Suez Canal normalization — shorter voyages releasing ocean capacity — could lower container rates but may cause vessel bunching disrupting European ports.
+
+
+
+For the FLYING and Boating and Sailing brands, the IATA December Global Outlook is worth pulling for editorial context. 
+
+EBIT for the air transport industry is forecast to decline from thirteen-point-eight billion dollars in twenty twenty-six to ten-point-two billion in twenty twenty-seven, with the EBIT margin falling from four-point-zero to two-point-seven percent.
+
+ That is a margin compression story with direct implications for aircraft ordering, route economics, and the aviation advertising market those brands serve.
+
+[CLOSING BRIEF]
+
+Three items on the watch list heading into the new year.
+
+One. The Newsweek publisher class action against OpenAI, filed December seventeenth. 
+
+There is already a request to treat the action as related to existing multidistrict copyright litigation.
+
+ If that consolidation proceeds, the class could expand to include other digital publishers. Any Firecrown brand with a substantial online archive — FreightWaves in particular — should be evaluating whether its content has been scraped and whether there is a basis to monitor that litigation as a potential class member or to preserve evidence.
+
+Two. The nine-state GPC investigative sweep. 
+
+The sweep was announced December ninth and tenth, with participation from California, Delaware, Connecticut, Minnesota, New Jersey, and Oregon.
+
+ No company has been named yet. That is the point. This is the investigation phase, and investigation letters tend to arrive quietly. Run your GPC compliance audit before one arrives.
+
+Three. The SEC Regulation S-K Item 402 comment period. 
+
+The SEC proposed the executive compensation disclosure overhaul on November thirteenth; Firecrown, as a private company, is not in scope today, but the comment record being built now will shape the final rule.
+
+ If Firecrown's investors, lenders, or advisors have views on the principles-based approach, the comment window is the moment to engage.
+
+[SIGNOFF]
+
+That is Morning Docket for Thursday, December twenty-fourth, twenty twenty-six. A measured market, a lot of litigation, and a regulatory calendar that does not take holidays. If you are traveling today, travel safe. We will be back in the new year. I am your host. Good morning.
+END OF EPISODE.
