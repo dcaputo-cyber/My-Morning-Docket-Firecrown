@@ -1,0 +1,217 @@
+MORNING DOCKET — Friday, December 25, 2026
+A daily brief for the general counsel of a media company.
+
+[COLD OPEN]
+
+Three stories are converging this holiday morning that every media general counsel should let sharpen their new year checklist. Nine state regulators just launched a coordinated sweep targeting companies that ignore browser-based opt-out signals. The Second Circuit handed news publishers a live wire in a copyright case against OpenAI. And the freight market that moves product through Firecrown's supply chain just posted its strongest year-over-year rail numbers since before the last freight recession. It is Friday, December 25, 2026. Here is what you need to know.
+
+[INTRO]
+
+Good morning, Darren. Today is Christmas Day. The offices are quiet, which makes this a good morning to think clearly. Here is the shape of the week. We will work through a headline roundup covering the GPC enforcement sweep, the Amazon ad auction case, the latest twist in AI copyright litigation, the SEC's compensation disclosure overhaul, and the UK's new data regulator. Then we go deep on the multistate privacy sweep and what it means for a media holding company. After that, the GC bench covers what in-house teams are actually deploying in AI. We close with industry signals on trucking, rail, and air cargo. Let us begin.
+
+[HEADLINE ROUNDUP]
+
+First. Nine state regulators, acting together, launched a bipartisan investigative sweep targeting companies that fail to honor the Global Privacy Control signal. 
+
+On December 9, 2026, the California Privacy Protection Agency, California Attorney General Rob Bonta, and the attorneys general of seven other states announced the sweep into possible noncompliance with Global Privacy Control and other opt-out preference signals.
+
+ This came weeks after a productive enforcement run. 
+
+The sweep followed a three-week span in which CalPrivacy and the California Office of the Attorney General resolved five CCPA enforcement actions and collected almost seven and a half million dollars in penalties.
+
+ The participating states now confirmed include Connecticut, Delaware, Minnesota, and New Jersey, among others. 
+
+The California Attorney General made the formal announcement on December 9, with Delaware, Connecticut, and Minnesota following on December 10.
+
+ For publishers and media companies with digital advertising on their sites, the message is unambiguous: a GPC signal arriving in a user's browser is a legally cognizable opt-out request in multiple states simultaneously, and the burden of honoring it now sits on you.
+
+Second. The FTC's Amazon ad auction case produced new and significant detail this month. 
+
+The FTC and twenty-two states filed an updated complaint against Amazon with unredacted details about its alleged use of deceptive and unfair practices to secretly inflate prices in its online search advertising auction. The unredacted portions allege that Amazon secretly raised advertising prices by as much as fifty percent above auction results on ordinary days and by as much as two hundred fifty percent on major shopping days like Prime Day and Black Friday.
+
+ 
+
+The complaint alleges the practices affected Amazon's Sponsored Products, Sponsored Brands, and Sponsored Display ads, and estimates that Amazon took more than twenty billion dollars from about one point two million advertising customers.
+
+ Amazon has denied the allegations, arguing that practices like soft reserve prices are common in the industry. The relevance for Firecrown is not litigation risk — it is commercial context. If your brands buy programmatic or search-adjacent advertising on Amazon's ecosystem, your cost-per-click history may be worth reviewing against whatever transparency Amazon provides going forward.
+
+Third. The AI copyright litigation front moved on two important axes this month. 
+
+The U.S. Court of Appeals for the Second Circuit on December 4, 2026 vacated a district court's dismissal of copyright claims brought by Raw Story Media and AlterNet Media against OpenAI, ruling that an alleged unauthorized copying step during AI training is enough to establish Article Three standing for a DMCA claim.
+
+ That is a procedural win for publishers — it keeps the case alive. On the same day in the UK, 
+
+the Court of Appeal of England and Wales dismissed Getty Images' appeal in Getty Images versus Stability AI, holding that the relevant statutory provisions concern tangible articles and that intangible model weights did not themselves contain copies of protected photographs and therefore were not infringing copies merely because training abroad involved reproduction.
+
+ The two rulings pull in different directions on the territorial and procedural questions, but neither resolves whether training on copyrighted content is fair use. 
+
+Throughout 2026, the copyright battle over artificial intelligence reached the appellate courts, yet the central question of whether it is legal to train a generative AI model using copyrighted articles without permission remains unanswered.
+
+ Meanwhile, 
+
+the New York Times sued SpaceX's AI division in the U.S. District Court for the Northern District of California.
+
+ Publishers are now going after real-time retrieval as well as training, which extends the exposure surface for any company deploying a content-aware AI product.
+
+Fourth. The SEC's compensation disclosure overhaul has entered its comment window. 
+
+The SEC proposed a significant overhaul of its executive compensation disclosure rules that would reduce the number of named executive officers covered, replace several existing compensation tables, and streamline other required disclosures. The proposed amendments apply to proxy statements, annual reports, and registration statements of publicly traded companies.
+
+ 
+
+The proposal has entered a sixty-day comment period lasting through January 19, 2027, during which the public can submit feedback.
+
+ Even for a privately held company like Firecrown, this matters for two reasons. Any portfolio company that might access public markets, or any acquisition target that is public, will be operating under a modified framework. And the principles-based shift the SEC is signaling tends to migrate to private company governance expectations over time.
+
+Fifth. The United Kingdom completed the institutional restructuring of its data regulator. 
+
+Under a statutory instrument that came into force on September 30, 2026, the Information Commissioner's Office was abolished as an office and its functions transferred to the new Information Commission.
+
+ That is now the body enforcing UK GDPR, the Data Protection Act, and the Privacy and Electronic Communications Regulations. Separately, 
+
+a further commencement regulation made on December 3, 2026 brought additional provisions of the Data Use and Access Act into force on December 4, specifically the power of public authorities to disclose information to registered persons.
+
+ For Firecrown's UK-touching brands, this is a good moment to confirm that your data processing agreements and privacy notices name the correct regulator and reflect the DUAA amendments that came into force across the year.
+
+[DEEP DIVE]
+
+The coordinated GPC enforcement sweep deserves close attention, and not just because California is involved. Let us walk through what happened, why it is structurally different from prior privacy enforcement, and what a media general counsel should actually do before the new year.
+
+Start with the enforcement record immediately preceding the December sweep. 
+
+Between October 29 and November 19, the California Privacy Protection Agency and the California Attorney General announced four enforcement actions under the CCPA. One involved a global shipping and logistics company that stated it did not sell or share personal information while cookies shared data, had no opt-out link, and did not honor the GPC signal. The administrative fine was two million nine hundred seventy-five thousand dollars over three years. A national multi-brand vehicle rental company was fined one million five hundred fifty thousand dollars for failing to honor GPC during part of the relevant period.
+
+ Those two cases alone generated over four and a half million dollars in penalties, and they shared a single common thread: cookies were sharing data with third parties while the company's own privacy policy said otherwise, and the Global Privacy Control signal was being ignored. 
+
+On December 8, CalPrivacy also announced updated monetary amounts associated with the applicability and enforcement of the CCPA for 2027.
+
+ The penalty ceiling is moving upward with inflation adjustments. The enforcement machine is calibrated and running.
+
+What makes December's nine-state sweep structurally significant is the coordination. This is not California acting alone. 
+
+State privacy enforcement continued to expand in 2026, both geographically and substantively. California remained a significant source of activity, but attorneys general across the country continued to examine privacy practices under comprehensive privacy laws and traditional consumer protection authorities.
+
+ When nine regulators act in concert on a single technical requirement — honoring a browser signal — it means that any company with national digital operations faces simultaneous exposure across multiple enforcement regimes from a single compliance gap. For a media holding company with multiple branded websites, each one of those properties is a potential target.
+
+Now let us be precise about what GPC compliance actually requires. The Global Privacy Control is a browser-level signal, typically a header or a JavaScript object, that a user can enable once and have transmitted to every website they visit. Under the CCPA and many other state privacy statutes, that signal functions as a legally valid request to opt out of the sale or sharing of personal information. The violation pattern emerging from enforcement is not exotic. 
+
+The enforcement actions reveal intensifying focus on how businesses implement opt-out mechanisms, comply with opt-out preference signals, and facilitate consumer rights requests. PlayOn Sports was alleged to have forced Californians to click agree to tracking technologies before they could use their tickets and provided no other option. PlayOn also directed users exclusively through industry opt-out mechanisms rather than providing its own.
+
+ Those are not sophisticated data practices. They are cookie banners and consent flows that were designed with conversion optimization in mind rather than legal compliance.
+
+For a company like Firecrown with multiple consumer-facing web properties — FreightWaves, FLYING, Boating and Sailing, Trains dot com, Spacestore — the exposure profile is real. Each property has its own analytics stack, its own advertising integrations, and its own consent management layer. The question for each of them is the same: when a user's browser sends a GPC signal, does that signal reach the tag manager, does it reach the ad server, does it reach the customer data platform, and does it actually prevent data from being shared? The answers to those questions require technical testing, not just a policy review.
+
+Three concrete actions before you close out the calendar year. First, run a GPC signal test on each web property today using a browser with GPC enabled, something like Privacy Badger, and examine what network requests fire after the signal arrives. If advertising pixels and analytics tags still fire, you have a gap. Second, map each property's consent management platform configuration against the GPC technical specification and against the specific violations described in the November CalPrivacy consent orders — cookie controls that do not stop all sharing, opt-out links that are absent or broken, and privacy policies that fail to describe GPC processing. Third, engage your outside privacy counsel to do a spot audit of at least two of the highest-traffic properties before the January 19 CalPrivacy rulemaking comment period closes on opt-out preference signals. Comments submitted during that period will shape the technical compliance standard going forward, and your counsel's input could influence requirements that your own properties will then need to meet.
+
+[GC BENCH]
+
+
+
+A new survey by Relativity shows that eighty-seven percent of general counsel are today optimistic about AI's potential, a figure released on December 9, 2026.
+
+ More important than the sentiment data is what people are actually deploying. 
+
+Ninety-one percent of chief legal officers say they are using enterprise or legal-specific AI, including agentic and generative AI, for at least one legal function.
+
+ The use case driving adoption is not legal research. It is risk management. 
+
+In this year's study, chief legal officers reported employing various strategies for dealing with increasing risk, including retaining outside counsel, hiring specialists, and increasing budgets, but the number one strategy general counsel used to address increasing risk was AI.
+
+
+
+The practical market for in-house AI tools has matured. 
+
+In-house legal teams are getting the fastest payoff by matching the tool to their main bottleneck — routine contract review for platforms like LegalOn, Spellbook, or Ivo; general legal drafting and research for GC AI, Harvey, or CoCounsel; intake, matters, and spend in one system through LawVu.
+
+ For a generalist GC at a media holding company who handles everything from IP licensing to employment agreements to vendor contracts, 
+
+GC AI's study found that in-house customers reclaim an average of fourteen hours per week, with legal research accounting for a meaningful portion of those savings.
+
+ 
+
+Harvey, the enterprise legal AI platform, was valued at eleven billion dollars as of March 2026 and while its reputation was built in BigLaw, large in-house teams are now a core segment.
+
+
+
+The practical filter for a lean in-house team at a private media company: purpose-built tools that sit inside Microsoft Word and that have published pricing are easier to evaluate and easier to control than enterprise platforms requiring custom buildouts. The data terms matter as much as the features. Before you pilot anything, confirm that your confidential contracts and legal memos are not being used to train the vendor's model, and that you have a data processing agreement that specifies retention limits. The proliferation of AI tools this year has outrun most vendors' data governance disclosures.
+
+[INDUSTRY ANGLE]
+
+The freight market that sits at the center of the FreightWaves and SONAR franchise ended the week before Christmas in a state Craig Fuller has described with an unusual word: boring. 
+
+The freight market is currently experiencing a Goldilocks scenario, with stable conditions and improved capacity for shippers, though this calm could signal a major shift in the market.
+
+ 
+
+Fuller characterized the market as the most boring market FreightWaves has covered in years due to the lack of volatility, while warning that shippers should be on notice that securing capacity has become more difficult this year than in previous years.
+
+ The boring label cuts in two directions. For shippers it is relief after years of volatility. For carriers and brokers it means pressure on margins. 
+
+Fuller noted that the narrowing spread between spot and contract rates indicates shippers are willing to lock in higher prices to secure capacity.
+
+
+
+Rail is a different story heading into the holiday week. 
+
+U.S. rail traffic increased eleven point three percent year-over-year for the week ending December 19, 2026, with railroads reporting five hundred forty-two thousand seventy-six carloads and intermodal units, according to the Association of American Railroads.
+
+ 
+
+The AAR noted the statistics reflect unusually low numbers from the same period in 2025, which partially explains the magnitude of the year-over-year jump.
+
+ Still, the cumulative picture is constructive. 
+
+Across the first fifty weeks of 2026, U.S. railroads recorded eleven million four hundred forty-eight thousand eight hundred ten carloads, up two point nine percent from the same period a year earlier, and fourteen million three hundred sixty-four thousand seven hundred eighty-six intermodal units, up five point four percent. Combined U.S. volume was twenty-five million eight hundred thirteen thousand five hundred ninety-six units, a four point three percent increase.
+
+ For the Trains dot com readership, that sustained intermodal growth is the structural story.
+
+On the air cargo side, the signal is more acute. 
+
+Air freight from China to North America rose twenty-eight percent in one week to ten dollars and seventy-five cents per kilogram according to Freightos' December 1 update, reaching its highest level since May 2022.
+
+ 
+
+November demand grew three percent year over year, down from six percent in October, against flat capacity, while average rates reached three dollars and fifty-two cents per kilogram, up thirty-one percent year over year in week forty-seven.
+
+ For FLYING's commercial context, the aviation freight premium reflects continued demand for high-velocity goods — electronics, medical supplies, and AI hardware components among them. The capacity constraint is structural: 
+
+winter schedules reduced Europe to North America capacity by around fifteen percent, with rates rising seventy percent between early October and week forty-seven.
+
+
+
+Ocean is splitting by lane. 
+
+Ocean freight rates rose for three consecutive weeks through December 21, with the Drewry World Container Index up six percent to four thousand six hundred nine dollars per forty-foot container. Major routes from Shanghai to Europe and the Mediterranean rose fifteen percent.
+
+ The transpacific West Coast route weakened while East Coast held. The divergence reflects continued reshuffling of import routing in the wake of tariff uncertainty — a dynamic that SONAR's high-frequency data captures in near real time and that continues to give FreightWaves a distinctive edge in explaining macro supply chain conditions to shippers and policymakers alike.
+
+[CLOSING BRIEF]
+
+Three things on the watch list heading into the new year.
+
+First. The CalPrivacy rulemaking comment period on opt-out preference signals closes January 19, 2027. 
+
+CalPrivacy is conducting preliminary rulemaking in 2026 on data broker audits, reducing friction in privacy rights exercise, and opt-out preference signals.
+
+ The technical standards that emerge from that proceeding will define what GPC compliance looks like in operational detail for California-covered businesses. Submit comments if you have a position, or at minimum monitor the docket.
+
+Second. The Thomson Reuters versus Ross Intelligence case. 
+
+In that case, the Third Circuit evaluated the Copyright Act's statutory fair use factors and determined that the fair use doctrine did not insulate the AI platform from infringement.
+
+ 
+
+The Third Circuit's denial of a rehearing has brought a potential Supreme Court appeal a step closer.
+
+ If the Court takes the case, it will be the first time the Supreme Court addresses whether training an AI model on copyrighted content constitutes fair use. A ruling in that case will reach every media publisher that has licensed or declined to license content for AI training.
+
+Third. The SEC Item 402 comment window closes January 19, 2027 — the same date as CalPrivacy's OOPS rulemaking. 
+
+The proposed rules are intended to make the disclosure rules more principles-based and to reduce the compliance burden on companies while continuing to provide material information to investors.
+
+ If Firecrown has any portfolio company preparing for public markets or undergoing a valuation process that benchmarks against public company governance standards, that rulemaking matters now, not later.
+
+[SIGNOFF]
+
+That is Morning Docket for Friday, December 25, 2026. Merry Christmas. Enjoy the quiet of a morning without meetings, and use the time well. The docket will be back Monday. Stay measured, stay specific. I will talk to you then.
+END OF EPISODE.
